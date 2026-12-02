@@ -1436,12 +1436,13 @@
         },
         {
           "label": "B",
-          "promptEn": "B. Use the word bank to complete the four missing steps in the scientific-investigation flowchart.",
-          "promptAr": "استخدم بنك الكلمات لإكمال الخطوات الأربع الناقصة في مخطط الاستقصاء العلمي.",
+          "promptEn": "B. Use the word bank to complete the four missing steps in the scientific-investigation flowchart. Word bank: Analyze data; Draw conclusions; Form a hypothesis; Gather information.",
+          "promptAr": "استخدم بنك الكلمات لإكمال الخطوات الأربع الناقصة في مخطط الاستقصاء العلمي. بنك الكلمات: تحليل البيانات؛ استخلاص النتائج؛ صياغة فرضية؛ جمع المعلومات.",
           "answerEn": "(1) Gather information.\r(2) Form a hypothesis.\r(3) Analyze data.\r(4) Draw conclusions.",
           "answerAr": "(١) جمع المعلومات.\n(٢) صياغة فرضية.\n(٣) تحليل البيانات.\n(٤) استخلاص النتائج.",
           "source": "MCQ p.14 Figure 3 (adapted)",
-          "figures": "assets/figures/9g/w7b.png"
+          "figures": null,
+          "blankFlowchart": true
         },
         {
           "label": "C",
@@ -1450,7 +1451,11 @@
           "answerEn": "Plot 08:00 at 27 °C, 12:00 at 32 °C and 16:00 at 30 °C. Linear interpolation gives about 29.5 °C at 10:00 and 31 °C at 14:00. A line graph shows how a continuous variable changes over time.",
           "answerAr": "ارسم القيم: عند الثامنة صباحًا ٢٧ درجة، وعند الظهر ٣٢ درجة، وعند الرابعة عصرًا ٣٠ درجة مئوية.\nبالتقدير الخطي: عند العاشرة صباحًا نحو ٢٩٫٥ درجة، وعند الثانية ظهرًا نحو ٣١ درجة.\nيوضح الرسم الخطي تغير درجة الحرارة مع الزمن.",
           "source": "Summary and Exam p.57 Q24(e)",
-          "figures": null
+          "figures": null,
+          "dataTable": {
+            "headers": ["Time • الزمن", "Temperature • درجة الحرارة"],
+            "rows": [["08:00", "27 °C"], ["12:00", "32 °C"], ["16:00", "30 °C"]]
+          }
         },
         {
           "label": "D",
@@ -1470,30 +1475,42 @@
       "parts": [
         {
           "label": "A",
-          "promptEn": "A. Write a testable hypothesis.",
-          "promptAr": "استنادًا إلى تجربة بذور الفجل، اكتب فرضية يمكن اختبارها.",
+          "promptEn": "A student wants to investigate whether temperature affects how fast radish seeds germinate. Results (seeds germinated out of 20 after 4 days): 5 °C – 2; 15 °C – 8; 25 °C – 17; 35 °C – 12; 45 °C – 1. A. Write a testable hypothesis.",
+          "promptAr": "يريد طالب التحقق مما إذا كانت درجة الحرارة تؤثر في سرعة إنبات بذور الفجل. النتائج بعد 4 أيام (عدد البذور النابتة من أصل 20): عند 5 °م: 2؛ عند 15 °م: 8؛ عند 25 °م: 17؛ عند 35 °م: 12؛ عند 45 °م: 1. أ. اكتب فرضية يمكن اختبارها.",
           "answerEn": "One testable hypothesis: germination after four days depends on temperature, with the highest number near 25 °C in the tested range. State a measurable prediction before testing it with repeated trials.",
           "answerAr": "مثال: تؤثر درجة الحرارة في عدد بذور الفجل التي تنبت خلال أربعة أيام، ويكون العدد الأكبر قرب ٢٥ درجة مئوية ضمن المدى المختبر.\nتُختبر هذه الفرضية بتكرار التجربة وقياس النتائج.",
           "source": "Final EOT Coverage p.53 Mock 1 Q24(a)",
-          "figures": null
+          "figures": null,
+          "dataTable": {
+            "headers": ["Temperature • درجة الحرارة", "Germinated • البذور النابتة"],
+            "rows": [["5 °C", "2 / 20"], ["15 °C", "8 / 20"], ["25 °C", "17 / 20"], ["35 °C", "12 / 20"], ["45 °C", "1 / 20"]]
+          }
         },
         {
           "label": "B",
-          "promptEn": "B. Name the independent and dependent variables and two variables that must be controlled.",
-          "promptAr": "حدد المتغير المستقل والمتغير التابع، واذكر متغيرين يجب تثبيتهما في تجربة بذور الفجل.",
+          "promptEn": "A student wants to investigate whether temperature affects how fast radish seeds germinate. Results (seeds germinated out of 20 after 4 days): 5 °C – 2; 15 °C – 8; 25 °C – 17; 35 °C – 12; 45 °C – 1. B. Name the independent and dependent variables and two variables that must be controlled.",
+          "promptAr": "يريد طالب التحقق مما إذا كانت درجة الحرارة تؤثر في سرعة إنبات بذور الفجل. النتائج بعد 4 أيام (عدد البذور النابتة من أصل 20): عند 5 °م: 2؛ عند 15 °م: 8؛ عند 25 °م: 17؛ عند 35 °م: 12؛ عند 45 °م: 1. ب. حدد المتغير المستقل والمتغير التابع، واذكر متغيرين يجب تثبيتهما.",
           "answerEn": "Independent: temperature. Dependent: number of seeds germinated after four days. Control seed type or age, water, light, growth medium and number of seeds. Accept any two suitable controlled variables.",
           "answerAr": "المتغير المستقل: درجة الحرارة. والمتغير التابع: عدد البذور التي تنبت بعد أربعة أيام.\nمن الثوابت: نوع البذور وعمرها، وكمية الماء، والضوء، ووسط النمو، وعدد البذور. ويُقبل أي اثنين مناسبين.",
           "source": "Final EOT Coverage p.53 Mock 1 Q24(b)",
-          "figures": null
+          "figures": null,
+          "dataTable": {
+            "headers": ["Temperature • درجة الحرارة", "Germinated • البذور النابتة"],
+            "rows": [["5 °C", "2 / 20"], ["15 °C", "8 / 20"], ["25 °C", "17 / 20"], ["35 °C", "12 / 20"], ["45 °C", "1 / 20"]]
+          }
         },
         {
           "label": "C",
-          "promptEn": "C. Choose a graph type, calculate the percentage germinating at 25 °C and describe the pattern.",
-          "promptAr": "اختر الرسم المناسب للبيانات، واحسب نسبة الإنبات عند ٢٥ درجة مئوية، ثم صف اتجاه التغير.",
+          "promptEn": "A student wants to investigate whether temperature affects how fast radish seeds germinate. Results (seeds germinated out of 20 after 4 days): 5 °C – 2; 15 °C – 8; 25 °C – 17; 35 °C – 12; 45 °C – 1. C. Choose a graph type, calculate the percentage germinating at 25 °C and describe the pattern.",
+          "promptAr": "يريد طالب التحقق مما إذا كانت درجة الحرارة تؤثر في سرعة إنبات بذور الفجل. النتائج بعد 4 أيام (عدد البذور النابتة من أصل 20): عند 5 °م: 2؛ عند 15 °م: 8؛ عند 25 °م: 17؛ عند 35 °م: 12؛ عند 45 °م: 1. ج. اختر الرسم المناسب، واحسب نسبة الإنبات عند 25 °م، ثم صف اتجاه التغير.",
           "answerEn": "A line graph is suitable for the temperature relationship. At 25 °C: 17 ÷ 20 × 100 = 85%. Germination rises from 5 to 25 °C, then falls at 35 and 45 °C.",
           "answerAr": "الرسم الخطي مناسب لعرض العلاقة بين الحرارة والإنبات. وعند ٢٥ درجة مئوية تنبت ١٧ بذرة من أصل ٢٠، أي ٨٥٪.\nيزداد الإنبات من ٥ إلى ٢٥ درجة مئوية، ثم ينخفض عند درجتي ٣٥ و٤٥.",
           "source": "Final EOT Coverage p.53 Mock 1 Q24(c)",
-          "figures": null
+          "figures": null,
+          "dataTable": {
+            "headers": ["Temperature • درجة الحرارة", "Germinated • البذور النابتة"],
+            "rows": [["5 °C", "2 / 20"], ["15 °C", "8 / 20"], ["25 °C", "17 / 20"], ["35 °C", "12 / 20"], ["45 °C", "1 / 20"]]
+          }
         },
         {
           "label": "D",
