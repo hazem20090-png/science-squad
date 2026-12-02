@@ -5,7 +5,7 @@ const safe10=(value='')=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'
 const list10=value=>Array.isArray(value)?value:(value?[value]:[]);
 init10VisitorCounter();
 
-fetch('science10-questions.json?v=20261202-4',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('science10 data');return response.json()}).then(data=>{
+fetch('science10-questions.json?v=20261203-1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('science10 data');return response.json()}).then(data=>{
   if(data.mcq?.length!==50||data.written?.length!==15||data.written.reduce((sum,group)=>sum+group.parts.length,0)!==45)throw new Error('invalid science10 data');
   science10State.data=data;bind10Home();reveal10();
 }).catch(()=>science10Root.innerHTML='<section class="science-load-error"><h2>تعذّر تحميل أسئلة العاشر</h2><button onclick="location.reload()">إعادة التحميل</button></section>');
