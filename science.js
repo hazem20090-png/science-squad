@@ -4,7 +4,7 @@ const scienceHome=scienceRoot.innerHTML;
 const safeScience=(value='')=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const scienceList=value=>Array.isArray(value)?value:(value?[value]:[]);
 
-fetch('science-questions.json?v=20261202-1',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('science data');return r.json()}).then(data=>{
+fetch('science-questions.json?v=20261202-2',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('science data');return r.json()}).then(data=>{
   if(data.mcq?.length!==40||data.written?.length!==8)throw new Error('invalid science data');
   scienceState.data=data;bindScienceHome();revealScience();
 }).catch(()=>scienceRoot.innerHTML='<section class="science-load-error"><h2>تعذّر تحميل أسئلة العلوم</h2><button onclick="location.reload()">إعادة التحميل</button></section>');
