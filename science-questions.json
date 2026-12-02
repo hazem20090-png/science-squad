@@ -1,0 +1,1510 @@
+{
+  "id": "9g-science",
+  "labelEn": "Grade 9 General Science",
+  "labelAr": "الصف التاسع عام — العلوم",
+  "topicEn": "Ecology and Scientific Practice",
+  "topicAr": "علم البيئة والممارسة العلمية",
+  "mcq": [
+    {
+      "id": 1,
+      "answer": "A",
+      "promptEn": "A symbiotic relationship in which one organism benefits at the expense of another is:",
+      "promptAr": "ما اسم العلاقة التكافلية التي يستفيد فيها كائن حي،\nبينما يتضرر الكائن الآخر؟",
+      "objectiveEn": "Q1  Explain and predict patterns of interactions among organisms across multiple ecosystems",
+      "objectiveAr": "تفسير أنماط التفاعلات بين الكائنات الحية في أنظمة بيئية متعددة والتنبؤ بها.",
+      "source": "MCQ p.2 Q6",
+      "options": {
+        "A": {
+          "en": "parasitism",
+          "ar": "التطفل"
+        },
+        "B": {
+          "en": "commensalism",
+          "ar": "التعايش"
+        },
+        "C": {
+          "en": "competition",
+          "ar": "التنافس"
+        },
+        "D": {
+          "en": "mutualism",
+          "ar": "تبادل المنفعة"
+        }
+      },
+      "figures": "assets/figures/9g/q1.png",
+      "explanationEn": "The parasite benefits while its host is harmed.",
+      "explanationAr": "في التطفل، يحصل الطفيل على منفعة، بينما يتضرر الكائن المضيف."
+    },
+    {
+      "id": 2,
+      "answer": "A",
+      "promptEn": "Why is the case in Figure 11 unusual?",
+      "promptAr": "في الشكل ١١، لماذا تُعد علاقة الدبابير باليرقة غير معتادة؟",
+      "objectiveEn": "Q1  Explain and predict patterns of interactions among organisms across multiple ecosystems",
+      "objectiveAr": "تفسير أنماط التفاعلات بين الكائنات الحية في أنظمة بيئية متعددة والتنبؤ بها.",
+      "source": "MCQ p.2 Q9",
+      "options": {
+        "A": {
+          "en": "The wasps will most likely kill their host",
+          "ar": "من المرجح أن تقتل الدبابير اليرقة المضيفة"
+        },
+        "B": {
+          "en": "Both organisms benefit",
+          "ar": "يستفيد الكائنان معًا"
+        },
+        "C": {
+          "en": "Neither organism is affected",
+          "ar": "لا يتأثر أي من الكائنين"
+        },
+        "D": {
+          "en": "The hornworm benefits from the wasps",
+          "ar": "تستفيد اليرقة من الدبابير"
+        }
+      },
+      "figures": "assets/figures/9g/q2.png",
+      "explanationEn": "In this example the developing wasps are likely to kill the hornworm host.",
+      "explanationAr": "في هذا المثال، تنمو الدبابير على حساب اليرقة المضيفة، وقد تؤدي إلى موتها."
+    },
+    {
+      "id": 3,
+      "answer": "B",
+      "promptEn": "Which statement best explains why photosynthesis and cellular respiration are complementary?",
+      "promptAr": "أي العبارات الآتية تفسر كيف تتكامل عمليتا البناء الضوئي والتنفس الخلوي؟",
+      "objectiveEn": "Q2  Describe the complementary process of cellular respiration and photosynthesis with respect to the flow of energy and the cycling of matter within ecosystems.",
+      "objectiveAr": "وصف التكامل بين التنفس الخلوي والبناء الضوئي من حيث تدفق الطاقة ودوران المادة داخل الأنظمة البيئية.",
+      "source": "Exam Blueprint p.5 Q2.1",
+      "options": {
+        "A": {
+          "en": "Both processes occur only in animals",
+          "ar": "تحدث العمليتان في الحيوانات فقط"
+        },
+        "B": {
+          "en": "The products of one process are the reactants of the other",
+          "ar": "نواتج إحدى العمليتين هي المواد المتفاعلة في الأخرى"
+        },
+        "C": {
+          "en": "Both processes release oxygen",
+          "ar": "تطلق العمليتان الأكسجين"
+        },
+        "D": {
+          "en": "Both processes need light",
+          "ar": "تحتاج العمليتان إلى الضوء"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Photosynthesis makes glucose and oxygen. Respiration uses them and returns carbon dioxide and water.",
+      "explanationAr": "ينتج البناء الضوئي الجلوكوز والأكسجين. ويستخدمهما التنفس الخلوي لإنتاج ثاني أكسيد الكربون والماء؛ لذلك تُكمل العمليتان بعضهما."
+    },
+    {
+      "id": 4,
+      "answer": "A",
+      "promptEn": "How does energy move through each step of a food chain?",
+      "promptAr": "كيف تنتقل الطاقة من مستوى إلى آخر في السلسلة الغذائية؟",
+      "objectiveEn": "Q2  Describe the complementary process of cellular respiration and photosynthesis with respect to the flow of energy and the cycling of matter within ecosystems.",
+      "objectiveAr": "وصف التكامل بين التنفس الخلوي والبناء الضوئي من حيث تدفق الطاقة ودوران المادة داخل الأنظمة البيئية.",
+      "source": "Exam Blueprint p.6 Q2.5",
+      "options": {
+        "A": {
+          "en": "Photosynthesis stores light energy in glucose, and cellular respiration releases it for each organism",
+          "ar": "يخزن البناء الضوئي طاقة الضوء في الجلوكوز، ويحررها التنفس الخلوي"
+        },
+        "B": {
+          "en": "Cellular respiration produces light energy for the next level",
+          "ar": "ينتج التنفس الخلوي طاقة ضوئية للمستوى التالي"
+        },
+        "C": {
+          "en": "Energy is recycled back to the Sun",
+          "ar": "تُعاد الطاقة إلى الشمس لتُستخدم من جديد"
+        },
+        "D": {
+          "en": "Consumers carry out photosynthesis",
+          "ar": "تقوم المستهلكات بالبناء الضوئي"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Photosynthesis stores chemical energy in glucose. Cellular respiration releases usable energy for living processes.",
+      "explanationAr": "يخزن البناء الضوئي الطاقة في الجلوكوز، ثم يحرر التنفس الخلوي هذه الطاقة لتستخدمها الكائنات في عملياتها الحيوية."
+    },
+    {
+      "id": 5,
+      "answer": "C",
+      "promptEn": "Analyze the roles of photosynthesis and cellular respiration in the carbon cycle. Which statement is correct?",
+      "promptAr": "ادرس دورة الكربون في الشكل. أي عبارة تصف دور البناء الضوئي والتنفس الخلوي وصفًا صحيحًا؟",
+      "objectiveEn": "Q3  Explain that photosynthesis and cellular respiration are important components of the carbon cycle.",
+      "objectiveAr": "تفسير أن البناء الضوئي والتنفس الخلوي مكونان مهمان في دورة الكربون.",
+      "source": "Exam Blueprint p.9 Q3.5",
+      "options": {
+        "A": {
+          "en": "Both remove carbon from the atmosphere",
+          "ar": "تزيل العمليتان الكربون من الغلاف الجوي"
+        },
+        "B": {
+          "en": "Both add carbon to the atmosphere",
+          "ar": "تضيف العمليتان الكربون إلى الغلاف الجوي"
+        },
+        "C": {
+          "en": "Photosynthesis removes CO₂ from the air, while respiration returns CO₂ to the air",
+          "ar": "يمتص البناء الضوئي ثاني أكسيد الكربون، ويعيده التنفس إلى الهواء"
+        },
+        "D": {
+          "en": "Respiration stores carbon in limestone",
+          "ar": "يخزن التنفس الكربون في الحجر الجيري"
+        }
+      },
+      "figures": "assets/figures/9g/q5.png",
+      "explanationEn": "The photosynthesis arrow takes CO₂ into plants. The respiration arrow returns CO₂ to the air.",
+      "explanationAr": "تمتص النباتات ثاني أكسيد الكربون خلال البناء الضوئي، ويعيد التنفس الخلوي هذا الغاز إلى الهواء."
+    },
+    {
+      "id": 6,
+      "answer": "D",
+      "promptEn": "During photosynthesis, plants and algae convert carbon dioxide and water into carbohydrates and release:",
+      "promptAr": "تحوّل النباتات والطحالب ثاني أكسيد الكربون والماء إلى كربوهيدرات خلال البناء الضوئي. ما الغاز الذي تطلقه؟",
+      "objectiveEn": "Q3  Explain that photosynthesis and cellular respiration are important components of the carbon cycle.",
+      "objectiveAr": "تفسير أن البناء الضوئي والتنفس الخلوي مكونان مهمان في دورة الكربون.",
+      "source": "MCQ p.4 Q16",
+      "options": {
+        "A": {
+          "en": "phosphorus",
+          "ar": "الفوسفور"
+        },
+        "B": {
+          "en": "nitrogen",
+          "ar": "النيتروجين"
+        },
+        "C": {
+          "en": "methane",
+          "ar": "الميثان"
+        },
+        "D": {
+          "en": "oxygen",
+          "ar": "الأكسجين"
+        }
+      },
+      "figures": "assets/figures/9g/q6.png",
+      "explanationEn": "Photosynthesis produces carbohydrates and releases oxygen.",
+      "explanationAr": "تنتج النباتات والطحالب الكربوهيدرات خلال البناء الضوئي، وتطلق الأكسجين."
+    },
+    {
+      "id": 7,
+      "answer": "B",
+      "promptEn": "In a model of the carbon cycle, which arrow should connect the atmosphere to the biosphere?",
+      "promptAr": "في نموذج دورة الكربون، أي عملية يمثلها السهم المتجه من الغلاف الجوي إلى الغلاف الحيوي؟",
+      "objectiveEn": "Q4  Develop a model to illustrate the role of photosynthesis in the cycling of carbon among the biosphere, atmosphere, hydrosphere, and geosphere",
+      "objectiveAr": "تطوير نموذج يوضح دور البناء الضوئي في دوران الكربون بين الغلاف الحيوي والغلاف الجوي والغلاف المائي والغلاف الصخري.",
+      "source": "Exam Blueprint p.12 Q4.1",
+      "options": {
+        "A": {
+          "en": "Combustion",
+          "ar": "الاحتراق"
+        },
+        "B": {
+          "en": "Photosynthesis",
+          "ar": "البناء الضوئي"
+        },
+        "C": {
+          "en": "Respiration",
+          "ar": "التنفس"
+        },
+        "D": {
+          "en": "Decay",
+          "ar": "التحلل"
+        }
+      },
+      "figures": "assets/figures/9g/q7.png",
+      "explanationEn": "Photosynthesis moves carbon from atmospheric CO₂ into living producers.",
+      "explanationAr": "ينقل البناء الضوئي الكربون من ثاني أكسيد الكربون الموجود في الهواء إلى الكائنات المنتجة."
+    },
+    {
+      "id": 8,
+      "answer": "A",
+      "promptEn": "Carbon enters a long-term cycle when buried organic matter is converted to:",
+      "promptAr": "يدخل الكربون دورة طويلة الأمد\nعندما تتحول المادة العضوية المدفونة إلى:",
+      "objectiveEn": "Q4  Develop a model to illustrate the role of photosynthesis in the cycling of carbon among the biosphere, atmosphere, hydrosphere, and geosphere",
+      "objectiveAr": "تطوير نموذج يوضح دور البناء الضوئي في دوران الكربون بين الغلاف الحيوي والغلاف الجوي والغلاف المائي والغلاف الصخري.",
+      "source": "MCQ p.4 Q20",
+      "options": {
+        "A": {
+          "en": "fossil fuels",
+          "ar": "وقود أحفوري"
+        },
+        "B": {
+          "en": "oxygen",
+          "ar": "أكسجين"
+        },
+        "C": {
+          "en": "carbon dioxide gas",
+          "ar": "غاز ثاني أكسيد الكربون"
+        },
+        "D": {
+          "en": "bicarbonate in rain",
+          "ar": "بيكربونات في المطر"
+        }
+      },
+      "figures": "assets/figures/9g/q8.png",
+      "explanationEn": "Buried organic matter can become coal, oil or natural gas over long periods.",
+      "explanationAr": "يمكن أن تتحول المادة العضوية المدفونة، خلال فترات طويلة، إلى الفحم أو النفط أو الغاز الطبيعي."
+    },
+    {
+      "id": 9,
+      "answer": "A",
+      "promptEn": "The watering hole in Figure 2 is a habitat rich in:",
+      "promptAr": "يتميز موطن الحيوانات عند مورد الماء في الشكل ٢ بارتفاع:",
+      "objectiveEn": "Q5  Conclude that biodiversity is the diversity of life on Earth, including diversity within each type of plant and animal species",
+      "objectiveAr": "استنتاج أن التنوع الحيوي هو تنوع الحياة على الأرض، ويشمل التنوع داخل كل نوع من أنواع النباتات والحيوانات.",
+      "source": "MCQ p.6 Q27",
+      "options": {
+        "A": {
+          "en": "species diversity",
+          "ar": "تنوع الأنواع"
+        },
+        "B": {
+          "en": "a single species",
+          "ar": "نوع واحد"
+        },
+        "C": {
+          "en": "abiotic factors only",
+          "ar": "العوامل غير الحيوية فقط"
+        },
+        "D": {
+          "en": "invasive species",
+          "ar": "الأنواع الدخيلة"
+        }
+      },
+      "figures": "assets/figures/9g/q9.png",
+      "explanationEn": "Several different species share the watering hole. This illustrates species diversity.",
+      "explanationAr": "تعيش أنواع مختلفة من الحيوانات في هذا الموطن وتستخدم مورد الماء نفسه؛ وهذا يدل على تنوع الأنواع."
+    },
+    {
+      "id": 10,
+      "answer": "B",
+      "promptEn": "The variety of colors in beetles is an example of:",
+      "promptAr": "على ماذا يدل اختلاف ألوان الخنافس التي تنتمي إلى النوع نفسه؟",
+      "objectiveEn": "Q5  Conclude that biodiversity is the diversity of life on Earth, including diversity within each type of plant and animal species",
+      "objectiveAr": "استنتاج أن التنوع الحيوي هو تنوع الحياة على الأرض، ويشمل التنوع داخل كل نوع من أنواع النباتات والحيوانات.",
+      "source": "MCQ p.6 Q29",
+      "options": {
+        "A": {
+          "en": "species diversity",
+          "ar": "تنوع الأنواع"
+        },
+        "B": {
+          "en": "genetic diversity",
+          "ar": "التنوع الجيني"
+        },
+        "C": {
+          "en": "biological magnification",
+          "ar": "التضخم الحيوي"
+        },
+        "D": {
+          "en": "ecosystem diversity",
+          "ar": "تنوع الأنظمة البيئية"
+        }
+      },
+      "figures": "assets/figures/9g/q10.png",
+      "explanationEn": "Different inherited colours within the same species illustrate genetic diversity.",
+      "explanationAr": "اختلاف الألوان الوراثية بين أفراد النوع نفسه مثال على التنوع الجيني."
+    },
+    {
+      "id": 11,
+      "answer": "B",
+      "promptEn": "Genetic diversity within a population increases the chance that:",
+      "promptAr": "ما النتيجة التي تزداد احتمالية حدوثها عندما يكون التنوع الجيني مرتفعًا داخل الجماعة الحيوية؟",
+      "objectiveEn": "Q6  Describe ways in which biodiversity within species is important for maintaining the resilience of those species",
+      "objectiveAr": "وصف أهمية التنوع الحيوي داخل الأنواع في المحافظة على قدرتها على مقاومة الاضطرابات والتعافي منها.",
+      "source": "MCQ p.6 Q30",
+      "options": {
+        "A": {
+          "en": "all individuals will die",
+          "ar": "يموت جميع الأفراد"
+        },
+        "B": {
+          "en": "some individuals will survive changing conditions or disease",
+          "ar": "يبقى بعض الأفراد رغم تغير الظروف أو انتشار المرض"
+        },
+        "C": {
+          "en": "the species will become invasive",
+          "ar": "يصبح النوع دخيلًا"
+        },
+        "D": {
+          "en": "the habitat will be destroyed",
+          "ar": "يتدمر الموطن"
+        }
+      },
+      "figures": "assets/figures/9g/q11.png",
+      "explanationEn": "Some individuals may carry traits that help them survive a new disease or environmental change.",
+      "explanationAr": "قد يمتلك بعض الأفراد صفات وراثية تساعدهم على مقاومة المرض أو تحمل الظروف البيئية الجديدة."
+    },
+    {
+      "id": 12,
+      "answer": "A",
+      "promptEn": "Biodiversity should be maintained to preserve:",
+      "promptAr": "ما الذي نُحافظ عليه عند حماية التنوع الحيوي؟",
+      "objectiveEn": "Q6  Describe ways in which biodiversity within species is important for maintaining the resilience of those species",
+      "objectiveAr": "وصف أهمية التنوع الحيوي داخل الأنواع في المحافظة على قدرتها على مقاومة الاضطرابات والتعافي منها.",
+      "source": "MCQ p.8 Q39",
+      "options": {
+        "A": {
+          "en": "the reservoir of genes that might be needed in the future",
+          "ar": "مخزون الجينات التي قد نحتاج إليها مستقبلًا"
+        },
+        "B": {
+          "en": "only the most beautiful species",
+          "ar": "أجمل الأنواع فقط"
+        },
+        "C": {
+          "en": "invasive species",
+          "ar": "الأنواع الدخيلة"
+        },
+        "D": {
+          "en": "only the largest species",
+          "ar": "أكبر الأنواع فقط"
+        }
+      },
+      "figures": "assets/figures/9g/q12.png",
+      "explanationEn": "Biodiversity preserves a reservoir of genes. Wild teosinte is a source example of useful resistance genes.",
+      "explanationAr": "يحافظ التنوع الحيوي على جينات قد نحتاج إليها مستقبلًا. ويُعد نبات التيوسنت البري مثالًا على مصدر لجينات مقاومة مفيدة."
+    },
+    {
+      "id": 13,
+      "answer": "A",
+      "promptEn": "Which statement explains why sustaining biodiversity is essential to life on Earth?",
+      "promptAr": "لماذا يُعد الحفاظ على التنوع الحيوي ضروريًا لاستمرار الحياة على الأرض؟",
+      "objectiveEn": "Q7  Describe ways in which biodiversity within and among communities is important for maintaining the resilience of these communities",
+      "objectiveAr": "وصف أهمية التنوع الحيوي داخل المجتمعات الحيوية وفيما بينها في المحافظة على قدرتها على مقاومة الاضطرابات والتعافي منها.",
+      "source": "Exam Blueprint p.19 Q6.3",
+      "options": {
+        "A": {
+          "en": "It makes ecosystems more stable and provides resources such as food and medicine",
+          "ar": "يجعل الأنظمة البيئية أكثر استقرارًا ويوفر موارد مثل الغذاء والدواء"
+        },
+        "B": {
+          "en": "It reduces the number of species",
+          "ar": "يقلل عدد الأنواع"
+        },
+        "C": {
+          "en": "It removes all predators",
+          "ar": "يزيل جميع المفترسات"
+        },
+        "D": {
+          "en": "It increases pollution",
+          "ar": "يزيد التلوث"
+        }
+      },
+      "figures": "assets/figures/9g/q13.png",
+      "explanationEn": "Biodiversity helps maintain stable communities and the resources on which organisms depend.",
+      "explanationAr": "يساعد التنوع الحيوي على استقرار المجتمعات الحيوية واستمرار الموارد التي تعتمد عليها الكائنات الحية."
+    },
+    {
+      "id": 14,
+      "answer": "B",
+      "promptEn": "Which statement explains why the health of a species is closely tied to the health of its habitat?",
+      "promptAr": "لماذا ترتبط صحة النوع الحي ارتباطًا وثيقًا بصحة موطنه؟",
+      "objectiveEn": "Q7  Describe ways in which biodiversity within and among communities is important for maintaining the resilience of these communities",
+      "objectiveAr": "وصف أهمية التنوع الحيوي داخل المجتمعات الحيوية وفيما بينها في المحافظة على قدرتها على مقاومة الاضطرابات والتعافي منها.",
+      "source": "Exam Blueprint p.20 Q7.3",
+      "options": {
+        "A": {
+          "en": "Species do not depend on their habitat",
+          "ar": "لا تعتمد الأنواع على مواطنها"
+        },
+        "B": {
+          "en": "A species depends on its habitat for food, water and shelter",
+          "ar": "يعتمد النوع على موطنه للحصول على الغذاء والماء والمأوى"
+        },
+        "C": {
+          "en": "Habitats never change",
+          "ar": "لا تتغير المواطن أبدًا"
+        },
+        "D": {
+          "en": "Only plants need habitats",
+          "ar": "تحتاج النباتات وحدها إلى مواطن"
+        }
+      },
+      "figures": "assets/figures/9g/q14.png",
+      "explanationEn": "A healthy habitat maintains resources and conditions needed by its populations.",
+      "explanationAr": "يوفر الموطن السليم الغذاء والماء والمأوى والظروف المناسبة لبقاء الكائنات التي تعيش فيه."
+    },
+    {
+      "id": 15,
+      "answer": "B",
+      "promptEn": "A population of moths has light and dark individuals. Trees darken because of pollution. Which moths are most likely to survive?",
+      "promptAr": "تضم جماعة من العث أفرادًا فاتحة اللون وأخرى داكنة. إذا أصبح لحاء الأشجار داكنًا بسبب التلوث، فأيها أرجح بقاءً؟",
+      "objectiveEn": "Q8  Construct an explanation based on evidence to describe how the genetic variation of the traits among populations increases the survival probability of some individuals in a specific environment",
+      "objectiveAr": "بناء تفسير قائم على الأدلة يوضح كيف يزيد التباين الجيني للصفات بين الجماعات من احتمال بقاء بعض الأفراد في بيئة محددة.",
+      "source": "Exam Blueprint p.22 Q8.3",
+      "options": {
+        "A": {
+          "en": "Light moths",
+          "ar": "العث الفاتح"
+        },
+        "B": {
+          "en": "Dark moths",
+          "ar": "العث الداكن"
+        },
+        "C": {
+          "en": "Both equally",
+          "ar": "كلا اللونين له فرصة البقاء نفسها"
+        },
+        "D": {
+          "en": "Neither",
+          "ar": "لا ينجو أي منهما"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Dark moths are less visible on dark bark and are less likely to be eaten by visual predators.",
+      "explanationAr": "يصعب على المفترسات رؤية العث الداكن فوق اللحاء الداكن؛ لذلك تقل احتمالية افتراسه وتزداد فرص بقائه."
+    },
+    {
+      "id": 16,
+      "answer": "B",
+      "promptEn": "Genetic variation helps a species survive because it ...",
+      "promptAr": "يساعد التباين الجيني أفراد النوع على البقاء؛ لأنه:",
+      "objectiveEn": "Q8  Construct an explanation based on evidence to describe how the genetic variation of the traits among populations increases the survival probability of some individuals in a specific environment",
+      "objectiveAr": "بناء تفسير قائم على الأدلة يوضح كيف يزيد التباين الجيني للصفات بين الجماعات من احتمال بقاء بعض الأفراد في بيئة محددة.",
+      "source": "Exam Blueprint p.23 Q8.5",
+      "options": {
+        "A": {
+          "en": "guarantees every individual will survive",
+          "ar": "يضمن بقاء كل فرد"
+        },
+        "B": {
+          "en": "increases the chance that some individuals have traits suited to new conditions",
+          "ar": "يزيد فرصة امتلاك بعض الأفراد صفات تناسب الظروف الجديدة"
+        },
+        "C": {
+          "en": "stops the environment from changing",
+          "ar": "يمنع البيئة من التغير"
+        },
+        "D": {
+          "en": "reduces the number of offspring",
+          "ar": "يقلل عدد أفراد النسل"
+        }
+      },
+      "figures": "assets/figures/9g/q16.png",
+      "explanationEn": "Some inherited traits suit new conditions better, so their carriers have a greater chance of surviving.",
+      "explanationAr": "قد يحمل بعض الأفراد صفات وراثية تلائم الظروف الجديدة، فتزداد فرص بقائهم."
+    },
+    {
+      "id": 17,
+      "answer": "B",
+      "promptEn": "According to Figure 13, the smaller the habitat patch:",
+      "promptAr": "وفقًا للشكل ١٣، ماذا يحدث عند تقلص مساحة الموطن؟",
+      "objectiveEn": "Q9  Construct an argument supported by empirical evidence that changes to physical or biological components of an ecosystem affect its populations",
+      "objectiveAr": "بناء حجة مدعومة بأدلة تجريبية تبين أن التغيرات في المكونات الفيزيائية أو الحيوية للنظام البيئي تؤثر في جماعاته الحيوية.",
+      "source": "MCQ p.10 Q46",
+      "options": {
+        "A": {
+          "en": "the more interior habitat remains",
+          "ar": "تزداد مساحة الموطن الداخلي المتبقية"
+        },
+        "B": {
+          "en": "the greater the percentage of habitat subject to edge effects",
+          "ar": "تزداد نسبة الموطن المعرضة لتأثيرات الحواف"
+        },
+        "C": {
+          "en": "the smaller the percentage of edge habitat",
+          "ar": "تقل نسبة الموطن الواقعة عند الحواف"
+        },
+        "D": {
+          "en": "the fewer predators there are",
+          "ar": "قل عدد المفترسات"
+        }
+      },
+      "figures": "assets/figures/9g/q17.png",
+      "explanationEn": "Dividing the habitat increases the proportion near an edge and reduces uninterrupted interior habitat.",
+      "explanationAr": "تجزئة الموطن تزيد نسبة المساحة القريبة من الحواف، وتقلل المساحة الداخلية المتصلة."
+    },
+    {
+      "id": 18,
+      "answer": "C",
+      "promptEn": "Using Figure 6, what does the portion of the graph from 13 °C to 21 °C represent?",
+      "promptAr": "ما الذي يمثله النطاق بين ١٣ و٢١ درجة مئوية في الشكل ٦؟",
+      "objectiveEn": "Q9  Construct an argument supported by empirical evidence that changes to physical or biological components of an ecosystem affect its populations",
+      "objectiveAr": "بناء حجة مدعومة بأدلة تجريبية تبين أن التغيرات في المكونات الفيزيائية أو الحيوية للنظام البيئي تؤثر في جماعاته الحيوية.",
+      "source": "Exam Blueprint p.26 Q9.16",
+      "options": {
+        "A": {
+          "en": "zone of physiological stress",
+          "ar": "منطقة الإجهاد الفسيولوجي"
+        },
+        "B": {
+          "en": "zone of intolerance",
+          "ar": "منطقة عدم التحمل"
+        },
+        "C": {
+          "en": "optimum range",
+          "ar": "المدى الأمثل"
+        },
+        "D": {
+          "en": "upper limit",
+          "ar": "الحد الأعلى"
+        }
+      },
+      "figures": "assets/figures/9g/q18.png",
+      "explanationEn": "The central band is labelled the optimum range. It supports the greatest number of trout.",
+      "explanationAr": "يمثل النطاق الأوسط المدى الأمثل، وفيه يوجد أكبر عدد من أسماك السلمون المرقط."
+    },
+    {
+      "id": 19,
+      "answer": "D",
+      "promptEn": "Invasive species are species that:",
+      "promptAr": "أي وصف ينطبق على الأنواع الدخيلة؟",
+      "objectiveEn": "Q10  Conclude that disruptions to any physical or biological component of an ecosystem can lead to shifts in some or all of its populations",
+      "objectiveAr": "استنتاج أن اضطراب أي مكون فيزيائي أو حيوي في النظام البيئي قد يؤدي إلى تغيرات في بعض جماعاته الحيوية أو جميعها.",
+      "source": "MCQ p.11 Q51",
+      "options": {
+        "A": {
+          "en": "only live in deserts",
+          "ar": "تعيش في الصحارى فقط"
+        },
+        "B": {
+          "en": "never reproduce",
+          "ar": "لا تتكاثر أبدًا"
+        },
+        "C": {
+          "en": "are always native to the area",
+          "ar": "تكون أصلية في المنطقة دائمًا"
+        },
+        "D": {
+          "en": "significantly modify or disrupt the new habitat",
+          "ar": "تغير الموطن الجديد أو تُخل بتوازنه بدرجة كبيرة"
+        }
+      },
+      "figures": "assets/figures/9g/q19.png",
+      "explanationEn": "An invasive species significantly disrupts the habitat it enters. Fire ants are the source example.",
+      "explanationAr": "تُحدث الأنواع الدخيلة تغيرًا كبيرًا في الموطن الجديد أو تُخل بتوازنه. ومن أمثلتها النمل الناري."
+    },
+    {
+      "id": 20,
+      "answer": "B",
+      "promptEn": "Invasive species often reproduce in large numbers because of:",
+      "promptAr": "لماذا تتكاثر الأنواع الدخيلة غالبًا بأعداد كبيرة في موطنها الجديد؟",
+      "objectiveEn": "Q10  Conclude that disruptions to any physical or biological component of an ecosystem can lead to shifts in some or all of its populations",
+      "objectiveAr": "استنتاج أن اضطراب أي مكون فيزيائي أو حيوي في النظام البيئي قد يؤدي إلى تغيرات في بعض جماعاته الحيوية أو جميعها.",
+      "source": "MCQ p.11 Q52",
+      "options": {
+        "A": {
+          "en": "low temperatures",
+          "ar": "انخفاض درجات الحرارة"
+        },
+        "B": {
+          "en": "a lack of predators",
+          "ar": "قلة المفترسات"
+        },
+        "C": {
+          "en": "too much predation",
+          "ar": "شدة الافتراس"
+        },
+        "D": {
+          "en": "a lack of food",
+          "ar": "نقص الغذاء"
+        }
+      },
+      "figures": "assets/figures/9g/q20.png",
+      "explanationEn": "Few natural predators in a new habitat can allow an invasive population to increase rapidly.",
+      "explanationAr": "قلة المفترسات الطبيعية في الموطن الجديد تسمح للأنواع الدخيلة بالتكاثر والانتشار بسرعة."
+    },
+    {
+      "id": 21,
+      "answer": "B",
+      "promptEn": "Which ecosystem is most likely to be the healthiest?",
+      "promptAr": "أي الأنظمة البيئية الآتية يُرجح أن يكون أكثر صحة؟",
+      "objectiveEn": "Q11  Explain that the completeness or integrity of an ecosystem’s biodiversity is often used as a measure of its health",
+      "objectiveAr": "تفسير أن اكتمال التنوع الحيوي للنظام البيئي أو سلامته يُستخدم غالبًا مقياسًا لصحته.",
+      "source": "Exam Blueprint p.30 Q11.1",
+      "options": {
+        "A": {
+          "en": "A field planted with one crop",
+          "ar": "حقل مزروع بمحصول واحد"
+        },
+        "B": {
+          "en": "A forest with many species of plants and animals",
+          "ar": "غابة تضم أنواعًا كثيرة من النباتات والحيوانات"
+        },
+        "C": {
+          "en": "A polluted lake with algal blooms",
+          "ar": "بحيرة ملوثة تنمو فيها الطحالب بكثرة"
+        },
+        "D": {
+          "en": "A parking lot",
+          "ar": "موقف سيارات"
+        }
+      },
+      "figures": null,
+      "explanationEn": "An intact community with many plant and animal species generally maintains more ecological functions.",
+      "explanationAr": "تضم الغابة أنواعًا كثيرة من النباتات والحيوانات، مما يساعد على استمرار وظائف النظام البيئي."
+    },
+    {
+      "id": 22,
+      "answer": "B",
+      "promptEn": "The bar graph shows the number of species found in three ecosystems. Which ecosystem is most likely the healthiest and most stable?",
+      "promptAr": "يوضح الرسم بالأعمدة عدد الأنواع في ثلاثة أنظمة بيئية. أيها يُرجح أن يكون أكثر صحة واستقرارًا؟",
+      "objectiveEn": "Q11  Explain that the completeness or integrity of an ecosystem’s biodiversity is often used as a measure of its health",
+      "objectiveAr": "تفسير أن اكتمال التنوع الحيوي للنظام البيئي أو سلامته يُستخدم غالبًا مقياسًا لصحته.",
+      "source": "Exam Blueprint p.31 Q11.5",
+      "options": {
+        "A": {
+          "en": "Ecosystem X",
+          "ar": "النظام البيئي (X)"
+        },
+        "B": {
+          "en": "Ecosystem Y",
+          "ar": "النظام البيئي (Y)"
+        },
+        "C": {
+          "en": "Ecosystem Z",
+          "ar": "النظام البيئي (Z)"
+        },
+        "D": {
+          "en": "All are equally healthy",
+          "ar": "جميع الأنظمة متساوية في الصحة"
+        }
+      },
+      "figures": "assets/figures/9g/q22.png",
+      "explanationEn": "Y has the highest recorded species richness. Richness is one useful indicator of ecosystem health.",
+      "explanationAr": "يسجل النظام البيئي المشار إليه بالحرف Y أكبر عدد من الأنواع. ويُعد غنى الأنواع أحد مؤشرات صحة النظام البيئي."
+    },
+    {
+      "id": 23,
+      "answer": "B",
+      "promptEn": "About how long does it take an area to recover from a landslide?",
+      "promptAr": "ما الزمن التقريبي اللازم لتعافي منطقة تعرضت لانهيار أرضي؟",
+      "objectiveEn": "Q12  Explain that ecosystems are dynamic in nature and that their characteristics can vary over time",
+      "objectiveAr": "تفسير أن الأنظمة البيئية ديناميكية بطبيعتها وأن خصائصها قد تتغير مع الزمن.",
+      "source": "Exam Blueprint p.32 Q12.1",
+      "options": {
+        "A": {
+          "en": "1 year",
+          "ar": "سنة واحدة"
+        },
+        "B": {
+          "en": "About 10 years",
+          "ar": "نحو ١٠ سنوات"
+        },
+        "C": {
+          "en": "About 1000 years",
+          "ar": "نحو ١٠٠٠ سنة"
+        },
+        "D": {
+          "en": "About 10 000 years",
+          "ar": "نحو ١٠٠٠٠ سنة"
+        }
+      },
+      "figures": "assets/figures/9g/q23.png",
+      "explanationEn": "The landslide point is near 10 years on the recovery-time axis.",
+      "explanationAr": "تقع نقطة الانهيار الأرضي قرب قيمة ١٠ سنوات على محور زمن التعافي."
+    },
+    {
+      "id": 24,
+      "answer": "C",
+      "promptEn": "Which disaster needs the longest recovery time?",
+      "promptAr": "أي الكوارث الآتية يستغرق التعافي منها أطول وقت؟",
+      "objectiveEn": "Q12  Explain that ecosystems are dynamic in nature and that their characteristics can vary over time",
+      "objectiveAr": "تفسير أن الأنظمة البيئية ديناميكية بطبيعتها وأن خصائصها قد تتغير مع الزمن.",
+      "source": "Exam Blueprint p.32 Q12.2",
+      "options": {
+        "A": {
+          "en": "Tree fall",
+          "ar": "سقوط شجرة"
+        },
+        "B": {
+          "en": "Lightning strike",
+          "ar": "ضربة برق"
+        },
+        "C": {
+          "en": "Meteor strike",
+          "ar": "اصطدام نيزك"
+        },
+        "D": {
+          "en": "Forest fire",
+          "ar": "حريق غابة"
+        }
+      },
+      "figures": "assets/figures/9g/q24.png",
+      "explanationEn": "The meteor-strike point is highest on the recovery-time axis among these choices.",
+      "explanationAr": "تقع نقطة اصطدام النيزك في أعلى محور زمن التعافي مقارنة بالكوارث الأخرى الواردة في الخيارات."
+    },
+    {
+      "id": 25,
+      "answer": "C",
+      "promptEn": "A family in a biodiversity hotspot needs to earn a living from the forest. Which solution is the best compromise?",
+      "promptAr": "تعيش أسرة في منطقة غنية بالتنوع الحيوي وتعتمد على الغابة لكسب رزقها. أي حل يوازن بين دخل الأسرة وحماية الغابة؟",
+      "objectiveEn": "Q13  Evaluate competing design solutions for maintaining biodiversity and ecosystem services",
+      "objectiveAr": "تقويم حلول تصميمية متنافسة للمحافظة على التنوع الحيوي وخدمات الأنظمة البيئية.",
+      "source": "Exam Blueprint p.34 Q13.1",
+      "options": {
+        "A": {
+          "en": "Clear-cut the forest for farming",
+          "ar": "إزالة أشجار الغابة بالكامل لاستخدام الأرض في الزراعة"
+        },
+        "B": {
+          "en": "Ban all use of the forest with no support for the family",
+          "ar": "منع استخدام الغابة تمامًا، دون تقديم دعم للأسرة"
+        },
+        "C": {
+          "en": "Develop eco-tourism and sustainable harvesting",
+          "ar": "تطوير السياحة البيئية والحصاد المستدام"
+        },
+        "D": {
+          "en": "Introduce an invasive tree species",
+          "ar": "إدخال نوع من الأشجار الدخيلة"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Eco-tourism and sustainable harvesting can support income while retaining habitat and biodiversity.",
+      "explanationAr": "توفر السياحة البيئية والحصاد المستدام دخلًا للأسرة، مع الحفاظ على الموطن والتنوع الحيوي."
+    },
+    {
+      "id": 26,
+      "answer": "C",
+      "promptEn": "Why do ecologists monitor the number of carp in each body of water?",
+      "promptAr": "لماذا يراقب علماء البيئة أعداد أسماك الشبوط في كل مسطح مائي؟",
+      "objectiveEn": "Q13  Evaluate competing design solutions for maintaining biodiversity and ecosystem services",
+      "objectiveAr": "تقويم حلول تصميمية متنافسة للمحافظة على التنوع الحيوي وخدمات الأنظمة البيئية.",
+      "source": "MCQ p.13 Q64",
+      "options": {
+        "A": {
+          "en": "Carp never eat plants",
+          "ar": "لا تأكل أسماك الشبوط النباتات أبدًا"
+        },
+        "B": {
+          "en": "Carp are too few to matter",
+          "ar": "أعداد الشبوط قليلة جدًا ولا تؤثر في البيئة"
+        },
+        "C": {
+          "en": "Too many carp destroy natural vegetation and change water quality",
+          "ar": "تدمر أعداد الشبوط الكبيرة النباتات الطبيعية وتغير جودة الماء"
+        },
+        "D": {
+          "en": "Carp are parasites",
+          "ar": "أسماك الشبوط طفيليات"
+        }
+      },
+      "figures": "assets/figures/9g/q26.png",
+      "explanationEn": "Biological control needs monitoring. Too many carp can damage native vegetation and change water quality.",
+      "explanationAr": "تتطلب المكافحة الحيوية مراقبة أعداد الشبوط؛ لأن زيادتها قد تدمر النباتات المائية الأصلية وتغير جودة الماء."
+    },
+    {
+      "id": 27,
+      "answer": "D",
+      "promptEn": "In Figure 14, which classroom's temperature reached 20°C first?",
+      "promptAr": "في الشكل ١٤، أي الفصول وصلت حرارته أولًا إلى ٢٠ درجة مئوية؟",
+      "objectiveEn": "Q14  Analyze data obtained from experiments",
+      "objectiveAr": "تحليل البيانات الناتجة من التجارب.",
+      "source": "MCQ p.21 Q101",
+      "options": {
+        "A": {
+          "en": "All at the same time",
+          "ar": "جميع الفصول في الوقت نفسه"
+        },
+        "B": {
+          "en": "Classroom A",
+          "ar": "الفصل (A)"
+        },
+        "C": {
+          "en": "Classroom C",
+          "ar": "الفصل (C)"
+        },
+        "D": {
+          "en": "Classroom B",
+          "ar": "الفصل (B)"
+        }
+      },
+      "figures": "assets/figures/9g/q27.png",
+      "explanationEn": "The line for room B reaches 20 °C before the other room lines.",
+      "explanationAr": "يصل خط الفصل المشار إليه بالحرف B إلى ٢٠ درجة مئوية قبل خطي الفصلين الآخرين."
+    },
+    {
+      "id": 28,
+      "answer": "D",
+      "promptEn": "Which classroom's temperature stayed at the thermostat setting (20°C) after 15 minutes?",
+      "promptAr": "أي الفصول استقرت حرارته عند ٢٠ درجة مئوية بعد ١٥ دقيقة،\nوهي درجة الحرارة المحددة بالمنظم؟",
+      "objectiveEn": "Q14  Analyze data obtained from experiments",
+      "objectiveAr": "تحليل البيانات الناتجة من التجارب.",
+      "source": "MCQ p.21 Q102",
+      "options": {
+        "A": {
+          "en": "Classroom B",
+          "ar": "الفصل (B)"
+        },
+        "B": {
+          "en": "None of them",
+          "ar": "لا ينطبق ذلك على أي فصل"
+        },
+        "C": {
+          "en": "Classroom C",
+          "ar": "الفصل (C)"
+        },
+        "D": {
+          "en": "Classroom A",
+          "ar": "الفصل (A)"
+        }
+      },
+      "figures": "assets/figures/9g/q28.png",
+      "explanationEn": "Room A levels off at the 20 °C thermostat setting.",
+      "explanationAr": "يستقر خط الفصل المشار إليه بالحرف A عند ٢٠ درجة مئوية، وهي الدرجة المحددة بمنظم الحرارة."
+    },
+    {
+      "id": 29,
+      "answer": "B",
+      "promptEn": "Which statement is a testable hypothesis?",
+      "promptAr": "أي العبارات الآتية تمثل فرضية يمكن اختبارها علميًا؟",
+      "objectiveEn": "Q15  Using proper research data, formulate testable hypotheses",
+      "objectiveAr": "صياغة فرضيات قابلة للاختبار باستخدام بيانات بحثية مناسبة.",
+      "source": "Exam Blueprint p.43 Q15.1",
+      "options": {
+        "A": {
+          "en": "Roses are the most beautiful flowers",
+          "ar": "الورود أجمل الأزهار"
+        },
+        "B": {
+          "en": "If plants receive more light, then they will grow taller",
+          "ar": "إذا تلقت النباتات ضوءًا أكثر، فإنها ستزداد طولًا"
+        },
+        "C": {
+          "en": "Plants are interesting",
+          "ar": "النباتات مثيرة للاهتمام"
+        },
+        "D": {
+          "en": "Science is fun",
+          "ar": "العلم ممتع"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Light exposure and plant height can be measured. The other choices are opinions.",
+      "explanationAr": "يمكن قياس كمية الضوء وطول النبات لاختبار هذه الفرضية. أما بقية العبارات فتعبر عن آراء."
+    },
+    {
+      "id": 30,
+      "answer": "B",
+      "promptEn": "If data analysis shows that the results do not support the hypothesis, what should the scientist do?",
+      "promptAr": "إذا لم تدعم نتائج تحليل البيانات الفرضية،\nفما الإجراء الذي ينبغي للعالم اتخاذه؟",
+      "objectiveEn": "Q15  Using proper research data, formulate testable hypotheses",
+      "objectiveAr": "صياغة فرضيات قابلة للاختبار باستخدام بيانات بحثية مناسبة.",
+      "source": "Exam Blueprint p.44 Q15.12",
+      "options": {
+        "A": {
+          "en": "Change the data to match the expectation",
+          "ar": "يغير البيانات لتطابق التوقع"
+        },
+        "B": {
+          "en": "Modify the hypothesis and form a new testable one",
+          "ar": "يعدل الفرضية ويصوغ فرضية جديدة قابلة للاختبار"
+        },
+        "C": {
+          "en": "Treat the unsupported hypothesis as a general law",
+          "ar": "يعد الفرضية غير المدعومة قانونًا علميًا عامًا"
+        },
+        "D": {
+          "en": "Stop the research and cancel the hypothesis",
+          "ar": "يوقف البحث ويلغي الفرضية"
+        }
+      },
+      "figures": "assets/figures/9g/q30.png",
+      "explanationEn": "The unsupported branch returns to modifying the hypothesis and testing a new explanation.",
+      "explanationAr": "عندما لا تدعم النتائج الفرضية، تُعدّل الفرضية وتُصاغ فرضية جديدة قابلة للاختبار."
+    },
+    {
+      "id": 31,
+      "answer": "C",
+      "promptEn": "According to Figure 3, the first step in a scientific investigation is to:",
+      "promptAr": "وفقًا للشكل ٣، ما الخطوة الأولى في الاستقصاء العلمي؟",
+      "objectiveEn": "Q16  Follow the common steps of scientific methods in proposing solutions to problems, systematically test them and evaluate the results of tests",
+      "objectiveAr": "اتباع الخطوات الشائعة للطرائق العلمية لاقتراح حلول للمشكلات، واختبارها بصورة منظمة، وتقويم نتائج الاختبارات.",
+      "source": "MCQ p.14 Q67",
+      "options": {
+        "A": {
+          "en": "analyze data",
+          "ar": "تحليل البيانات"
+        },
+        "B": {
+          "en": "draw conclusions",
+          "ar": "استخلاص النتائج"
+        },
+        "C": {
+          "en": "state the problem",
+          "ar": "تحديد المشكلة"
+        },
+        "D": {
+          "en": "test the hypothesis",
+          "ar": "اختبار الفرضية"
+        }
+      },
+      "figures": "assets/figures/9g/q31.png",
+      "explanationEn": "The first box in the flowchart is State the problem.",
+      "explanationAr": "يبدأ مخطط خطوات الاستقصاء العلمي بتحديد المشكلة."
+    },
+    {
+      "id": 32,
+      "answer": "A",
+      "promptEn": "According to Figure 3, which step comes immediately after \"Gather information\"?",
+      "promptAr": "وفقًا للشكل ٣، ما الخطوة التي تأتي مباشرة بعد جمع المعلومات؟",
+      "objectiveEn": "Q16  Follow the common steps of scientific methods in proposing solutions to problems, systematically test them and evaluate the results of tests",
+      "objectiveAr": "اتباع الخطوات الشائعة للطرائق العلمية لاقتراح حلول للمشكلات، واختبارها بصورة منظمة، وتقويم نتائج الاختبارات.",
+      "source": "MCQ p.14 Q68",
+      "options": {
+        "A": {
+          "en": "Form a hypothesis",
+          "ar": "صياغة فرضية"
+        },
+        "B": {
+          "en": "Draw conclusions",
+          "ar": "استخلاص النتائج"
+        },
+        "C": {
+          "en": "Analyze data",
+          "ar": "تحليل البيانات"
+        },
+        "D": {
+          "en": "Test the hypothesis",
+          "ar": "اختبار الفرضية"
+        }
+      },
+      "figures": "assets/figures/9g/q32.png",
+      "explanationEn": "The flowchart connects Gather information to Form a hypothesis.",
+      "explanationAr": "يوضح المخطط أن صياغة الفرضية تأتي مباشرة بعد جمع المعلومات."
+    },
+    {
+      "id": 33,
+      "answer": "D",
+      "promptEn": "In the survey of 72 buildings, 18 use steam. What angle represents steam on the circle graph?",
+      "promptAr": "يستخدم ١٨ مبنى من أصل ٧٢ البخار.\nما زاوية قطاع البخار في الرسم الدائري؟",
+      "objectiveEn": "Q17  Use adapted arithmetic to the given data to build logical interpretations about the natural phenomena",
+      "objectiveAr": "استخدام العمليات الحسابية المناسبة للبيانات المعطاة لبناء تفسيرات منطقية للظواهر الطبيعية.",
+      "source": "MCQ p.24 Q118",
+      "options": {
+        "A": {
+          "en": "25°",
+          "ar": "٢٥ درجة"
+        },
+        "B": {
+          "en": "45°",
+          "ar": "٤٥ درجة"
+        },
+        "C": {
+          "en": "180°",
+          "ar": "١٨٠ درجة"
+        },
+        "D": {
+          "en": "90°",
+          "ar": "٩٠ درجة"
+        }
+      },
+      "figures": "assets/figures/9g/q33.png",
+      "explanationEn": "Angle = 18 ÷ 72 × 360° = 90°.",
+      "explanationAr": "يمثل البخار ربع المباني؛ لأن ١٨ من أصل ٧٢ تساوي الربع. لذا تكون زاوية القطاع ٩٠ درجة."
+    },
+    {
+      "id": 34,
+      "answer": "B",
+      "promptEn": "If 50 percent of 72 buildings use gas, how many buildings use gas?",
+      "promptAr": "إذا استخدم ٥٠٪ من ٧٢ مبنى الغاز،\nفكم مبنى يستخدم الغاز؟",
+      "objectiveEn": "Q17  Use adapted arithmetic to the given data to build logical interpretations about the natural phenomena",
+      "objectiveAr": "استخدام العمليات الحسابية المناسبة للبيانات المعطاة لبناء تفسيرات منطقية للظواهر الطبيعية.",
+      "source": "MCQ p.24 Q119",
+      "options": {
+        "A": {
+          "en": "72",
+          "ar": "٧٢"
+        },
+        "B": {
+          "en": "36",
+          "ar": "٣٦"
+        },
+        "C": {
+          "en": "18",
+          "ar": "١٨"
+        },
+        "D": {
+          "en": "50",
+          "ar": "٥٠"
+        }
+      },
+      "figures": "assets/figures/9g/q34.png",
+      "explanationEn": "Number using gas = 0.50 × 72 = 36 buildings.",
+      "explanationAr": "نصف العدد ٧٢ يساوي ٣٦؛ إذن يستخدم الغاز ٣٦ مبنى."
+    },
+    {
+      "id": 35,
+      "answer": "D",
+      "promptEn": "According to Figure 10, one meter is:",
+      "promptAr": "وفقًا للشكل ١٠، كيف يُقارن طول المتر الواحد بطول الياردة؟",
+      "objectiveEn": "Q18  Explain the scientific tools and techniques used to conduct accurate measurements",
+      "objectiveAr": "شرح الأدوات والتقنيات العلمية المستخدمة لإجراء قياسات دقيقة.",
+      "source": "MCQ p.19 Q94",
+      "options": {
+        "A": {
+          "en": "twice as long as a yard",
+          "ar": "يساوي ضعف طول الياردة"
+        },
+        "B": {
+          "en": "exactly equal to one yard",
+          "ar": "يساوي الياردة تمامًا"
+        },
+        "C": {
+          "en": "slightly shorter than one yard",
+          "ar": "أقصر قليلًا من الياردة"
+        },
+        "D": {
+          "en": "slightly longer than one yard",
+          "ar": "أطول قليلًا من الياردة"
+        }
+      },
+      "figures": "assets/figures/9g/q35.png",
+      "explanationEn": "The meterstick extends slightly beyond the yardstick.",
+      "explanationAr": "تتجاوز نهاية مسطرة المتر نهاية مسطرة الياردة قليلًا، لذا فالمتر أطول قليلًا من الياردة."
+    },
+    {
+      "id": 36,
+      "answer": "B",
+      "promptEn": "According to Figure 12, the boiling point of water on the Kelvin scale is:",
+      "promptAr": "وفقًا للشكل ١٢، ما درجة غليان الماء على مقياس كلفن؟",
+      "objectiveEn": "Q18  Explain the scientific tools and techniques used to conduct accurate measurements",
+      "objectiveAr": "شرح الأدوات والتقنيات العلمية المستخدمة لإجراء قياسات دقيقة.",
+      "source": "MCQ p.20 Q96",
+      "options": {
+        "A": {
+          "en": "212 K",
+          "ar": "٢١٢ كلفن"
+        },
+        "B": {
+          "en": "373 K",
+          "ar": "٣٧٣ كلفن"
+        },
+        "C": {
+          "en": "100 K",
+          "ar": "١٠٠ كلفن"
+        },
+        "D": {
+          "en": "273 K",
+          "ar": "٢٧٣ كلفن"
+        }
+      },
+      "figures": "assets/figures/9g/q36.png",
+      "explanationEn": "The figure aligns the boiling point at 100 °C, 212 °F and 373 K.",
+      "explanationAr": "يوضح الشكل أن الماء يغلي عند ١٠٠ درجة مئوية، وهي تعادل ٢١٢ درجة فهرنهايت و٣٧٣ كلفن."
+    },
+    {
+      "id": 37,
+      "answer": "A",
+      "promptEn": "How do genetic differences in traits among individuals increase the chance that the population continues in a changing environment?",
+      "promptAr": "كيف يساعد اختلاف الصفات الجينية بين الأفراد على استمرار الجماعة الحيوية عند تغير البيئة؟",
+      "objectiveEn": "Q19  Construct an explanation based on evidence to describe how the genetic variation of the traits among populations increases the reproduction probability of some individuals in a specific environment",
+      "objectiveAr": "بناء تفسير قائم على الأدلة يوضح كيف يزيد التباين الجيني للصفات بين الجماعات من احتمال تكاثر بعض الأفراد في بيئة محددة.",
+      "source": "Exam Blueprint p.23 Q8.6",
+      "options": {
+        "A": {
+          "en": "They increase the chance that some individuals survive and reproduce during a disease outbreak or environmental change",
+          "ar": "تزيد فرص بقاء بعض الأفراد وتكاثرهم عند انتشار مرض أو تغير البيئة"
+        },
+        "B": {
+          "en": "They prevent individuals from reproducing or passing on genes",
+          "ar": "تمنع الأفراد من التكاثر أو نقل الجينات"
+        },
+        "C": {
+          "en": "They make all individuals affected by a disease in the same way",
+          "ar": "تجعل جميع الأفراد يتأثرون بالمرض بالطريقة نفسها"
+        },
+        "D": {
+          "en": "They reduce the ability to use new food sources",
+          "ar": "تقلل القدرة على استخدام مصادر غذاء جديدة"
+        }
+      },
+      "figures": null,
+      "explanationEn": "Individuals with suitable inherited traits can survive, reproduce and pass those traits to offspring.",
+      "explanationAr": "تزداد فرص بقاء الأفراد ذوي الصفات المناسبة وتكاثرهم، ثم انتقال هذه الصفات إلى نسلهم."
+    },
+    {
+      "id": 38,
+      "answer": "D",
+      "promptEn": "What happens to a ladybird population with high genetic diversity if its old food source disappears?",
+      "promptAr": "تتميز جماعة من الدعاسيق بتنوع جيني مرتفع. ماذا يحدث إذا اختفى مصدر غذائها المعتاد؟",
+      "objectiveEn": "Q19  Construct an explanation based on evidence to describe how the genetic variation of the traits among populations increases the reproduction probability of some individuals in a specific environment",
+      "objectiveAr": "بناء تفسير قائم على الأدلة يوضح كيف يزيد التباين الجيني للصفات بين الجماعات من احتمال تكاثر بعض الأفراد في بيئة محددة.",
+      "source": "Exam Blueprint p.23 Q8.7",
+      "options": {
+        "A": {
+          "en": "Its genes disappear",
+          "ar": "تختفي جيناتها"
+        },
+        "B": {
+          "en": "The beetles become autotrophs",
+          "ar": "تصبح الخنافس ذاتية التغذية"
+        },
+        "C": {
+          "en": "The whole population dies the same day",
+          "ar": "تموت الجماعة كلها في اليوم نفسه"
+        },
+        "D": {
+          "en": "Individuals with genetic traits that let them eat a new food source survive and reproduce",
+          "ar": "يبقى ويتكاثر الأفراد القادرون وراثيًا على تناول غذاء جديد"
+        }
+      },
+      "figures": "assets/figures/9g/q38.png",
+      "explanationEn": "Individuals able to use a new food source survive to breed and pass their useful traits to offspring.",
+      "explanationAr": "يبقى الأفراد القادرون على الاستفادة من مصدر غذاء جديد، ويتكاثرون وينقلون صفاتهم المفيدة إلى نسلهم."
+    },
+    {
+      "id": 39,
+      "answer": "A",
+      "promptEn": "A computer simulation is a type of model that:",
+      "promptAr": "المحاكاة الحاسوبية نوع من النماذج التي:",
+      "objectiveEn": "Q20  show that some scientific investigations lead to the development of technology that can improve our lives and the world around us",
+      "objectiveAr": "توضيح أن بعض الاستقصاءات العلمية تؤدي إلى تطوير تقنيات تحسن حياتنا والعالم من حولنا.",
+      "source": "MCQ p.17 Q84",
+      "options": {
+        "A": {
+          "en": "uses a computer to test a process and collect data",
+          "ar": "تستخدم حاسوبًا لاختبار عملية وجمع البيانات"
+        },
+        "B": {
+          "en": "only works on paper",
+          "ar": "تعمل على الورق فقط"
+        },
+        "C": {
+          "en": "cannot mimic real events",
+          "ar": "لا تستطيع تمثيل أحداث حقيقية"
+        },
+        "D": {
+          "en": "can be touched",
+          "ar": "يمكن لمسها"
+        }
+      },
+      "figures": "assets/figures/9g/q39.png",
+      "explanationEn": "A simulation represents a process on a computer so it can be tested and data can be collected.",
+      "explanationAr": "تمثل المحاكاة عملية حقيقية باستخدام الحاسوب، مما يتيح اختبارها وجمع البيانات عنها."
+    },
+    {
+      "id": 40,
+      "answer": "B",
+      "promptEn": "What is an advantage of the simulator in Figure 7?",
+      "promptAr": "انظر إلى جهاز محاكاة الطيران في الشكل ٧. ما الميزة التي يوفرها للطيارين؟",
+      "objectiveEn": "Q20  show that some scientific investigations lead to the development of technology that can improve our lives and the world around us",
+      "objectiveAr": "توضيح أن بعض الاستقصاءات العلمية تؤدي إلى تطوير تقنيات تحسن حياتنا والعالم من حولنا.",
+      "source": "MCQ p.17 Q85",
+      "options": {
+        "A": {
+          "en": "It makes planes faster",
+          "ar": "يجعل الطائرات أسرع"
+        },
+        "B": {
+          "en": "Pilots can practice flying and harsh weather without leaving the ground",
+          "ar": "التدرب على الطيران في طقس قاسٍ دون مغادرة الأرض"
+        },
+        "C": {
+          "en": "It carries passengers",
+          "ar": "ينقل الركاب"
+        },
+        "D": {
+          "en": "It replaces real airplanes",
+          "ar": "يحل محل الطائرات الحقيقية"
+        }
+      },
+      "figures": "assets/figures/9g/q40.png",
+      "explanationEn": "A flight simulator allows repeated practice of hazardous situations without the risks of a real flight.",
+      "explanationAr": "يتيح جهاز المحاكاة تكرار التدريب على الطيران في الظروف الخطرة دون التعرض لمخاطر رحلة حقيقية."
+    }
+  ],
+  "written": [
+    {
+      "id": "W1",
+      "objectiveEn": "Q21  Compare and contrast biotic and abiotic characteristics of sustainable and unsustainable terrestrial and aquatic ecosystems",
+      "objectiveAr": "المقارنة بين الخصائص الحيوية وغير الحيوية للأنظمة البيئية البرية والمائية المستدامة وغير المستدامة من حيث أوجه الشبه والاختلاف.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Identify two biotic factors and two abiotic factors that affect the deer in Figure A.",
+          "promptAr": "انظر إلى الغزال في الشكل (A). حدد عاملين حيويين وعاملين غير حيويين يؤثران فيه.",
+          "answerEn": "Biotic: plants and other animals. Abiotic: water and rocks, soil or sunlight. Accept any two suitable examples of each.",
+          "answerAr": "العوامل الحيوية: النباتات والحيوانات الأخرى.\nالعوامل غير الحيوية: الماء والصخور. وتُقبل أيضًا التربة أو ضوء الشمس.",
+          "source": "Summary and Exam p.50 Q21(a)",
+          "figures": "assets/figures/9g/w1a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Compare and contrast biotic and abiotic factors. Give one similarity and two differences.",
+          "promptAr": "قارن بين العوامل الحيوية وغير الحيوية. اذكر وجه شبه واحدًا ووجهين للاختلاف.",
+          "answerEn": "Similarity: both influence organisms and ecosystem conditions. Differences: biotic factors are living organisms and carry out life processes. Abiotic factors are non-living physical or chemical conditions.",
+          "answerAr": "وجه الشبه: تؤثر جميعها في الكائنات الحية والنظام البيئي.\nالاختلاف: العوامل الحيوية كائنات حية تقوم بعمليات الحياة، أما العوامل غير الحيوية فهي مكونات أو ظروف غير حية لا تقوم بهذه العمليات.",
+          "source": "Summary and Exam p.50 Q21(b)",
+          "figures": "assets/figures/9g/w1b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Identify the living and non-living parts of the carbon cycle, and explain the role of plants in this cycle.",
+          "promptAr": "حدد المكونات الحية وغير الحية في دورة الكربون، ثم وضّح دور النباتات في هذه الدورة.",
+          "answerEn": "Living parts include plants, consumers and decomposers. Non-living parts include atmospheric or dissolved CO₂, water, soil, rocks and fossil fuels. Plants absorb CO₂ during photosynthesis to make organic food, and return CO₂ to the environment through respiration.",
+          "answerAr": "المكونات الحية: النباتات والمستهلكات والمحللات.\nالمكونات غير الحية: ثاني أكسيد الكربون في الهواء والماء، والتربة والصخور والوقود الأحفوري.\nتمتص النباتات ثاني أكسيد الكربون خلال البناء الضوئي لصنع الغذاء، وتعيده إلى البيئة بالتنفس.",
+          "source": "Summary and Exam p.51 (carbon cycle)",
+          "figures": "assets/figures/9g/w1c.png"
+        },
+        {
+          "label": "D",
+          "promptEn": "D. State one difference between a sustainable and an unsustainable ecosystem.",
+          "promptAr": "اذكر فرقًا واحدًا بين النظام البيئي المستدام والنظام البيئي غير المستدام.",
+          "answerEn": "A sustainable ecosystem maintains functioning populations and nutrient cycles over time. An unsustainable ecosystem loses that capacity, for example when pollution and decomposition lower oxygen and reduce aquatic life.",
+          "answerAr": "يحافظ النظام المستدام على جماعاته الحيوية ودورات المغذيات مع مرور الزمن.\nأما النظام غير المستدام فيفقد هذه القدرة؛ فالتلوث مثلًا قد يخفض الأكسجين ويضر الحياة المائية.",
+          "source": "Exam Blueprint p.58 Q21.2(D)",
+          "figures": "assets/figures/9g/w1d.png"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "objectiveEn": "Q21  Explain how matter is recycled within the environment and how it promotes sustainability",
+      "objectiveAr": "تفسير كيفية إعادة تدوير المادة داخل البيئة وكيف يعزز ذلك الاستدامة.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Describe how carbon moves from the abiotic parts to the biotic parts of the ecosystem shown in Figure B.",
+          "promptAr": "انظر إلى الشكل (B). صف انتقال الكربون من المكونات غير الحيوية إلى المكونات الحيوية في النظام البيئي.",
+          "answerEn": "Plants and algae take up CO₂ from air or water during photosynthesis. They incorporate its carbon into carbohydrates and other organic molecules.",
+          "answerAr": "تمتص النباتات والطحالب ثاني أكسيد الكربون من الهواء أو الماء خلال البناء الضوئي.\nثم تستخدم الكربون لتكوين الكربوهيدرات وغيرها من الجزيئات العضوية.",
+          "source": "Summary and Exam p.51 Q21(d)",
+          "figures": "assets/figures/9g/w2a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Explain how the recycling of matter (carbon and oxygen) in Figure B helps an ecosystem remain sustainable.",
+          "promptAr": "كيف تساعد إعادة تدوير الكربون والأكسجين في الشكل (B) على استمرار النظام البيئي واستدامته؟",
+          "answerEn": "Photosynthesis incorporates carbon into food and releases oxygen. Respiration uses food and oxygen and returns CO₂ and water. Reusing these materials maintains production and life processes.",
+          "answerAr": "يستخدم البناء الضوئي الكربون لتكوين الغذاء، ويطلق الأكسجين. ويستخدم التنفس الغذاء والأكسجين، ويعيد ثاني أكسيد الكربون والماء.\nتُستخدم هذه المواد من جديد، فتستمر العمليات الحيوية.",
+          "source": "Summary and Exam p.51 Q21(e)",
+          "figures": "assets/figures/9g/w2b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Compare and contrast a sustainable aquatic ecosystem with the unsustainable pond in Figure C. Name the human activities that cause this problem.",
+          "promptAr": "قارن نظامًا بيئيًا مائيًا مستدامًا بالبركة غير المستدامة في الشكل (C). ما الأنشطة البشرية التي تسبب هذه المشكلة؟",
+          "answerEn": "Both contain living organisms and water. A sustainable system maintains sufficient oxygen and balanced populations. Excess nutrients from fertilizer runoff or sewage can cause algal blooms. Decomposition then lowers oxygen, harming fish and other organisms.",
+          "answerAr": "يحتوي كلاهما على الماء وكائنات حية. ويحافظ النظام المستدام على أكسجين كافٍ وجماعات متوازنة.\nقد تصل الأسمدة ومياه الصرف إلى البركة فتزيد المغذيات ونمو الطحالب. ثم يستهلك التحلل الأكسجين، فتتضرر الأسماك.",
+          "source": "Summary and Exam p.51 Q21(f)",
+          "figures": "assets/figures/9g/w2c.png"
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "objectiveEn": "Q22  Explain that as energy flow through different organizational levels of living systems, chemical elements are recombined to form different products, and energy is transferred from one system to another",
+      "objectiveAr": "تفسير أنه أثناء تدفق الطاقة عبر المستويات التنظيمية المختلفة للأنظمة الحية، يُعاد اتحاد العناصر الكيميائية لتكوين نواتج مختلفة، وتنتقل الطاقة من نظام إلى آخر.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Distinguish between producers, consumers and decomposers in terms of how each obtains energy.",
+          "promptAr": "ميّز بين المنتجات والمستهلكات والمحللات من حيث الطريقة التي يحصل بها كل منها على الطاقة.",
+          "answerEn": "Producers capture energy, usually sunlight, to make organic food. Consumers obtain energy by eating organisms or their products. Decomposers obtain energy by breaking down dead material and wastes, returning nutrients for reuse.",
+          "answerAr": "تصنع المنتجات غذاءها باستخدام الطاقة، وغالبًا تكون طاقة الشمس.\nتحصل المستهلكات على الطاقة بتناول الكائنات أو نواتجها.\nوتحصل المحللات عليها بتحليل البقايا والفضلات، فتُعيد المغذيات إلى البيئة.",
+          "source": "Summary and Exam p.53 Q22(a)",
+          "figures": "assets/figures/9g/w3a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Create a simple food web from your community that includes at least two producers, three consumers and one decomposer. Use it to identify each organism’s role.",
+          "promptAr": "أنشئ شبكة غذائية من بيئتك المحلية تضم منتجَين على الأقل، وثلاثة مستهلكات، ومحللًا واحدًا. حدد دور كل كائن فيها.",
+          "answerEn": "One valid example: grass and seed plants are producers. Grasshoppers, mice and birds are consumers. Fungi are decomposers. Arrows run from food to its consumer. Accept a locally appropriate web with the required roles and correct links.",
+          "answerAr": "مثال: الأعشاب والنباتات البذرية منتجات؛ والجنادب والفئران والطيور مستهلكات؛ والفطريات محللات.\nتتجه الأسهم من الغذاء إلى الكائن الذي يتناوله. وتُقبل شبكة محلية صحيحة تحقق الأدوار المطلوبة.",
+          "source": "Summary and Exam p.53 Q22(c)",
+          "figures": "assets/figures/9g/w3b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Explain how photosynthesis and cellular respiration provide energy in each step of a food chain.",
+          "promptAr": "فسّر دور البناء الضوئي والتنفس الخلوي في توفير الطاقة عند كل مستوى من مستويات السلسلة الغذائية.",
+          "answerEn": "Photosynthesis stores light energy in organic molecules. Consumers acquire those molecules through feeding and recombine their atoms into body materials. Cellular respiration releases chemical energy for life processes and gives off heat.",
+          "answerAr": "يخزن البناء الضوئي طاقة الضوء في الجزيئات العضوية. وتنتقل هذه الجزيئات إلى المستهلكات مع الغذاء.\nيحرر التنفس الخلوي الطاقة المخزنة لتُستخدم في العمليات الحيوية، ويتبدد جزء منها على هيئة حرارة.",
+          "source": "Exam Blueprint p.61 Q22.2(B)",
+          "figures": "assets/figures/9g/w3c.png"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "objectiveEn": "Q22  Explain that as energy flow through different organizational levels of living systems, chemical elements are recombined to form different products, and energy is transferred from one system to another",
+      "objectiveAr": "تفسير أنه أثناء تدفق الطاقة عبر المستويات التنظيمية المختلفة للأنظمة الحية، يُعاد اتحاد العناصر الكيميائية لتكوين نواتج مختلفة، وتنتقل الطاقة من نظام إلى آخر.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Classify a pet dog as an autotroph or heterotroph and as an herbivore, carnivore or omnivore. Explain your answer.",
+          "promptAr": "صنّف الكلب الأليف من حيث طريقة التغذية: ذاتي أم غيري التغذية؟ وآكل أعشاب أم آكل لحوم أم قارت؟ فسّر إجابتك.",
+          "answerEn": "A pet dog is a heterotroph because it obtains organic food by feeding. It is an omnivore because it can obtain nutrients from both plant and animal foods.",
+          "answerAr": "الكلب غيري التغذية؛ لأنه يحصل على الغذاء من كائنات أخرى.\nوهو قارت؛ لأنه يستطيع الاستفادة من الأغذية النباتية والحيوانية.",
+          "source": "Summary and Exam p.53 Q22(b)",
+          "figures": null
+        },
+        {
+          "label": "B",
+          "promptEn": "B. An energy pyramid has this food chain: grass → caterpillar → tiger beetle → lizard → roadrunner. Assume 100 percent of the energy is available to the grass. Draw the pyramid and calculate, at each stage, how much energy is lost and how much is available to the next trophic level.",
+          "promptAr": "تبدأ السلسلة بالأعشاب، ثم اليرقة، فالخنفساء النمرية، فالسحلية، ثم طائر عدّاء الطريق. إذا كانت طاقة الأعشاب ١٠٠٪، فارسم هرم الطاقة واحسب الطاقة المتاحة والمفقودة عند كل انتقال.",
+          "answerEn": "Using the 10% transfer model in Figure D, available energy is 100%, 10%, 1%, 0.1% and 0.01%. At each transfer, 90% of the preceding level is unavailable to the next. In units relative to the original 100, losses are 90, 9, 0.9 and 0.09.",
+          "answerAr": "وفق نموذج انتقال عُشر الطاقة، تكون النسب المتاحة بالترتيب: ١٠٠٪، ثم ١٠٪، ثم ١٪، ثم ٠٫١٪، ثم ٠٫٠١٪.\nلا ينتقل ٩٠٪ من طاقة كل مستوى إلى المستوى التالي. وبالنسبة إلى الطاقة الأصلية، تبلغ الخسائر بالتتابع: ٩٠، ثم ٩، ثم ٠٫٩، ثم ٠٫٠٩.",
+          "source": "Summary and Exam p.53 Q22(d), continued p.54",
+          "figures": "assets/figures/9g/w4b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Write a paragraph that explains the pathway of energy transfer through the pyramid of energy in Figure D. In your answer, explain how energy is transferred from one system to another and how the chemical elements are recombined to form different products.",
+          "promptAr": "اكتب فقرة تشرح انتقال الطاقة عبر الهرم في الشكل (D). وضّح أيضًا كيف يُعاد ترتيب العناصر الكيميائية لتكوين نواتج مختلفة.",
+          "answerEn": "Producers convert light to chemical energy. Feeding transfers organic molecules and energy to consumers. Digestion and synthesis rearrange their elements into new body molecules. Respiration rearranges glucose and oxygen into CO₂ and water while transferring energy to cell processes and heat. Atoms are conserved and can cycle; energy flows and is dissipated.",
+          "answerAr": "تحول المنتجات ضوء الشمس إلى طاقة كيميائية، وينقل الغذاء الطاقة والجزيئات إلى المستهلكات.\nيُعاد ترتيب العناصر لبناء جزيئات الجسم، وينتج التنفس ثاني أكسيد الكربون والماء ويحرر الطاقة والحرارة.\nتُحفظ الذرات ويُعاد تدويرها، بينما تتدفق الطاقة وتتبدد.",
+          "source": "Summary and Exam p.54 Q22(e)",
+          "figures": "assets/figures/9g/w4c.png"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "objectiveEn": "Q23  Explain the importance of biodiversity in maintaining the ecosystem continuity",
+      "objectiveAr": "تفسير أهمية التنوع الحيوي في المحافظة على استمرارية النظام البيئي.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Describe what happens when species cannot adapt to ecosystem changes that happen too fast.",
+          "promptAr": "ماذا قد يحدث للأنواع الحية إذا تغير النظام البيئي بسرعة تفوق قدرتها على التكيف؟",
+          "answerEn": "Populations may decline, move if possible or become extinct locally or globally. Losing species removes ecological roles and can disrupt interactions with other organisms.",
+          "answerAr": "قد تقل أعدادها، أو تنتقل إلى مكان آخر إن أمكن، أو تنقرض محليًا أو عالميًا.\nوقد يؤدي اختفاء نوع إلى فقد دوره البيئي واضطراب علاقاته بالكائنات الأخرى.",
+          "source": "Summary and Exam p.55 Q23(a)",
+          "figures": "assets/figures/9g/w5a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Explain how the road in Figure E changes the habitat, and how edge effects affect the survival of species that live deep inside the habitat.",
+          "promptAr": "كيف يغيّر الطريق في الشكل (E) الموطن؟ وكيف تؤثر الحواف في بقاء الأنواع التي تعيش في المناطق الداخلية منه؟",
+          "answerEn": "The road fragments the habitat, isolates populations and increases the edge proportion. Edges can be hotter, windier and drier, with altered predation. Interior species can lose suitable conditions and decline.",
+          "answerAr": "يجزئ الطريق الموطن، ويعزل الجماعات، ويزيد نسبة الحواف.\nقد تكون الحواف أشد حرارة وجفافًا وأكثر تعرضًا للرياح والافتراس. فتفقد الأنواع الداخلية ظروفها المناسبة، وقد تقل أعدادها.",
+          "source": "Summary and Exam p.55 Q23(b)",
+          "figures": "assets/figures/9g/w5b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Explain three ways in which human (anthropogenic) changes threaten biodiversity.",
+          "promptAr": "اشرح ثلاث طرق تهدد بها الأنشطة البشرية التنوع الحيوي.",
+          "answerEn": "Habitat destruction removes resources and breeding sites. Pollution can poison organisms or alter oxygen and nutrient balance. Introducing invasive species can increase predation or competition and reduce native populations. Other well-explained source examples are acceptable.",
+          "answerAr": "تدمير الموطن يزيل الموارد ومواقع التكاثر.\nالتلوث قد يسمم الكائنات أو يغير توازن الأكسجين والمغذيات.\nإدخال الأنواع الدخيلة قد يزيد الافتراس والتنافس، فتقل أعداد الأنواع الأصلية.",
+          "source": "Summary and Exam p.56 Q23(d)",
+          "figures": "assets/figures/9g/w5c.png"
+        }
+      ]
+    },
+    {
+      "id": "W6",
+      "objectiveEn": "Q23  Identify various factors related to human activity that have an impact on ecosystems, and explain how these factors affect the equilibrium and survival of ecosystems",
+      "objectiveAr": "تحديد عوامل متنوعة مرتبطة بالنشاط البشري تؤثر في الأنظمة البيئية، وتفسير أثرها في توازن هذه الأنظمة وبقائها.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Explain why the fire ant in Figure F can threaten the biodiversity of its new habitat.",
+          "promptAr": "لماذا قد يهدد النمل الناري، الموضح في الشكل (F)، التنوع الحيوي في موطنه الجديد؟",
+          "answerEn": "With few natural predators, fire ants can multiply rapidly. Predation and competition can reduce native species and change community interactions.",
+          "answerAr": "قد يتكاثر النمل الناري بسرعة عند قلة مفترساته الطبيعية.\nوقد يؤدي افتراسه للكائنات ومنافسته لها إلى انخفاض أعداد الأنواع الأصلية وتغير العلاقات في المجتمع الحيوي.",
+          "source": "Summary and Exam p.55 Q23(c)",
+          "figures": "assets/figures/9g/w6a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Choose one factor that threatens biodiversity and suggest one way biodiversity can be preserved in a real-life scenario.",
+          "promptAr": "اختر عاملًا يهدد التنوع الحيوي في موقف واقعي، ثم اقترح وسيلة مناسبة للحفاظ عليه.",
+          "answerEn": "For habitat fragmentation, protect large patches and connect them using appropriate wildlife corridors or crossings. For invasive species, prevent introductions and use carefully monitored control. Accept one justified threat–solution pair.",
+          "answerAr": "عند تجزئة الموطن، يمكن حماية المساحات الكبيرة وربطها بممرات للحياة البرية.\nولمواجهة الأنواع الدخيلة، يُمنع إدخالها وتُراقب وسائل مكافحتها. وتُقبل أمثلة أخرى تربط التهديد بحل مناسب.",
+          "source": "Summary and Exam p.56 Q23(e)",
+          "figures": "assets/figures/9g/w6b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Summarize how the overharvesting of a single species, such as the fish eaten by sea lions, can affect an entire ecosystem.",
+          "promptAr": "كيف يمكن أن يؤثر الاستغلال المفرط لنوع واحد، مثل الأسماك التي تتغذى عليها أسود البحر، في النظام البيئي كله؟",
+          "answerEn": "Removing a prey species reduces food for its predators. Predators can decline or switch prey, changing other populations. These linked changes can spread through the food web and disrupt ecosystem functioning.",
+          "answerAr": "يقل الغذاء المتاح للمفترسات عند انخفاض أعداد فرائسها. وقد تقل أعداد المفترسات أو تتجه إلى فرائس أخرى.\nتنتقل آثار هذه التغيرات عبر الشبكة الغذائية، وقد تُخل بوظائف النظام البيئي.",
+          "source": "Summary and Exam p.56 Q23(f)",
+          "figures": null
+        }
+      ]
+    },
+    {
+      "id": "W7",
+      "objectiveEn": "Q24  Design and perform a controlled experiment to accept or reject a given hypothesis",
+      "objectiveAr": "تصميم تجربة مضبوطة وتنفيذها لقبول فرضية معطاة أو رفضها.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Identify the purpose of a control in an experiment. Explain why the control group and the test group must have the same constants.",
+          "promptAr": "ما الغرض من المجموعة الضابطة؟ ولماذا يجب تثبيت العوامل الأخرى في كل من المجموعة الضابطة والمجموعة التجريبية؟",
+          "answerEn": "The control provides a comparison standard. Keeping other factors constant helps attribute differences to the independent variable rather than another condition.",
+          "answerAr": "توفر المجموعة الضابطة أساسًا للمقارنة.\nويساعد تثبيت العوامل الأخرى على تحديد أثر المتغير المستقل، دون أن تتداخل معه آثار عوامل أخرى.",
+          "source": "Summary and Exam p.57 Q24(a)",
+          "figures": "assets/figures/9g/w7a.png"
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Use the word bank to complete the four missing steps in the scientific-investigation flowchart.",
+          "promptAr": "استخدم بنك الكلمات لإكمال الخطوات الأربع الناقصة في مخطط الاستقصاء العلمي.",
+          "answerEn": "(1) Gather information.\r(2) Form a hypothesis.\r(3) Analyze data.\r(4) Draw conclusions.",
+          "answerAr": "(١) جمع المعلومات.\n(٢) صياغة فرضية.\n(٣) تحليل البيانات.\n(٤) استخلاص النتائج.",
+          "source": "MCQ p.14 Figure 3 (adapted)",
+          "figures": "assets/figures/9g/w7b.png"
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Use Table 1 to draw a line graph (time on the x-axis, temperature on the y-axis). Estimate the temperature at 10:00 A.M. and 2:00 P.M., and explain why a line graph is a useful tool for this data.",
+          "promptAr": "استخدم الجدول ١ لرسم الزمن على المحور الأفقي ودرجة الحرارة على المحور الرأسي. قدّر الحرارة عند العاشرة صباحًا والثانية ظهرًا، وبيّن فائدة الرسم الخطي.",
+          "answerEn": "Plot 08:00 at 27 °C, 12:00 at 32 °C and 16:00 at 30 °C. Linear interpolation gives about 29.5 °C at 10:00 and 31 °C at 14:00. A line graph shows how a continuous variable changes over time.",
+          "answerAr": "ارسم القيم: عند الثامنة صباحًا ٢٧ درجة، وعند الظهر ٣٢ درجة، وعند الرابعة عصرًا ٣٠ درجة مئوية.\nبالتقدير الخطي: عند العاشرة صباحًا نحو ٢٩٫٥ درجة، وعند الثانية ظهرًا نحو ٣١ درجة.\nيوضح الرسم الخطي تغير درجة الحرارة مع الزمن.",
+          "source": "Summary and Exam p.57 Q24(e)",
+          "figures": null
+        },
+        {
+          "label": "D",
+          "promptEn": "D. Scientists use models when something is:",
+          "promptAr": "أكمل: يستخدم العلماء النماذج عندما يكون الشيء المراد دراسته...",
+          "answerEn": "Too large, too small, too slow or hazardous to observe directly. A model makes such a system easier or safer to study.",
+          "answerAr": "كبيرًا جدًا، أو صغيرًا جدًا، أو بطيئًا جدًا، أو خطرًا عند دراسته مباشرة.\nيساعد النموذج على دراسة هذا الشيء بسهولة وأمان.",
+          "source": "MCQ p.17 Q82, written completion",
+          "figures": "assets/figures/9g/w7d.png"
+        }
+      ]
+    },
+    {
+      "id": "W8",
+      "objectiveEn": "Q24  Design and perform a controlled experiment to accept or reject a given hypothesis",
+      "objectiveAr": "تصميم تجربة مضبوطة وتنفيذها لقبول فرضية معطاة أو رفضها.",
+      "parts": [
+        {
+          "label": "A",
+          "promptEn": "A. Write a testable hypothesis.",
+          "promptAr": "استنادًا إلى تجربة بذور الفجل، اكتب فرضية يمكن اختبارها.",
+          "answerEn": "One testable hypothesis: germination after four days depends on temperature, with the highest number near 25 °C in the tested range. State a measurable prediction before testing it with repeated trials.",
+          "answerAr": "مثال: تؤثر درجة الحرارة في عدد بذور الفجل التي تنبت خلال أربعة أيام، ويكون العدد الأكبر قرب ٢٥ درجة مئوية ضمن المدى المختبر.\nتُختبر هذه الفرضية بتكرار التجربة وقياس النتائج.",
+          "source": "Final EOT Coverage p.53 Mock 1 Q24(a)",
+          "figures": null
+        },
+        {
+          "label": "B",
+          "promptEn": "B. Name the independent and dependent variables and two variables that must be controlled.",
+          "promptAr": "حدد المتغير المستقل والمتغير التابع، واذكر متغيرين يجب تثبيتهما في تجربة بذور الفجل.",
+          "answerEn": "Independent: temperature. Dependent: number of seeds germinated after four days. Control seed type or age, water, light, growth medium and number of seeds. Accept any two suitable controlled variables.",
+          "answerAr": "المتغير المستقل: درجة الحرارة. والمتغير التابع: عدد البذور التي تنبت بعد أربعة أيام.\nمن الثوابت: نوع البذور وعمرها، وكمية الماء، والضوء، ووسط النمو، وعدد البذور. ويُقبل أي اثنين مناسبين.",
+          "source": "Final EOT Coverage p.53 Mock 1 Q24(b)",
+          "figures": null
+        },
+        {
+          "label": "C",
+          "promptEn": "C. Choose a graph type, calculate the percentage germinating at 25 °C and describe the pattern.",
+          "promptAr": "اختر الرسم المناسب للبيانات، واحسب نسبة الإنبات عند ٢٥ درجة مئوية، ثم صف اتجاه التغير.",
+          "answerEn": "A line graph is suitable for the temperature relationship. At 25 °C: 17 ÷ 20 × 100 = 85%. Germination rises from 5 to 25 °C, then falls at 35 and 45 °C.",
+          "answerAr": "الرسم الخطي مناسب لعرض العلاقة بين الحرارة والإنبات. وعند ٢٥ درجة مئوية تنبت ١٧ بذرة من أصل ٢٠، أي ٨٥٪.\nيزداد الإنبات من ٥ إلى ٢٥ درجة مئوية، ثم ينخفض عند درجتي ٣٥ و٤٥.",
+          "source": "Final EOT Coverage p.53 Mock 1 Q24(c)",
+          "figures": null
+        },
+        {
+          "label": "D",
+          "promptEn": "D. A computer simulation is a type of model that:",
+          "promptAr": "أكمل: المحاكاة الحاسوبية نوع من النماذج يُستخدم فيه الحاسوب من أجل...",
+          "answerEn": "Uses a computer to test a process and collect data. The flight simulator is a supplied example of safely representing real processes.",
+          "answerAr": "اختبار عملية وجمع بيانات عنها.\nومن أمثلتها محاكاة الطيران، التي تتيح تمثيل مواقف حقيقية والتدرب عليها بأمان.",
+          "source": "MCQ p.17 Q84, written completion",
+          "figures": "assets/figures/9g/w8d.png"
+        }
+      ]
+    }
+  ]
+}
