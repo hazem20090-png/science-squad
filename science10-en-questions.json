@@ -1,0 +1,1716 @@
+{
+  "mcq": [
+    {
+      "id": 1,
+      "promptAr": "The figure shows a hair growing from the skin. Which structure lubricates the skin and hair?",
+      "objectiveAr": "Hair follicles and sebaceous glands",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q1   ·   Source p. 5",
+      "options": {
+        "A": {
+          "ar": "Hair shaft",
+          "gloss": "assets/figures/science10-en/q1-keyword-A.png"
+        },
+        "B": {
+          "ar": "Sebaceous gland",
+          "gloss": "assets/figures/science10-en/q1-keyword-B.png"
+        },
+        "C": {
+          "ar": "Hair follicle",
+          "gloss": "assets/figures/science10-en/q1-keyword-C.png"
+        },
+        "D": {
+          "ar": "Sweat gland",
+          "gloss": "assets/figures/science10-en/q1-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Sebaceous glands release an oily substance called sebum that lubricates skin and hair.",
+      "figures": [
+        "assets/figures/science10-en/q1-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q1-keywords.png"
+    },
+    {
+      "id": 2,
+      "promptAr": "What can happen when sebaceous glands produce too much oil?",
+      "objectiveAr": "Hair follicles and sebaceous glands",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q1   ·   Source p. 5",
+      "options": {
+        "A": {
+          "ar": "Hair stops growing",
+          "gloss": "assets/figures/science10-en/q2-keyword-A.png"
+        },
+        "B": {
+          "ar": "Follicles become blocked and acne develops",
+          "gloss": "assets/figures/science10-en/q2-keyword-B.png"
+        },
+        "C": {
+          "ar": "The skin makes more melanin",
+          "gloss": "assets/figures/science10-en/q2-keyword-C.png"
+        },
+        "D": {
+          "ar": "Sweat glands stop working",
+          "gloss": "assets/figures/science10-en/q2-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Excess sebum can block hair follicles. Bacteria and inflammation can then cause acne.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q2-keywords.png"
+    },
+    {
+      "id": 3,
+      "promptAr": "Which structure surrounds the root of a hair and anchors it in the skin?",
+      "objectiveAr": "Hair follicles and sebaceous glands",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q1   ·   Source p. 5",
+      "options": {
+        "A": {
+          "ar": "Hair follicle",
+          "gloss": "assets/figures/science10-en/q3-keyword-A.png"
+        },
+        "B": {
+          "ar": "Epidermis",
+          "gloss": "assets/figures/science10-en/q3-keyword-B.png"
+        },
+        "C": {
+          "ar": "Oil pore",
+          "gloss": "assets/figures/science10-en/q3-keyword-C.png"
+        },
+        "D": {
+          "ar": "Sensory receptor",
+          "gloss": "assets/figures/science10-en/q3-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "The hair follicle is the tube-like pocket that surrounds the hair root.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q3-keywords.png"
+    },
+    {
+      "id": 4,
+      "promptAr": "Keratin in the outer epidermal cells has which function?",
+      "objectiveAr": "Skin tissues and the epidermis",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q2   ·   Source p. 4",
+      "options": {
+        "A": {
+          "ar": "Absorbs ultraviolet light",
+          "gloss": "assets/figures/science10-en/q4-keyword-A.png"
+        },
+        "B": {
+          "ar": "Waterproofs and protects underlying cells",
+          "gloss": "assets/figures/science10-en/q4-keyword-B.png"
+        },
+        "C": {
+          "ar": "Produces vitamin D",
+          "gloss": "assets/figures/science10-en/q4-keyword-C.png"
+        },
+        "D": {
+          "ar": "Stores fat for insulation",
+          "gloss": "assets/figures/science10-en/q4-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Keratin makes the epidermis tough and water resistant, reducing damage and water loss.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q4-keywords.png"
+    },
+    {
+      "id": 5,
+      "promptAr": "Which skin tissue forms the body's communication network by carrying electrical signals?",
+      "objectiveAr": "Skin tissues and the epidermis",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q2   ·   Source p. 4",
+      "options": {
+        "A": {
+          "ar": "Epithelial tissue",
+          "gloss": "assets/figures/science10-en/q5-keyword-A.png"
+        },
+        "B": {
+          "ar": "Connective tissue",
+          "gloss": "assets/figures/science10-en/q5-keyword-B.png"
+        },
+        "C": {
+          "ar": "Muscle tissue",
+          "gloss": "assets/figures/science10-en/q5-keyword-C.png"
+        },
+        "D": {
+          "ar": "Nerve tissue",
+          "gloss": "assets/figures/science10-en/q5-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Nerve tissue detects stimuli and transmits electrical signals to the brain and spinal cord.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q5-keywords.png"
+    },
+    {
+      "id": 6,
+      "promptAr": "Using the skeletal figure, which bone belongs to the axial skeleton?",
+      "objectiveAr": "Axial and appendicular skeleton",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q3   ·   Source p. 9",
+      "options": {
+        "A": {
+          "ar": "Femur",
+          "gloss": "assets/figures/science10-en/q6-keyword-A.png"
+        },
+        "B": {
+          "ar": "Scapula",
+          "gloss": "assets/figures/science10-en/q6-keyword-B.png"
+        },
+        "C": {
+          "ar": "Sternum",
+          "gloss": "assets/figures/science10-en/q6-keyword-C.png"
+        },
+        "D": {
+          "ar": "Humerus",
+          "gloss": "assets/figures/science10-en/q6-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "The axial skeleton includes the skull, vertebral column, ribs and sternum.",
+      "figures": [
+        "assets/figures/science10-en/q6-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q6-keywords.png"
+    },
+    {
+      "id": 7,
+      "promptAr": "Which pair of bones belongs to the appendicular skeleton?",
+      "objectiveAr": "Axial and appendicular skeleton",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q3   ·   Source p. 9",
+      "options": {
+        "A": {
+          "ar": "Skull and ribs",
+          "gloss": "assets/figures/science10-en/q7-keyword-A.png"
+        },
+        "B": {
+          "ar": "Vertebrae and sternum",
+          "gloss": "assets/figures/science10-en/q7-keyword-B.png"
+        },
+        "C": {
+          "ar": "Humerus and femur",
+          "gloss": "assets/figures/science10-en/q7-keyword-C.png"
+        },
+        "D": {
+          "ar": "Ribs and vertebrae",
+          "gloss": "assets/figures/science10-en/q7-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "The appendicular skeleton contains the limbs and the shoulder and pelvic girdles.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q7-keywords.png"
+    },
+    {
+      "id": 8,
+      "promptAr": "How many bones are in the appendicular skeleton of an adult human?",
+      "objectiveAr": "Axial and appendicular skeleton",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q3   ·   Source p. 9",
+      "options": {
+        "A": {
+          "ar": "80",
+          "gloss": "assets/figures/science10-en/q8-keyword-A.png"
+        },
+        "B": {
+          "ar": "126",
+          "gloss": "assets/figures/science10-en/q8-keyword-B.png"
+        },
+        "C": {
+          "ar": "206",
+          "gloss": "assets/figures/science10-en/q8-keyword-C.png"
+        },
+        "D": {
+          "ar": "60",
+          "gloss": "assets/figures/science10-en/q8-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "The appendicular skeleton has 126 bones, while the axial skeleton has 80.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q8-keywords.png"
+    },
+    {
+      "id": 9,
+      "promptAr": "Which type of joint allows a person to rotate the lower arm?",
+      "objectiveAr": "Joints of the skeleton",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q4   ·   Source p. 12",
+      "options": {
+        "A": {
+          "ar": "Hinge",
+          "gloss": "assets/figures/science10-en/q9-keyword-A.png"
+        },
+        "B": {
+          "ar": "Pivot",
+          "gloss": "assets/figures/science10-en/q9-keyword-B.png"
+        },
+        "C": {
+          "ar": "Gliding",
+          "gloss": "assets/figures/science10-en/q9-keyword-C.png"
+        },
+        "D": {
+          "ar": "Suture",
+          "gloss": "assets/figures/science10-en/q9-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "A pivot joint allows one bone to rotate around another, as in the forearm.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q9-keywords.png"
+    },
+    {
+      "id": 10,
+      "promptAr": "Which joint is immovable?",
+      "objectiveAr": "Joints of the skeleton",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q4   ·   Source p. 12",
+      "options": {
+        "A": {
+          "ar": "Ball-and-socket joint",
+          "gloss": "assets/figures/science10-en/q10-keyword-A.png"
+        },
+        "B": {
+          "ar": "Hinge joint",
+          "gloss": "assets/figures/science10-en/q10-keyword-B.png"
+        },
+        "C": {
+          "ar": "Gliding joint",
+          "gloss": "assets/figures/science10-en/q10-keyword-C.png"
+        },
+        "D": {
+          "ar": "Suture between skull bones",
+          "gloss": "assets/figures/science10-en/q10-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Sutures tightly join the bones of the skull and do not normally move.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q10-keywords.png"
+    },
+    {
+      "id": 11,
+      "promptAr": "The figure shows three muscle cell types. Which type is found only in the heart?",
+      "objectiveAr": "The three types of muscle",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q5   ·   Source p. 15-16",
+      "options": {
+        "A": {
+          "ar": "Smooth muscle",
+          "gloss": "assets/figures/science10-en/q11-keyword-A.png"
+        },
+        "B": {
+          "ar": "Cardiac muscle",
+          "gloss": "assets/figures/science10-en/q11-keyword-B.png"
+        },
+        "C": {
+          "ar": "Skeletal muscle",
+          "gloss": "assets/figures/science10-en/q11-keyword-C.png"
+        },
+        "D": {
+          "ar": "Voluntary muscle",
+          "gloss": "assets/figures/science10-en/q11-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Cardiac muscle is striated, involuntary and found only in the wall of the heart.",
+      "figures": [
+        "assets/figures/science10-en/q11-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q11-keywords.png"
+    },
+    {
+      "id": 12,
+      "promptAr": "Which muscle is non-striated, involuntary and found in the walls of the stomach and intestines?",
+      "objectiveAr": "The three types of muscle",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q5   ·   Source p. 15-16",
+      "options": {
+        "A": {
+          "ar": "Smooth muscle",
+          "gloss": "assets/figures/science10-en/q12-keyword-A.png"
+        },
+        "B": {
+          "ar": "Cardiac muscle",
+          "gloss": "assets/figures/science10-en/q12-keyword-B.png"
+        },
+        "C": {
+          "ar": "Skeletal muscle",
+          "gloss": "assets/figures/science10-en/q12-keyword-C.png"
+        },
+        "D": {
+          "ar": "Fast-twitch muscle",
+          "gloss": "assets/figures/science10-en/q12-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Smooth muscle moves materials through hollow organs without conscious control.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q12-keywords.png"
+    },
+    {
+      "id": 13,
+      "promptAr": "Which feature identifies skeletal muscle?",
+      "objectiveAr": "The three types of muscle",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q5   ·   Source p. 15-16",
+      "options": {
+        "A": {
+          "ar": "Branched cells with one nucleus",
+          "gloss": "assets/figures/science10-en/q13-keyword-A.png"
+        },
+        "B": {
+          "ar": "Spindle-shaped cells without striations",
+          "gloss": "assets/figures/science10-en/q13-keyword-B.png"
+        },
+        "C": {
+          "ar": "Long striated fibers with many nuclei",
+          "gloss": "assets/figures/science10-en/q13-keyword-C.png"
+        },
+        "D": {
+          "ar": "Cells found only in the heart",
+          "gloss": "assets/figures/science10-en/q13-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "Skeletal muscle fibers are long, striated, multinucleate and usually under voluntary control.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q13-keywords.png"
+    },
+    {
+      "id": 14,
+      "promptAr": "Which structures connect skeletal muscles to bones?",
+      "objectiveAr": "Tendons and muscle contraction",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q6   ·   Source p. 16",
+      "options": {
+        "A": {
+          "ar": "Ligaments",
+          "gloss": "assets/figures/science10-en/q14-keyword-A.png"
+        },
+        "B": {
+          "ar": "Tendons",
+          "gloss": "assets/figures/science10-en/q14-keyword-B.png"
+        },
+        "C": {
+          "ar": "Cartilage",
+          "gloss": "assets/figures/science10-en/q14-keyword-C.png"
+        },
+        "D": {
+          "ar": "Myofibrils",
+          "gloss": "assets/figures/science10-en/q14-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Tendons are strong bands of connective tissue that attach muscle to bone.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q14-keywords.png"
+    },
+    {
+      "id": 15,
+      "promptAr": "According to the sliding filament theory, what happens during muscle contraction?",
+      "objectiveAr": "Tendons and muscle contraction",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q6   ·   Source p. 16",
+      "options": {
+        "A": {
+          "ar": "Myosin filaments slide toward one another",
+          "gloss": "assets/figures/science10-en/q15-keyword-A.png"
+        },
+        "B": {
+          "ar": "Actin filaments slide toward one another",
+          "gloss": "assets/figures/science10-en/q15-keyword-B.png"
+        },
+        "C": {
+          "ar": "The sarcomere becomes longer",
+          "gloss": "assets/figures/science10-en/q15-keyword-C.png"
+        },
+        "D": {
+          "ar": "Tendons shorten",
+          "gloss": "assets/figures/science10-en/q15-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Myosin pulls actin inward, so actin filaments move toward the center and the sarcomere shortens.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q15-keywords.png"
+    },
+    {
+      "id": 16,
+      "promptAr": "What is the basic contractile unit of a skeletal muscle fiber?",
+      "objectiveAr": "Tendons and muscle contraction",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q6   ·   Source p. 16",
+      "options": {
+        "A": {
+          "ar": "Tendon",
+          "gloss": "assets/figures/science10-en/q16-keyword-A.png"
+        },
+        "B": {
+          "ar": "Sarcomere",
+          "gloss": "assets/figures/science10-en/q16-keyword-B.png"
+        },
+        "C": {
+          "ar": "Ligament",
+          "gloss": "assets/figures/science10-en/q16-keyword-C.png"
+        },
+        "D": {
+          "ar": "Cartilage",
+          "gloss": "assets/figures/science10-en/q16-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "A sarcomere is the repeating unit between two Z lines where actin and myosin interact.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q16-keywords.png"
+    },
+    {
+      "id": 17,
+      "promptAr": "Why can materials be exchanged easily through capillary walls?",
+      "objectiveAr": "Arteries, capillaries and veins",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q7   ·   Source p. 27",
+      "options": {
+        "A": {
+          "ar": "They contain valves",
+          "gloss": "assets/figures/science10-en/q17-keyword-A.png"
+        },
+        "B": {
+          "ar": "Their walls are one cell thick",
+          "gloss": "assets/figures/science10-en/q17-keyword-B.png"
+        },
+        "C": {
+          "ar": "They contain thick smooth muscle",
+          "gloss": "assets/figures/science10-en/q17-keyword-C.png"
+        },
+        "D": {
+          "ar": "Their blood pressure is extremely high",
+          "gloss": "assets/figures/science10-en/q17-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "The one-cell-thick wall gives oxygen, nutrients and wastes a short diffusion distance.",
+      "figures": [
+        "assets/figures/science10-en/q17-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q17-keywords.png"
+    },
+    {
+      "id": 18,
+      "promptAr": "What is the function of valves in large veins?",
+      "objectiveAr": "Arteries, capillaries and veins",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q7   ·   Source p. 27",
+      "options": {
+        "A": {
+          "ar": "Pump blood",
+          "gloss": "assets/figures/science10-en/q18-keyword-A.png"
+        },
+        "B": {
+          "ar": "Prevent backward blood flow",
+          "gloss": "assets/figures/science10-en/q18-keyword-B.png"
+        },
+        "C": {
+          "ar": "Exchange gases",
+          "gloss": "assets/figures/science10-en/q18-keyword-C.png"
+        },
+        "D": {
+          "ar": "Increase blood pressure",
+          "gloss": "assets/figures/science10-en/q18-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Vein valves keep low-pressure blood moving toward the heart and stop backflow.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q18-keywords.png"
+    },
+    {
+      "id": 19,
+      "promptAr": "Which vessel has thick, elastic walls because it carries blood away from the heart under high pressure?",
+      "objectiveAr": "Arteries, capillaries and veins",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q7   ·   Source p. 27",
+      "options": {
+        "A": {
+          "ar": "Artery",
+          "gloss": "assets/figures/science10-en/q19-keyword-A.png"
+        },
+        "B": {
+          "ar": "Vein",
+          "gloss": "assets/figures/science10-en/q19-keyword-B.png"
+        },
+        "C": {
+          "ar": "Capillary",
+          "gloss": "assets/figures/science10-en/q19-keyword-C.png"
+        },
+        "D": {
+          "ar": "Venule",
+          "gloss": "assets/figures/science10-en/q19-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Arteries withstand the high pressure produced by ventricular contraction.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q19-keywords.png"
+    },
+    {
+      "id": 20,
+      "promptAr": "What is the role of cilia in the respiratory system?",
+      "objectiveAr": "The path of air",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q8   ·   Source p. 36",
+      "options": {
+        "A": {
+          "ar": "Exchange oxygen and carbon dioxide",
+          "gloss": "assets/figures/science10-en/q20-keyword-A.png"
+        },
+        "B": {
+          "ar": "Trap particles and sweep them toward the throat",
+          "gloss": "assets/figures/science10-en/q20-keyword-B.png"
+        },
+        "C": {
+          "ar": "Produce sound",
+          "gloss": "assets/figures/science10-en/q20-keyword-C.png"
+        },
+        "D": {
+          "ar": "Prevent food from entering the trachea",
+          "gloss": "assets/figures/science10-en/q20-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Cilia move mucus containing dust and microorganisms toward the throat for removal.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q20-keywords.png"
+    },
+    {
+      "id": 21,
+      "promptAr": "Which structure closes over the larynx during swallowing?",
+      "objectiveAr": "The path of air",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q8   ·   Source p. 36",
+      "options": {
+        "A": {
+          "ar": "Alveolus",
+          "gloss": "assets/figures/science10-en/q21-keyword-A.png"
+        },
+        "B": {
+          "ar": "Epiglottis",
+          "gloss": "assets/figures/science10-en/q21-keyword-B.png"
+        },
+        "C": {
+          "ar": "Bronchiole",
+          "gloss": "assets/figures/science10-en/q21-keyword-C.png"
+        },
+        "D": {
+          "ar": "Diaphragm",
+          "gloss": "assets/figures/science10-en/q21-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "The epiglottis covers the laryngeal opening so food does not enter the trachea.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q21-keywords.png"
+    },
+    {
+      "id": 22,
+      "promptAr": "The figure shows organs that remove wastes. Which organ excretes water and salts in sweat?",
+      "objectiveAr": "Organs of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q9   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "Lungs",
+          "gloss": "assets/figures/science10-en/q22-keyword-A.png"
+        },
+        "B": {
+          "ar": "Skin",
+          "gloss": "assets/figures/science10-en/q22-keyword-B.png"
+        },
+        "C": {
+          "ar": "Kidneys",
+          "gloss": "assets/figures/science10-en/q22-keyword-C.png"
+        },
+        "D": {
+          "ar": "Urinary bladder",
+          "gloss": "assets/figures/science10-en/q22-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Sweat glands in the skin excrete water, salts and a small amount of urea.",
+      "figures": [
+        "assets/figures/science10-en/q22-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q22-keywords.png"
+    },
+    {
+      "id": 23,
+      "promptAr": "Which organ removes carbon dioxide and water vapor from the body?",
+      "objectiveAr": "Organs of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q9   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "Lungs",
+          "gloss": "assets/figures/science10-en/q23-keyword-A.png"
+        },
+        "B": {
+          "ar": "Liver",
+          "gloss": "assets/figures/science10-en/q23-keyword-B.png"
+        },
+        "C": {
+          "ar": "Skin",
+          "gloss": "assets/figures/science10-en/q23-keyword-C.png"
+        },
+        "D": {
+          "ar": "Kidneys",
+          "gloss": "assets/figures/science10-en/q23-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "The lungs excrete carbon dioxide and water vapor during exhalation.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q23-keywords.png"
+    },
+    {
+      "id": 24,
+      "promptAr": "Which organ converts toxic ammonia into urea?",
+      "objectiveAr": "Organs of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q9   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "Urinary bladder",
+          "gloss": "assets/figures/science10-en/q24-keyword-A.png"
+        },
+        "B": {
+          "ar": "Liver",
+          "gloss": "assets/figures/science10-en/q24-keyword-B.png"
+        },
+        "C": {
+          "ar": "Ureter",
+          "gloss": "assets/figures/science10-en/q24-keyword-C.png"
+        },
+        "D": {
+          "ar": "Skin",
+          "gloss": "assets/figures/science10-en/q24-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "The liver converts ammonia from amino acid breakdown into less toxic urea.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q24-keywords.png"
+    },
+    {
+      "id": 25,
+      "promptAr": "A burn destroys the epidermis and dermis and damages nerve cells. Why might the burned area have little pain?",
+      "objectiveAr": "Burns and skin cancer",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q10   ·   Source p. 7",
+      "options": {
+        "A": {
+          "ar": "The skin produces more melanin",
+          "gloss": "assets/figures/science10-en/q25-keyword-A.png"
+        },
+        "B": {
+          "ar": "Pain receptors were destroyed",
+          "gloss": "assets/figures/science10-en/q25-keyword-B.png"
+        },
+        "C": {
+          "ar": "Blood flow stops permanently",
+          "gloss": "assets/figures/science10-en/q25-keyword-C.png"
+        },
+        "D": {
+          "ar": "The epidermis becomes thicker",
+          "gloss": "assets/figures/science10-en/q25-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "A third-degree burn can destroy sensory nerves, so the damaged area may not detect pain.",
+      "figures": [
+        "assets/figures/science10-en/q25-figure-3.png"
+      ],
+      "keyword": "assets/figures/science10-en/q25-keywords.png"
+    },
+    {
+      "id": 26,
+      "promptAr": "Which change in a mole is a warning sign of possible skin cancer?",
+      "objectiveAr": "Burns and skin cancer",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q10   ·   Source p. 7",
+      "options": {
+        "A": {
+          "ar": "It becomes smaller and even in color",
+          "gloss": "assets/figures/science10-en/q26-keyword-A.png"
+        },
+        "B": {
+          "ar": "Its border becomes irregular and its color varies",
+          "gloss": "assets/figures/science10-en/q26-keyword-B.png"
+        },
+        "C": {
+          "ar": "It disappears after one day",
+          "gloss": "assets/figures/science10-en/q26-keyword-C.png"
+        },
+        "D": {
+          "ar": "It grows hair",
+          "gloss": "assets/figures/science10-en/q26-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Asymmetry, irregular borders, varied color and increasing diameter are melanoma warning signs.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q26-keywords.png"
+    },
+    {
+      "id": 27,
+      "promptAr": "Where are red blood cells, white blood cells and platelets produced?",
+      "objectiveAr": "Bone structure and marrow",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q11   ·   Source p. 10",
+      "options": {
+        "A": {
+          "ar": "Compact bone",
+          "gloss": "assets/figures/science10-en/q27-keyword-A.png"
+        },
+        "B": {
+          "ar": "Yellow bone marrow",
+          "gloss": "assets/figures/science10-en/q27-keyword-B.png"
+        },
+        "C": {
+          "ar": "Cartilage",
+          "gloss": "assets/figures/science10-en/q27-keyword-C.png"
+        },
+        "D": {
+          "ar": "Red bone marrow",
+          "gloss": "assets/figures/science10-en/q27-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Red bone marrow contains stem cells that form the main blood cell types.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q27-keywords.png"
+    },
+    {
+      "id": 28,
+      "promptAr": "Which statement correctly compares compact bone with spongy bone?",
+      "objectiveAr": "Bone structure and marrow",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q11   ·   Source p. 10",
+      "options": {
+        "A": {
+          "ar": "Compact bone has many open spaces",
+          "gloss": "assets/figures/science10-en/q28-keyword-A.png"
+        },
+        "B": {
+          "ar": "Spongy bone forms the hard outer layer",
+          "gloss": "assets/figures/science10-en/q28-keyword-B.png"
+        },
+        "C": {
+          "ar": "Compact bone is dense and spongy bone contains many cavities",
+          "gloss": "assets/figures/science10-en/q28-keyword-C.png"
+        },
+        "D": {
+          "ar": "Both have exactly the same structure",
+          "gloss": "assets/figures/science10-en/q28-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "Compact bone forms a dense outer layer. Spongy bone is lighter and contains spaces that may hold marrow.",
+      "figures": [
+        "assets/figures/science10-en/q28-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q28-keywords.png"
+    },
+    {
+      "id": 29,
+      "promptAr": "What forms first in the space between the broken ends of a bone?",
+      "objectiveAr": "Bone repair",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q12   ·   Source p. 11",
+      "options": {
+        "A": {
+          "ar": "A blood clot",
+          "gloss": "assets/figures/science10-en/q29-keyword-A.png"
+        },
+        "B": {
+          "ar": "Compact bone",
+          "gloss": "assets/figures/science10-en/q29-keyword-B.png"
+        },
+        "C": {
+          "ar": "A spongy bone callus",
+          "gloss": "assets/figures/science10-en/q29-keyword-C.png"
+        },
+        "D": {
+          "ar": "A tendon",
+          "gloss": "assets/figures/science10-en/q29-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Damaged blood vessels bleed and form a clot before a soft callus develops.",
+      "figures": [
+        "assets/figures/science10-en/q29-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q29-keywords.png"
+    },
+    {
+      "id": 30,
+      "promptAr": "Which sequence shows the correct order of bone repair?",
+      "objectiveAr": "Bone repair",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q12   ·   Source p. 11",
+      "options": {
+        "A": {
+          "ar": "Clot, callus, remodeling",
+          "gloss": "assets/figures/science10-en/q30-keyword-A.png"
+        },
+        "B": {
+          "ar": "Callus, clot, fracture",
+          "gloss": "assets/figures/science10-en/q30-keyword-B.png"
+        },
+        "C": {
+          "ar": "Remodeling, clot, callus",
+          "gloss": "assets/figures/science10-en/q30-keyword-C.png"
+        },
+        "D": {
+          "ar": "Compact bone, fracture, clot",
+          "gloss": "assets/figures/science10-en/q30-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "A clot forms first, a soft and then bony callus bridges the gap, and remodeling restores shape and strength.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q30-keywords.png"
+    },
+    {
+      "id": 31,
+      "promptAr": "Which disorder results from deterioration of cartilage covering the ends of bones in a joint?",
+      "objectiveAr": "Skeletal disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q13   ·   Source p. 13",
+      "options": {
+        "A": {
+          "ar": "Bursitis",
+          "gloss": "assets/figures/science10-en/q31-keyword-A.png"
+        },
+        "B": {
+          "ar": "Sprain",
+          "gloss": "assets/figures/science10-en/q31-keyword-B.png"
+        },
+        "C": {
+          "ar": "Osteoarthritis",
+          "gloss": "assets/figures/science10-en/q31-keyword-C.png"
+        },
+        "D": {
+          "ar": "Rheumatoid arthritis",
+          "gloss": "assets/figures/science10-en/q31-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "Osteoarthritis is caused by wear and breakdown of articular cartilage.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q31-keywords.png"
+    },
+    {
+      "id": 32,
+      "promptAr": "Rheumatoid arthritis is best described as which condition?",
+      "objectiveAr": "Skeletal disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q13   ·   Source p. 13",
+      "options": {
+        "A": {
+          "ar": "An autoimmune attack on joint tissues",
+          "gloss": "assets/figures/science10-en/q32-keyword-A.png"
+        },
+        "B": {
+          "ar": "A torn ligament",
+          "gloss": "assets/figures/science10-en/q32-keyword-B.png"
+        },
+        "C": {
+          "ar": "A broken bone",
+          "gloss": "assets/figures/science10-en/q32-keyword-C.png"
+        },
+        "D": {
+          "ar": "A calcium deposit in a tendon",
+          "gloss": "assets/figures/science10-en/q32-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "In rheumatoid arthritis, the immune system attacks the lining of joints and causes inflammation.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q32-keywords.png"
+    },
+    {
+      "id": 33,
+      "promptAr": "During intense exercise, muscles receive too little oxygen. Which process supplies ATP for a short time?",
+      "objectiveAr": "Muscle contraction and energy",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q14   ·   Source p. 18",
+      "options": {
+        "A": {
+          "ar": "Aerobic respiration",
+          "gloss": "assets/figures/science10-en/q33-keyword-A.png"
+        },
+        "B": {
+          "ar": "Lactic acid fermentation",
+          "gloss": "assets/figures/science10-en/q33-keyword-B.png"
+        },
+        "C": {
+          "ar": "Ossification",
+          "gloss": "assets/figures/science10-en/q33-keyword-C.png"
+        },
+        "D": {
+          "ar": "Diffusion",
+          "gloss": "assets/figures/science10-en/q33-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Lactic acid fermentation allows glycolysis to continue when oxygen delivery cannot meet demand.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q33-keywords.png"
+    },
+    {
+      "id": 34,
+      "promptAr": "What happens to a sarcomere when a muscle contracts?",
+      "objectiveAr": "Muscle contraction and energy",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q14   ·   Source p. 18",
+      "options": {
+        "A": {
+          "ar": "It lengthens",
+          "gloss": "assets/figures/science10-en/q34-keyword-A.png"
+        },
+        "B": {
+          "ar": "It shortens",
+          "gloss": "assets/figures/science10-en/q34-keyword-B.png"
+        },
+        "C": {
+          "ar": "It disappears",
+          "gloss": "assets/figures/science10-en/q34-keyword-C.png"
+        },
+        "D": {
+          "ar": "Its actin breaks down",
+          "gloss": "assets/figures/science10-en/q34-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Actin slides inward past myosin, bringing the Z lines closer and shortening the sarcomere.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q34-keywords.png"
+    },
+    {
+      "id": 35,
+      "promptAr": "Which molecule binds to actin and pulls it during the power stroke?",
+      "objectiveAr": "Muscle contraction and energy",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q14   ·   Source p. 18",
+      "options": {
+        "A": {
+          "ar": "Keratin",
+          "gloss": "assets/figures/science10-en/q35-keyword-A.png"
+        },
+        "B": {
+          "ar": "Myosin",
+          "gloss": "assets/figures/science10-en/q35-keyword-B.png"
+        },
+        "C": {
+          "ar": "Collagen",
+          "gloss": "assets/figures/science10-en/q35-keyword-C.png"
+        },
+        "D": {
+          "ar": "Hemoglobin",
+          "gloss": "assets/figures/science10-en/q35-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Myosin heads form cross-bridges with actin and pull the thin filaments inward.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q35-keywords.png"
+    },
+    {
+      "id": 36,
+      "promptAr": "Which statement describes slow-twitch muscle fibers?",
+      "objectiveAr": "Slow- and fast-twitch fibers",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q15   ·   Source p. 19",
+      "options": {
+        "A": {
+          "ar": "They fatigue quickly",
+          "gloss": "assets/figures/science10-en/q36-keyword-A.png"
+        },
+        "B": {
+          "ar": "They contain little myoglobin",
+          "gloss": "assets/figures/science10-en/q36-keyword-B.png"
+        },
+        "C": {
+          "ar": "They have few mitochondria",
+          "gloss": "assets/figures/science10-en/q36-keyword-C.png"
+        },
+        "D": {
+          "ar": "They have many mitochondria and resist fatigue",
+          "gloss": "assets/figures/science10-en/q36-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Slow-twitch fibers use aerobic respiration efficiently and support endurance activity.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q36-keywords.png"
+    },
+    {
+      "id": 37,
+      "promptAr": "Which activity relies most on fast-twitch muscle fibers?",
+      "objectiveAr": "Slow- and fast-twitch fibers",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q15   ·   Source p. 19",
+      "options": {
+        "A": {
+          "ar": "A marathon",
+          "gloss": "assets/figures/science10-en/q37-keyword-A.png"
+        },
+        "B": {
+          "ar": "A long walk",
+          "gloss": "assets/figures/science10-en/q37-keyword-B.png"
+        },
+        "C": {
+          "ar": "A short sprint",
+          "gloss": "assets/figures/science10-en/q37-keyword-C.png"
+        },
+        "D": {
+          "ar": "Maintaining posture",
+          "gloss": "assets/figures/science10-en/q37-keyword-D.png"
+        }
+      },
+      "answer": "C",
+      "explanationAr": "Fast-twitch fibers produce strong, rapid contractions but fatigue quickly, so they suit sprinting.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q37-keywords.png"
+    },
+    {
+      "id": 38,
+      "promptAr": "A stroke occurs when blood flow is blocked to which organ?",
+      "objectiveAr": "Circulatory disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q16   ·   Source p. 34",
+      "options": {
+        "A": {
+          "ar": "Brain",
+          "gloss": "assets/figures/science10-en/q38-keyword-A.png"
+        },
+        "B": {
+          "ar": "Heart",
+          "gloss": "assets/figures/science10-en/q38-keyword-B.png"
+        },
+        "C": {
+          "ar": "Lungs",
+          "gloss": "assets/figures/science10-en/q38-keyword-C.png"
+        },
+        "D": {
+          "ar": "Kidneys",
+          "gloss": "assets/figures/science10-en/q38-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "A stroke damages brain tissue when a clot or ruptured vessel interrupts its oxygen supply.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q38-keywords.png"
+    },
+    {
+      "id": 39,
+      "promptAr": "Which condition involves fatty deposits narrowing the arteries?",
+      "objectiveAr": "Circulatory disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q16   ·   Source p. 34",
+      "options": {
+        "A": {
+          "ar": "Atherosclerosis",
+          "gloss": "assets/figures/science10-en/q39-keyword-A.png"
+        },
+        "B": {
+          "ar": "Asthma",
+          "gloss": "assets/figures/science10-en/q39-keyword-B.png"
+        },
+        "C": {
+          "ar": "Nephritis",
+          "gloss": "assets/figures/science10-en/q39-keyword-C.png"
+        },
+        "D": {
+          "ar": "Osteoporosis",
+          "gloss": "assets/figures/science10-en/q39-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Atherosclerosis forms plaques that narrow arteries and can reduce blood flow or cause clots.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q39-keywords.png"
+    },
+    {
+      "id": 40,
+      "promptAr": "Which disorder is genetic and produces many fluid-filled cysts in the kidneys?",
+      "objectiveAr": "Excretory disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q17   ·   Source p. 43",
+      "options": {
+        "A": {
+          "ar": "Nephritis",
+          "gloss": "assets/figures/science10-en/q40-keyword-A.png"
+        },
+        "B": {
+          "ar": "Kidney stones",
+          "gloss": "assets/figures/science10-en/q40-keyword-B.png"
+        },
+        "C": {
+          "ar": "Urinary tract blockage",
+          "gloss": "assets/figures/science10-en/q40-keyword-C.png"
+        },
+        "D": {
+          "ar": "Polycystic kidney disease",
+          "gloss": "assets/figures/science10-en/q40-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Polycystic kidney disease is inherited and gradually replaces healthy kidney tissue with cysts.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q40-keywords.png"
+    },
+    {
+      "id": 41,
+      "promptAr": "Inflammation of the glomeruli is called which disorder?",
+      "objectiveAr": "Excretory disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q17   ·   Source p. 43",
+      "options": {
+        "A": {
+          "ar": "Nephritis",
+          "gloss": "assets/figures/science10-en/q41-keyword-A.png"
+        },
+        "B": {
+          "ar": "Kidney stones",
+          "gloss": "assets/figures/science10-en/q41-keyword-B.png"
+        },
+        "C": {
+          "ar": "Cystitis",
+          "gloss": "assets/figures/science10-en/q41-keyword-C.png"
+        },
+        "D": {
+          "ar": "Urinary blockage",
+          "gloss": "assets/figures/science10-en/q41-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Nephritis often begins with inflamed glomeruli and can reduce kidney filtration.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q41-keywords.png"
+    },
+    {
+      "id": 42,
+      "promptAr": "Hard mineral deposits that form in the kidneys are called what?",
+      "objectiveAr": "Excretory disorders",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q17   ·   Source p. 43",
+      "options": {
+        "A": {
+          "ar": "Kidney stones",
+          "gloss": "assets/figures/science10-en/q42-keyword-A.png"
+        },
+        "B": {
+          "ar": "Cysts",
+          "gloss": "assets/figures/science10-en/q42-keyword-B.png"
+        },
+        "C": {
+          "ar": "Plaques",
+          "gloss": "assets/figures/science10-en/q42-keyword-C.png"
+        },
+        "D": {
+          "ar": "Calluses",
+          "gloss": "assets/figures/science10-en/q42-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Kidney stones are crystals of minerals and salts that can obstruct urine flow and cause pain.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q42-keywords.png"
+    },
+    {
+      "id": 43,
+      "promptAr": "Which is NOT a function of the excretory system?",
+      "objectiveAr": "Functions of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q18   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "Removing wastes",
+          "gloss": "assets/figures/science10-en/q43-keyword-A.png"
+        },
+        "B": {
+          "ar": "Regulating fluids and salts",
+          "gloss": "assets/figures/science10-en/q43-keyword-B.png"
+        },
+        "C": {
+          "ar": "Maintaining blood pH",
+          "gloss": "assets/figures/science10-en/q43-keyword-C.png"
+        },
+        "D": {
+          "ar": "Producing red blood cells",
+          "gloss": "assets/figures/science10-en/q43-keyword-D.png"
+        }
+      },
+      "answer": "D",
+      "explanationAr": "Red bone marrow produces blood cells. The excretory system removes wastes and regulates internal conditions.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q43-keywords.png"
+    },
+    {
+      "id": 44,
+      "promptAr": "The skin is part of the excretory system because it excretes which substances?",
+      "objectiveAr": "Functions of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q18   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "Carbon dioxide only",
+          "gloss": "assets/figures/science10-en/q44-keyword-A.png"
+        },
+        "B": {
+          "ar": "Water and salts in sweat",
+          "gloss": "assets/figures/science10-en/q44-keyword-B.png"
+        },
+        "C": {
+          "ar": "Bile",
+          "gloss": "assets/figures/science10-en/q44-keyword-C.png"
+        },
+        "D": {
+          "ar": "Glucose in large amounts",
+          "gloss": "assets/figures/science10-en/q44-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Sweat removes water, salts and a small amount of nitrogenous waste.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q44-keywords.png"
+    },
+    {
+      "id": 45,
+      "promptAr": "How do the kidneys help maintain a stable blood pH?",
+      "objectiveAr": "Functions of the excretory system",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q18   ·   Source p. 40",
+      "options": {
+        "A": {
+          "ar": "By adjusting hydrogen ions and bicarbonate",
+          "gloss": "assets/figures/science10-en/q45-keyword-A.png"
+        },
+        "B": {
+          "ar": "By producing melanin",
+          "gloss": "assets/figures/science10-en/q45-keyword-B.png"
+        },
+        "C": {
+          "ar": "By pumping blood",
+          "gloss": "assets/figures/science10-en/q45-keyword-C.png"
+        },
+        "D": {
+          "ar": "By storing calcium only",
+          "gloss": "assets/figures/science10-en/q45-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Kidneys excrete excess hydrogen ions and conserve or release bicarbonate to regulate acid-base balance.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q45-keywords.png"
+    },
+    {
+      "id": 46,
+      "promptAr": "Diagram Y shows inhalation. What happens to the diaphragm?",
+      "objectiveAr": "Inhalation and exhalation",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q19   ·   Source p. 37",
+      "options": {
+        "A": {
+          "ar": "It relaxes and moves up",
+          "gloss": "assets/figures/science10-en/q46-keyword-A.png"
+        },
+        "B": {
+          "ar": "It contracts and moves down",
+          "gloss": "assets/figures/science10-en/q46-keyword-B.png"
+        },
+        "C": {
+          "ar": "It remains still",
+          "gloss": "assets/figures/science10-en/q46-keyword-C.png"
+        },
+        "D": {
+          "ar": "It contracts and moves up",
+          "gloss": "assets/figures/science10-en/q46-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "During inhalation, the diaphragm contracts and flattens, increasing chest volume so air enters.",
+      "figures": [
+        "assets/figures/science10-en/q46-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q46-keywords.png"
+    },
+    {
+      "id": 47,
+      "promptAr": "What happens during exhalation at rest?",
+      "objectiveAr": "Inhalation and exhalation",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q19   ·   Source p. 37",
+      "options": {
+        "A": {
+          "ar": "The diaphragm contracts and chest volume increases",
+          "gloss": "assets/figures/science10-en/q47-keyword-A.png"
+        },
+        "B": {
+          "ar": "The diaphragm relaxes and chest volume decreases",
+          "gloss": "assets/figures/science10-en/q47-keyword-B.png"
+        },
+        "C": {
+          "ar": "The ribs move outward and air enters",
+          "gloss": "assets/figures/science10-en/q47-keyword-C.png"
+        },
+        "D": {
+          "ar": "The lungs actively pump air out",
+          "gloss": "assets/figures/science10-en/q47-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Relaxation lets the diaphragm dome upward, reducing thoracic volume and pushing air out.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q47-keywords.png"
+    },
+    {
+      "id": 48,
+      "promptAr": "Why does oxygen diffuse from the alveoli into the surrounding capillaries?",
+      "objectiveAr": "Inhalation and exhalation",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q19   ·   Source p. 37",
+      "options": {
+        "A": {
+          "ar": "Oxygen concentration is higher in the alveoli",
+          "gloss": "assets/figures/science10-en/q48-keyword-A.png"
+        },
+        "B": {
+          "ar": "Oxygen concentration is higher in the blood",
+          "gloss": "assets/figures/science10-en/q48-keyword-B.png"
+        },
+        "C": {
+          "ar": "Alveolar walls actively pump oxygen",
+          "gloss": "assets/figures/science10-en/q48-keyword-C.png"
+        },
+        "D": {
+          "ar": "Carbon dioxide pulls oxygen into the blood",
+          "gloss": "assets/figures/science10-en/q48-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "Oxygen moves down its concentration gradient through the thin alveolar and capillary walls into the blood.",
+      "figures": [
+        "assets/figures/science10-en/q48-figure-3.png"
+      ],
+      "keyword": "assets/figures/science10-en/q48-keywords.png"
+    },
+    {
+      "id": 49,
+      "promptAr": "The figure shows dialysis. Through which structure do wastes leave the blood?",
+      "objectiveAr": "Kidney treatments",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q20   ·   Source p. 44",
+      "options": {
+        "A": {
+          "ar": "Vein",
+          "gloss": "assets/figures/science10-en/q49-keyword-A.png"
+        },
+        "B": {
+          "ar": "Semipermeable membrane",
+          "gloss": "assets/figures/science10-en/q49-keyword-B.png"
+        },
+        "C": {
+          "ar": "Ureter",
+          "gloss": "assets/figures/science10-en/q49-keyword-C.png"
+        },
+        "D": {
+          "ar": "Urinary bladder",
+          "gloss": "assets/figures/science10-en/q49-keyword-D.png"
+        }
+      },
+      "answer": "B",
+      "explanationAr": "Wastes diffuse from the blood across a semipermeable membrane into dialysis fluid.",
+      "figures": [
+        "assets/figures/science10-en/q49-figure-3.jpeg"
+      ],
+      "keyword": "assets/figures/science10-en/q49-keywords.png"
+    },
+    {
+      "id": 50,
+      "promptAr": "What is the main complication of a kidney transplant, and how is it reduced?",
+      "objectiveAr": "Kidney treatments",
+      "unitAr": "Human body systems",
+      "lessonAr": "",
+      "source": "EOT item Q20   ·   Source p. 44",
+      "options": {
+        "A": {
+          "ar": "Rejection, reduced with immunosuppressant drugs",
+          "gloss": "assets/figures/science10-en/q50-keyword-A.png"
+        },
+        "B": {
+          "ar": "Kidney stones, reduced with exercise",
+          "gloss": "assets/figures/science10-en/q50-keyword-B.png"
+        },
+        "C": {
+          "ar": "Asthma, reduced with antibiotics",
+          "gloss": "assets/figures/science10-en/q50-keyword-C.png"
+        },
+        "D": {
+          "ar": "Bone fracture, reduced with calcium",
+          "gloss": "assets/figures/science10-en/q50-keyword-D.png"
+        }
+      },
+      "answer": "A",
+      "explanationAr": "The immune system may attack the donated kidney. Immunosuppressant medicines reduce this response.",
+      "figures": [],
+      "keyword": "assets/figures/science10-en/q50-keywords.png"
+    }
+  ],
+  "written": [
+    {
+      "id": 21,
+      "parts": [
+        {
+          "label": "A",
+          "promptAr": "A skin diagram shows the epidermis, dermis and subcutaneous layer. Name the three layers and state one structure found in the dermis.",
+          "objectiveAr": "Skin layers and structures",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w21A-keywords.png",
+          "source": "EOT item Q21",
+          "answerAr": "The layers are the epidermis, dermis and subcutaneous layer. A hair follicle, sweat gland, sebaceous gland, blood vessel, nerve or sensory receptor is found in the dermis.",
+          "marking": [
+            "Names epidermis",
+            "Names dermis and subcutaneous layer",
+            "Gives a correct dermal structure"
+          ]
+        },
+        {
+          "label": "B",
+          "promptAr": "Explain how the skin cools the body during exercise on a hot day. Include sweating and changes in skin blood vessels.",
+          "objectiveAr": "Temperature regulation by skin",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w21B-keywords.png",
+          "source": "EOT item Q21",
+          "answerAr": "Sweat glands release sweat. Its evaporation absorbs heat from the skin. Skin blood vessels widen, so more warm blood reaches the surface and loses heat to the surroundings.",
+          "marking": [
+            "Sweat is produced",
+            "Evaporation removes heat",
+            "Vasodilation increases heat loss"
+          ]
+        },
+        {
+          "label": "C",
+          "promptAr": "Explain how ultraviolet radiation can lead to skin cancer and describe two ways a person can reduce the risk.",
+          "objectiveAr": "Ultraviolet radiation and skin cancer",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w21C-keywords.png",
+          "source": "EOT item Q21",
+          "answerAr": "Ultraviolet radiation can damage DNA in skin cells. Mutated cells may divide uncontrollably. Risk falls by limiting midday Sun exposure, using sunscreen, wearing protective clothing or avoiding tanning beds.",
+          "marking": [
+            "Links UV to DNA damage",
+            "Links mutation to uncontrolled division",
+            "Gives two valid precautions"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "parts": [
+        {
+          "label": "A",
+          "promptAr": "Compare compact bone and spongy bone. Give two differences in structure or location.",
+          "objectiveAr": "Compact and spongy bone",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w22A-keywords.png",
+          "source": "EOT item Q22",
+          "answerAr": "Compact bone is dense and forms the hard outer layer of bones. Spongy bone contains many spaces and is found inside short and flat bones and at the ends of long bones. Spongy bone may contain red marrow.",
+          "marking": [
+            "Describes compact bone density or location",
+            "Describes spongy bone spaces or location",
+            "States two valid contrasts"
+          ]
+        },
+        {
+          "label": "B",
+          "promptAr": "Identify smooth, cardiac and skeletal muscle from their cell features, then state which type is voluntary.",
+          "objectiveAr": "Muscle cell identification",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w22B-keywords.png",
+          "source": "EOT item Q22",
+          "answerAr": "Smooth muscle has spindle-shaped non-striated cells. Cardiac muscle has branched striated cells and intercalated discs. Skeletal muscle has long striated multinucleate fibers and is the voluntary type.",
+          "marking": [
+            "Identifies smooth muscle",
+            "Identifies cardiac muscle",
+            "Identifies skeletal muscle as voluntary"
+          ]
+        },
+        {
+          "label": "C",
+          "promptAr": "Describe three functions of the skeletal system and give one body example for each function.",
+          "objectiveAr": "Functions of the skeleton",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w22C-keywords.png",
+          "source": "EOT item Q22",
+          "answerAr": "The skeleton supports the body, for example the vertebral column holds the trunk upright. It protects organs, for example the skull protects the brain. Red marrow forms blood cells. Other valid functions include movement and mineral storage.",
+          "marking": [
+            "Function and example 1",
+            "Function and example 2",
+            "Function and example 3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "parts": [
+        {
+          "label": "A",
+          "promptAr": "Trace the path of blood from the right atrium to the lungs, back to the heart, and then to the body.",
+          "objectiveAr": "Path of blood through two loops",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w23A-keywords.png",
+          "source": "EOT item Q23",
+          "answerAr": "Right atrium, right ventricle, pulmonary arteries, lungs, pulmonary veins, left atrium, left ventricle, aorta and body tissues.",
+          "marking": [
+            "Correct pulmonary path",
+            "Correct return to left heart",
+            "Correct systemic path through aorta"
+          ]
+        },
+        {
+          "label": "B",
+          "promptAr": "Explain how oxygen enters the blood and carbon dioxide leaves the blood at the alveoli. Refer to concentration gradients and thin walls.",
+          "objectiveAr": "Gas exchange at the alveoli",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w23B-keywords.png",
+          "source": "EOT item Q23",
+          "answerAr": "Oxygen concentration is higher in alveolar air than in deoxygenated blood, so oxygen diffuses through the one-cell-thick alveolar and capillary walls into the blood. Carbon dioxide diffuses in the opposite direction into the alveoli for exhalation.",
+          "marking": [
+            "Uses oxygen concentration gradient",
+            "Mentions thin diffusion barrier",
+            "Explains opposite carbon dioxide movement"
+          ]
+        },
+        {
+          "label": "C",
+          "promptAr": "Compare asthma, emphysema and atherosclerosis. State the structure affected and how the condition reduces oxygen delivery.",
+          "objectiveAr": "Circulatory and respiratory disorders",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w23C-keywords.png",
+          "source": "EOT item Q23",
+          "answerAr": "Asthma narrows inflamed bronchioles and reduces airflow. Emphysema destroys alveolar walls and reduces the surface area for gas exchange. Atherosclerosis narrows arteries and reduces blood flow to tissues.",
+          "marking": [
+            "Explains asthma",
+            "Explains emphysema",
+            "Explains atherosclerosis"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "parts": [
+        {
+          "label": "A",
+          "promptAr": "Name the renal cortex, renal medulla and renal pelvis, then name the filtering unit of the kidney and the site where filtration begins.",
+          "objectiveAr": "Kidney and nephron structures",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w24A-keywords.png",
+          "source": "EOT item Q24",
+          "answerAr": "The kidney regions are the renal cortex, renal medulla and renal pelvis. The nephron is the filtering unit. Filtration begins as blood passes through the glomerulus into Bowman's capsule.",
+          "marking": [
+            "Names three kidney regions",
+            "Names nephron",
+            "Identifies glomerulus and Bowman's capsule"
+          ]
+        },
+        {
+          "label": "B",
+          "promptAr": "Describe filtration in the glomerulus and reabsorption along the renal tubule. Include what returns to the blood and what remains to form urine.",
+          "objectiveAr": "Filtration and reabsorption",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w24B-keywords.png",
+          "source": "EOT item Q24",
+          "answerAr": "Pressure filters water and small solutes from the glomerulus into Bowman's capsule, while blood cells and large proteins remain in the blood. The tubule returns most water, glucose and needed ions to nearby capillaries. Excess water, urea and unwanted ions remain and form urine.",
+          "marking": [
+            "Explains pressure filtration",
+            "Explains selective reabsorption",
+            "Identifies substances remaining in urine"
+          ]
+        },
+        {
+          "label": "C",
+          "promptAr": "Trace urine from the collecting tubule until it leaves the body, then explain how dialysis replaces one kidney function.",
+          "objectiveAr": "Urine pathway and kidney treatment",
+          "figures": [],
+          "keyword": "assets/figures/science10-en/w24C-keywords.png",
+          "source": "EOT item Q24",
+          "answerAr": "Urine moves from collecting tubules to the renal pelvis, ureter, urinary bladder and urethra. Dialysis passes blood beside a semipermeable membrane so urea, excess ions and water move into dialysis fluid before cleaned blood returns to the body.",
+          "marking": [
+            "Correct urine pathway",
+            "Mentions semipermeable membrane",
+            "Explains removal of wastes and excess fluid"
+          ]
+        }
+      ]
+    }
+  ]
+}
