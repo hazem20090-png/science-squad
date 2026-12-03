@@ -7,7 +7,7 @@ init10VisitorCounter();
 
 fetch('science10-questions.json?v=20261203-1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('science10 data');return response.json()}).then(data=>{
   if(data.mcq?.length!==50||data.written?.length!==15||data.written.reduce((sum,group)=>sum+group.parts.length,0)!==45)throw new Error('invalid science10 data');
-  science10State.data=data;bind10Home();reveal10();
+  science10State.data=data;bind10Home();reveal10();const direct=new URLSearchParams(location.search).get('start');if(direct==='mcq')start10Mcq();if(direct==='written')start10Written();
 }).catch(()=>science10Root.innerHTML='<section class="science-load-error"><h2>تعذّر تحميل أسئلة العاشر</h2><button onclick="location.reload()">إعادة التحميل</button></section>');
 
 document.querySelectorAll('.science-links a[href^="#"]').forEach(link=>link.addEventListener('click',event=>{event.preventDefault();show10Home(link.getAttribute('href'))}));

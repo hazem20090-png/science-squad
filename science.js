@@ -16,7 +16,7 @@ async function initScienceVisitorCounter(){
 
 fetch('science-questions.json?v=20261202-3',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('science data');return r.json()}).then(data=>{
   if(data.mcq?.length!==40||data.written?.length!==8)throw new Error('invalid science data');
-  scienceState.data=data;bindScienceHome();revealScience();
+  scienceState.data=data;bindScienceHome();revealScience();const direct=new URLSearchParams(location.search).get('start');if(direct==='mcq')startScienceMcq();if(direct==='written')startScienceWritten();
 }).catch(()=>scienceRoot.innerHTML='<section class="science-load-error"><h2>تعذّر تحميل أسئلة العلوم</h2><button onclick="location.reload()">إعادة التحميل</button></section>');
 
 document.querySelectorAll('.science-links a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showScienceHome(a.getAttribute('href'))}));
