@@ -3,17 +3,6 @@ const scienceRoot=document.querySelector('#scienceApp');
 const scienceHome=scienceRoot.innerHTML;
 const safeScience=(value='')=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const scienceList=value=>Array.isArray(value)?value:(value?[value]:[]);
-initScienceVisitorCounter();
-
-async function initScienceVisitorCounter(){
-  const display=document.querySelector('#scienceVisitorCount');if(!display)return;
-  const counterKey='science_squad_hazem20090_term1_2026_2027_visitors_v1',browserKey='science-squad-visitor-counted-v1';
-  const liveSite=location.hostname==='hazem20090-png.github.io';let storageCounted=false;
-  try{storageCounted=localStorage.getItem(browserKey)==='yes'}catch{}
-  const cookieCounted=document.cookie.split('; ').some(cookie=>cookie===`${browserKey}=yes`),action=liveSite&&!(storageCounted||cookieCounted)?'hit':'get';
-  try{const response=await fetch(`https://countapi.mileshilliard.com/api/v1/${action}/${counterKey}`,{cache:'no-store'});if(!response.ok)throw new Error('counter');const data=await response.json(),value=Number(data.value);if(!Number.isFinite(value))throw new Error('counter value');display.textContent=new Intl.NumberFormat('en-US').format(value);if(liveSite&&action==='hit'){try{localStorage.setItem(browserKey,'yes')}catch{}document.cookie=`${browserKey}=yes; Max-Age=31536000; Path=/; SameSite=Lax; Secure`}}catch{display.textContent='4,500+';document.querySelector('.science-visitor-counter')?.classList.add('offline')}
-}
-
 fetch('science-questions.json?v=20261202-3',{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error('science data');return r.json()}).then(data=>{
   if(data.mcq?.length!==40||data.written?.length!==8)throw new Error('invalid science data');
   scienceState.data=data;bindScienceHome();revealScience();const direct=new URLSearchParams(location.search).get('start');if(direct==='mcq')startScienceMcq();if(direct==='written')startScienceWritten();
