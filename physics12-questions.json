@@ -1,0 +1,2715 @@
+{
+  "mcq": [
+    {
+      "source": "EOT Q1 · Like Book p.19 Q32 · in 3 files · Slide 10",
+      "objectiveAr": "Gravitational Potential Energy",
+      "id": 1,
+      "promptEn": "A 2.5 kg book is lifted from a desk 0.80 m high to a shelf 2.00 m high. What is the GPE of the book–Earth system relative to the desk when the book is on the shelf?",
+      "promptAr": "رُفع كتاب كتلته 2.5 kg من مكتب ارتفاعه 0.80 m إلى رف ارتفاعه 2.00 m. ما طاقة الوضع للنظام (كتاب–أرض) بالنسبة للمكتب عندما يكون الكتاب على الرف؟",
+      "options": {
+        "A": {
+          "en": "29.4 J",
+          "ar": ""
+        },
+        "B": {
+          "en": "49.0 J",
+          "ar": ""
+        },
+        "C": {
+          "en": "19.6 J",
+          "ar": ""
+        },
+        "D": {
+          "en": "−29.4 J",
+          "ar": ""
+        }
+      },
+      "answer": "A",
+      "explanationEn": "h is measured from the desk: h = 2.00 − 0.80 = 1.20 m.  GPE = mgh = 2.5 × 9.8 × 1.20 = 29.4 J",
+      "explanationAr": "يُقاس h من المكتب: h = 1.20 m ، GPE = mgh = 2.5 × 9.8 × 1.20 = 29.4 J",
+      "figures": [
+        "assets/figures/physics12/slide-10.png"
+      ]
+    },
+    {
+      "source": "EOT Q1 · Like Book p.19 Q33 · Slide 12",
+      "objectiveAr": "Gravitational Potential Energy",
+      "id": 2,
+      "promptEn": "A 1.5 kg brick falls 8.0 m from a roof to the ground. Which row gives the change in GPE of the brick–Earth system and the work done by gravity?",
+      "promptAr": "يسقط طوب كتلته 1.5 kg مسافة 8.0 m من سطح إلى الأرض. أي صف يعطي التغير في طاقة الوضع وشغل الجاذبية؟",
+      "options": {
+        "A": {
+          "en": "ΔGPE = −118 J ;  W = +118 J",
+          "ar": "ΔGPE = −118 J ؛ W = +118 J"
+        },
+        "B": {
+          "en": "ΔGPE = +118 J ;  W = −118 J",
+          "ar": "ΔGPE = +118 J ؛ W = −118 J"
+        },
+        "C": {
+          "en": "ΔGPE = −118 J ;  W = −118 J",
+          "ar": "ΔGPE = −118 J ؛ W = −118 J"
+        },
+        "D": {
+          "en": "ΔGPE = +118 J ;  W = +118 J",
+          "ar": "ΔGPE = +118 J ؛ W = +118 J"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "ΔGPE = −mgh = −1.5 × 9.8 × 8.0 = −118 J.  Work by gravity is the opposite: W = −ΔGPE = +118 J",
+      "explanationAr": "ΔGPE = −mgh = −118 J ، وشغل الجاذبية عكسه: W = +118 J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q1 · Book p.18 · Slide 14",
+      "objectiveAr": "Gravitational Potential Energy",
+      "id": 3,
+      "promptEn": "A ball is thrown straight up. Ignoring air resistance, what happens while it rises?",
+      "promptAr": "قُذفت كرة رأسياً لأعلى. بإهمال مقاومة الهواء، ماذا يحدث أثناء صعودها؟",
+      "options": {
+        "A": {
+          "en": "KE decreases, GPE increases, total mechanical energy stays constant",
+          "ar": "تقل الحركية وتزداد طاقة الوضع وتبقى الطاقة الميكانيكية ثابتة"
+        },
+        "B": {
+          "en": "KE increases, GPE decreases, total energy increases",
+          "ar": "تزداد الحركية وتقل طاقة الوضع وتزداد الطاقة الكلية"
+        },
+        "C": {
+          "en": "KE and GPE both decrease",
+          "ar": "تقل الحركية وطاقة الوضع معاً"
+        },
+        "D": {
+          "en": "Gravity does positive work on the ball",
+          "ar": "تبذل الجاذبية شغلاً موجباً على الكرة"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Going up, gravity does negative work: KE → GPE. With no friction, KE + GPE is constant.",
+      "explanationAr": "عند الصعود تبذل الجاذبية شغلاً سالباً فتتحول الحركية إلى وضع، ومجموعهما ثابت.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q1 · Booklet-style · ملزمة · Slide 16",
+      "objectiveAr": "Gravitational Potential Energy",
+      "id": 4,
+      "promptEn": "A 0.50 kg ball is thrown up and rises 2.0 m above the hand. The reference level is the highest point. What is the GPE at the hand?",
+      "promptAr": "تُقذف كرة 0.50 kg فترتفع 2.0 m فوق اليد. المستوى المرجعي عند أعلى نقطة. ما طاقة الوضع عند اليد؟",
+      "options": {
+        "A": {
+          "en": "+9.8 J",
+          "ar": ""
+        },
+        "B": {
+          "en": "0 J",
+          "ar": ""
+        },
+        "C": {
+          "en": "−9.8 J",
+          "ar": ""
+        },
+        "D": {
+          "en": "−19.6 J",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "The hand is 2.0 m BELOW the reference level: GPE = mgh = 0.50 × 9.8 × (−2.0) = −9.8 J",
+      "explanationAr": "اليد تحت المستوى المرجعي بـ 2.0 m ← GPE = −9.8 J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q2 · Book p.20 · Slide 19",
+      "objectiveAr": "Elastic PE & Rest Energy",
+      "id": 5,
+      "promptEn": "Which object stores mainly elastic potential energy?",
+      "promptAr": "أي الأجسام الآتية يخزّن بشكل رئيسي طاقة وضع مرونية؟",
+      "options": {
+        "A": {
+          "en": "A book resting on a high shelf",
+          "ar": "كتاب على رف مرتفع"
+        },
+        "B": {
+          "en": "A stretched bow string",
+          "ar": "وتر قوس مشدود"
+        },
+        "C": {
+          "en": "A car moving on a highway",
+          "ar": "سيارة تتحرك على طريق سريع"
+        },
+        "D": {
+          "en": "A cup of hot tea",
+          "ar": "كوب شاي ساخن"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Elastic PE is stored when an object changes shape — the stretched bow string.",
+      "explanationAr": "تُخزَّن الطاقة المرونية عند تغيّر شكل الجسم — وتر القوس المشدود.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q2 · Book p.22 · Slide 21",
+      "objectiveAr": "Elastic PE & Rest Energy",
+      "id": 6,
+      "promptEn": "What is the rest energy of a 1.0 g mass?  (c = 3.00 × 10⁸ m/s)",
+      "promptAr": "ما طاقة السكون لكتلة مقدارها 1.0 g؟ (c = 3.00 × 10⁸ m/s)",
+      "options": {
+        "A": {
+          "en": "3.0 × 10⁵ J",
+          "ar": ""
+        },
+        "B": {
+          "en": "9.0 × 10¹⁶ J",
+          "ar": ""
+        },
+        "C": {
+          "en": "9.0 × 10¹³ J",
+          "ar": ""
+        },
+        "D": {
+          "en": "3.0 × 10¹¹ J",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "m = 1.0 g = 1.0 × 10⁻³ kg.  E₀ = mc² = 1.0 × 10⁻³ × (3.00 × 10⁸)² = 9.0 × 10¹³ J",
+      "explanationAr": "حوّل الكتلة إلى kg: 1.0 × 10⁻³ kg ، E₀ = mc² = 9.0 × 10¹³ J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q2 · Like Book p.22 Q35 · Slide 23",
+      "objectiveAr": "Elastic PE & Rest Energy",
+      "id": 7,
+      "promptEn": "A spring toy is compressed, then released, and flies straight up. At the top of its flight, the energy of the toy–Earth system is:",
+      "promptAr": "ضُغطت لعبة نابضية ثم أُفلتت فطارت رأسياً لأعلى. عند أعلى نقطة، تكون طاقة النظام (لعبة–أرض):",
+      "options": {
+        "A": {
+          "en": "all elastic potential energy",
+          "ar": "طاقة مرونية فقط"
+        },
+        "B": {
+          "en": "all kinetic energy",
+          "ar": "طاقة حركية فقط"
+        },
+        "C": {
+          "en": "all gravitational potential energy",
+          "ar": "طاقة وضع جاذبية فقط"
+        },
+        "D": {
+          "en": "half kinetic, half elastic",
+          "ar": "نصفها حركية ونصفها مرونية"
+        }
+      },
+      "answer": "C",
+      "explanationEn": "At the top v = 0 (KE = 0) and the spring is relaxed (elastic PE = 0), so all the energy is GPE.",
+      "explanationAr": "عند القمة السرعة صفر والنابض غير مضغوط، فكل الطاقة طاقة وضع جاذبية.",
+      "figures": [
+        "assets/figures/physics12/slide-23.png"
+      ]
+    },
+    {
+      "source": "EOT Q2 · Booklet-style · ملزمة · Slide 25",
+      "objectiveAr": "Elastic PE & Rest Energy",
+      "id": 8,
+      "promptEn": "During a pole vault, which is the correct order of the main energy changes?",
+      "promptAr": "في القفز بالزانة، ما الترتيب الصحيح لتحولات الطاقة؟",
+      "options": {
+        "A": {
+          "en": "KE → elastic PE → GPE",
+          "ar": "حركية ← مرونية ← جاذبية"
+        },
+        "B": {
+          "en": "GPE → KE → elastic PE",
+          "ar": "جاذبية ← حركية ← مرونية"
+        },
+        "C": {
+          "en": "elastic PE → KE → GPE",
+          "ar": "مرونية ← حركية ← جاذبية"
+        },
+        "D": {
+          "en": "KE → GPE → elastic PE",
+          "ar": "حركية ← جاذبية ← مرونية"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Running gives KE; the bending pole stores it as elastic PE; the straightening pole lifts the vaulter (GPE).",
+      "explanationAr": "الجري حركية، ثم انحناء العصا مرونية، ثم الارتفاع جاذبية.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q3 · Book p.31 · Slide 28",
+      "objectiveAr": "Elastic & Inelastic Collisions",
+      "id": 9,
+      "promptEn": "Two carts collide and stick together. Which statement is correct?",
+      "promptAr": "تصطدم عربتان وتلتحمان معاً. أي العبارات صحيحة؟",
+      "options": {
+        "A": {
+          "en": "Momentum and KE are both conserved",
+          "ar": "الزخم والطاقة الحركية محفوظان"
+        },
+        "B": {
+          "en": "Momentum is conserved; KE decreases",
+          "ar": "الزخم محفوظ والطاقة الحركية تقل"
+        },
+        "C": {
+          "en": "KE is conserved; momentum decreases",
+          "ar": "الطاقة الحركية محفوظة والزخم يقل"
+        },
+        "D": {
+          "en": "Neither momentum nor KE is conserved",
+          "ar": "لا الزخم ولا الطاقة الحركية محفوظان"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Sticking together = perfectly inelastic. Momentum is always conserved; some KE becomes thermal energy, sound and deformation.",
+      "explanationAr": "الالتحام تصادم غير مرن: الزخم محفوظ دائماً، وجزء من الطاقة الحركية يتحول إلى حرارة وصوت وتشوّه.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q3 · Like Book p.31 Ex.6 · in 6 files · Slide 30",
+      "objectiveAr": "Elastic & Inelastic Collisions",
+      "id": 10,
+      "promptEn": "A 1200 kg car moving at 16 m/s hits the back of a 1800 kg car moving at 6.0 m/s in the same direction. They lock together. Find the final velocity.",
+      "promptAr": "سيارة كتلتها 1200 kg تتحرك بسرعة 16 m/s تصطدم بمؤخرة سيارة كتلتها 1800 kg تتحرك بسرعة 6.0 m/s في الاتجاه نفسه وتلتحمان. أوجد السرعة النهائية.",
+      "options": {
+        "A": {
+          "en": "8.0 m/s",
+          "ar": ""
+        },
+        "B": {
+          "en": "10.0 m/s",
+          "ar": ""
+        },
+        "C": {
+          "en": "11.0 m/s",
+          "ar": ""
+        },
+        "D": {
+          "en": "22.0 m/s",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "v = (m₁v₁ + m₂v₂)/(m₁ + m₂) = (1200×16 + 1800×6.0)/3000 = 30 000/3000 = 10.0 m/s",
+      "explanationAr": "v = (1200×16 + 1800×6.0) / 3000 = 10.0 m/s",
+      "figures": [
+        "assets/figures/physics12/slide-30.png"
+      ]
+    },
+    {
+      "source": "EOT Q3 · Like Book p.32 Q44 · in 4 files · Slide 32",
+      "objectiveAr": "Elastic & Inelastic Collisions",
+      "id": 11,
+      "promptEn": "A 10.0 g bullet is fired into a 4.99 kg block at rest and embeds in it. Together they move at 0.60 m/s. What was the initial speed of the bullet?",
+      "promptAr": "أُطلقت رصاصة كتلتها 10.0 g على قطعة خشب ساكنة كتلتها 4.99 kg واستقرت فيها، فتحركتا معاً بسرعة 0.60 m/s. ما السرعة الابتدائية للرصاصة؟",
+      "options": {
+        "A": {
+          "en": "150 m/s",
+          "ar": ""
+        },
+        "B": {
+          "en": "299 m/s",
+          "ar": ""
+        },
+        "C": {
+          "en": "300 m/s",
+          "ar": ""
+        },
+        "D": {
+          "en": "600 m/s",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "m v = (m + M) v_f → v = (5.00 × 0.60)/0.0100 = 300 m/s  (use the TOTAL mass 5.00 kg)",
+      "explanationAr": "v = (5.00 × 0.60) / 0.0100 = 300 m/s (نستخدم الكتلة الكلية)",
+      "figures": []
+    },
+    {
+      "source": "EOT Q3 · Booklet-style · ملزمة · Slide 34",
+      "objectiveAr": "Elastic & Inelastic Collisions",
+      "id": 12,
+      "promptEn": "Two carts collide. Total KE is 12 J before and 7.5 J after; the carts move apart. The collision is:",
+      "promptAr": "تصادمت عربتان. الطاقة الحركية 12 J قبل و7.5 J بعد، وانفصلت العربتان. التصادم:",
+      "options": {
+        "A": {
+          "en": "elastic",
+          "ar": "مرن"
+        },
+        "B": {
+          "en": "inelastic",
+          "ar": "غير مرن"
+        },
+        "C": {
+          "en": "perfectly inelastic",
+          "ar": "عديم المرونة"
+        },
+        "D": {
+          "en": "superelastic",
+          "ar": "فوق المرن"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "KE decreased but the carts separated → inelastic (perfectly inelastic needs them to stick together).",
+      "explanationAr": "قلت الطاقة والعربتان انفصلتا ← غير مرن.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q4 · Like Book p.58 Q17 · Slide 37",
+      "objectiveAr": "Thermal Radiation",
+      "id": 13,
+      "promptEn": "As the temperature of a hot object increases, how do the peak frequency and the total power radiated change?",
+      "promptAr": "عند زيادة درجة حرارة جسم ساخن، كيف يتغير تردد القمة والقدرة الكلية المشعة؟",
+      "options": {
+        "A": {
+          "en": "Peak frequency increases; power increases",
+          "ar": "يزداد تردد القمة وتزداد القدرة"
+        },
+        "B": {
+          "en": "Peak frequency decreases; power increases",
+          "ar": "يقل تردد القمة وتزداد القدرة"
+        },
+        "C": {
+          "en": "Peak frequency increases; power decreases",
+          "ar": "يزداد تردد القمة وتقل القدرة"
+        },
+        "D": {
+          "en": "Both stay the same",
+          "ar": "يبقيان ثابتين"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Hotter objects peak at higher frequency (red → white), and power ∝ T⁴.",
+      "explanationAr": "الأجسام الأسخن تكون قمتها عند تردد أعلى، والقدرة ∝ T⁴.",
+      "figures": [
+        "assets/figures/physics12/slide-37.png"
+      ]
+    },
+    {
+      "source": "EOT Q4 · Book p.47 · Slide 39",
+      "objectiveAr": "Thermal Radiation",
+      "id": 14,
+      "promptEn": "A metal sphere at 1500 K is heated to 3000 K. How many times more power does it radiate?",
+      "promptAr": "كرة فلزية عند 1500 K سُخّنت إلى 3000 K. كم مرة تتضاعف القدرة المشعة؟",
+      "options": {
+        "A": {
+          "en": "2",
+          "ar": ""
+        },
+        "B": {
+          "en": "4",
+          "ar": ""
+        },
+        "C": {
+          "en": "8",
+          "ar": ""
+        },
+        "D": {
+          "en": "16",
+          "ar": ""
+        }
+      },
+      "answer": "D",
+      "explanationEn": "P ∝ T⁴ → (3000/1500)⁴ = 2⁴ = 16",
+      "explanationAr": "P ∝ T⁴ ← (2)⁴ = 16",
+      "figures": []
+    },
+    {
+      "source": "EOT Q4 · Book p.48 · Slide 41",
+      "objectiveAr": "Thermal Radiation",
+      "id": 15,
+      "promptEn": "Where did classical wave theory fail to explain thermal radiation?",
+      "promptAr": "أين فشلت النظرية الموجية الكلاسيكية في تفسير الإشعاع الحراري؟",
+      "options": {
+        "A": {
+          "en": "It could not explain low-frequency radiation",
+          "ar": "لم تفسّر الإشعاع منخفض التردد"
+        },
+        "B": {
+          "en": "It predicted infinite energy at high frequencies",
+          "ar": "تنبأت بطاقة لا نهائية عند الترددات العالية"
+        },
+        "C": {
+          "en": "It predicted that hot objects emit no radiation",
+          "ar": "تنبأت بأن الأجسام الساخنة لا تشع"
+        },
+        "D": {
+          "en": "It predicted that power decreases with temperature",
+          "ar": "تنبأت بأن القدرة تقل مع الحرارة"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Wave theory matched only the low-frequency part and predicted ever-increasing (infinite) energy at high frequencies.",
+      "explanationAr": "تطابقت النظرية الموجية مع الترددات المنخفضة فقط، وتنبأت بطاقة لا نهائية عند الترددات العالية.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q4 · Booklet-style · ملزمة · Slide 43",
+      "objectiveAr": "Thermal Radiation",
+      "id": 16,
+      "promptEn": "Three stars look red, yellow and blue-white. Which list goes from coolest to hottest?",
+      "promptAr": "ثلاثة نجوم ألوانها أحمر وأصفر وأزرق أبيض. أي ترتيب من الأبرد إلى الأسخن؟",
+      "options": {
+        "A": {
+          "en": "red, yellow, blue-white",
+          "ar": "أحمر، أصفر، أزرق أبيض"
+        },
+        "B": {
+          "en": "blue-white, yellow, red",
+          "ar": "أزرق أبيض، أصفر، أحمر"
+        },
+        "C": {
+          "en": "yellow, red, blue-white",
+          "ar": "أصفر، أحمر، أزرق أبيض"
+        },
+        "D": {
+          "en": "red, blue-white, yellow",
+          "ar": "أحمر، أزرق أبيض، أصفر"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Hotter → higher peak frequency → colour shifts from red to blue-white.",
+      "explanationAr": "كلما زادت الحرارة انزاح اللون من الأحمر نحو الأزرق.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q5 · Book p.48 · Slide 46",
+      "objectiveAr": "Planck's Quantized Energy",
+      "id": 17,
+      "promptEn": "According to Planck, an atom vibrating at frequency f CANNOT have which energy?",
+      "promptAr": "حسب بلانك، أي طاقة لا يمكن أن تمتلكها ذرة تهتز بتردد f؟",
+      "options": {
+        "A": {
+          "en": "hf",
+          "ar": ""
+        },
+        "B": {
+          "en": "2hf",
+          "ar": ""
+        },
+        "C": {
+          "en": "1.5hf",
+          "ar": ""
+        },
+        "D": {
+          "en": "3hf",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "E = nhf with n a whole number (0, 1, 2, 3 ...). 1.5hf is not allowed.",
+      "explanationAr": "E = nhf حيث n عدد صحيح، لذلك 1.5hf غير مسموحة.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q5 · Book p.48 · Slide 48",
+      "objectiveAr": "Planck's Quantized Energy",
+      "id": 18,
+      "promptEn": "An atomic oscillator of frequency 5.0 × 10¹³ Hz is in the level n = 3. What is its energy?  (h = 6.63 × 10⁻³⁴ J·s)",
+      "promptAr": "مذبذب ذري تردده 5.0 × 10¹³ Hz في المستوى n = 3. ما طاقته؟ (h = 6.63 × 10⁻³⁴ J·s)",
+      "options": {
+        "A": {
+          "en": "3.3 × 10⁻²⁰ J",
+          "ar": ""
+        },
+        "B": {
+          "en": "9.9 × 10⁻²⁰ J",
+          "ar": ""
+        },
+        "C": {
+          "en": "6.6 × 10⁻²⁰ J",
+          "ar": ""
+        },
+        "D": {
+          "en": "1.0 × 10⁻¹⁹ eV",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "E = nhf = 3 × 6.63 × 10⁻³⁴ × 5.0 × 10¹³ = 9.9 × 10⁻²⁰ J",
+      "explanationAr": "E = nhf = 3 × 6.63 × 10⁻³⁴ × 5.0 × 10¹³ = 9.9 × 10⁻²⁰ J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q5 · Like Book p.52 Q3 · in 7 files · Slide 50",
+      "objectiveAr": "Planck's Quantized Energy",
+      "id": 19,
+      "promptEn": "Rank these photons from least to greatest energy:  P = 0.50 eV,  Q = 310 nm,  R = 827 nm,  S = 2.5 eV",
+      "promptAr": "رتّب الفوتونات الآتية من الأقل إلى الأعلى طاقة: P = 0.50 eV ، Q = 310 nm ، R = 827 nm ، S = 2.5 eV",
+      "options": {
+        "A": {
+          "en": "P < R < S < Q",
+          "ar": ""
+        },
+        "B": {
+          "en": "Q < S < R < P",
+          "ar": ""
+        },
+        "C": {
+          "en": "P < S < R < Q",
+          "ar": ""
+        },
+        "D": {
+          "en": "R < P < Q < S",
+          "ar": ""
+        }
+      },
+      "answer": "A",
+      "explanationEn": "E = 1240/λ: Q = 1240/310 = 4.0 eV, R = 1240/827 = 1.5 eV. So 0.50 < 1.5 < 2.5 < 4.0 eV",
+      "explanationAr": "Q = 4.0 eV ، R = 1.5 eV ← الترتيب: P < R < S < Q",
+      "figures": []
+    },
+    {
+      "source": "EOT Q5 · Booklet-style · ملزمة · Slide 52",
+      "objectiveAr": "Planck's Quantized Energy",
+      "id": 20,
+      "promptEn": "An atom's vibrational energy drops from 5hf to 2hf. How much energy is emitted?",
+      "promptAr": "تنخفض طاقة ذرة من 5hf إلى 2hf. ما الطاقة المنبعثة؟",
+      "options": {
+        "A": {
+          "en": "hf",
+          "ar": ""
+        },
+        "B": {
+          "en": "2hf",
+          "ar": ""
+        },
+        "C": {
+          "en": "3hf",
+          "ar": ""
+        },
+        "D": {
+          "en": "7hf",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "ΔE = (n_i − n_f)hf = (5 − 2)hf = 3hf",
+      "explanationAr": "ΔE = (5 − 2)hf = 3hf",
+      "figures": []
+    },
+    {
+      "source": "EOT Q6 · Book p.50 · Slide 55",
+      "objectiveAr": "The Photoelectric Effect",
+      "id": 21,
+      "promptEn": "What is the threshold frequency of a metal?",
+      "promptAr": "ما المقصود بتردد العتبة لفلز؟",
+      "options": {
+        "A": {
+          "en": "The frequency at which the most electrons are emitted",
+          "ar": "التردد الذي تنبعث عنده أكبر كمية إلكترونات"
+        },
+        "B": {
+          "en": "The minimum frequency of light that ejects electrons from the metal",
+          "ar": "أقل تردد للضوء يحرر إلكترونات من الفلز"
+        },
+        "C": {
+          "en": "The maximum frequency the metal can absorb",
+          "ar": "أكبر تردد يمكن للفلز امتصاصه"
+        },
+        "D": {
+          "en": "The frequency of the emitted electrons",
+          "ar": "تردد الإلكترونات المنبعثة"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Below f₀ no electrons are emitted, whatever the intensity.",
+      "explanationAr": "تحت f₀ لا تنبعث إلكترونات مهما كانت الشدة.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q6 · Book p.58 Q16 · Slide 57",
+      "objectiveAr": "The Photoelectric Effect",
+      "id": 22,
+      "promptEn": "Why can high-intensity, low-frequency light not eject electrons, while low-intensity, high-frequency light can?",
+      "promptAr": "لماذا لا يحرر الضوء عالي الشدة منخفض التردد إلكترونات، بينما يحررها الضوء منخفض الشدة عالي التردد؟",
+      "options": {
+        "A": {
+          "en": "Bright light has photons with more energy",
+          "ar": "الضوء الشديد فوتوناته أعلى طاقة"
+        },
+        "B": {
+          "en": "Each photon's energy hf is below the work function, and one photon frees one electron",
+          "ar": "طاقة كل فوتون hf أقل من دالة الشغل، والفوتون الواحد يحرر إلكتروناً واحداً"
+        },
+        "C": {
+          "en": "Low-frequency light has no photons",
+          "ar": "الضوء منخفض التردد ليس له فوتونات"
+        },
+        "D": {
+          "en": "The metal reflects all high-intensity light",
+          "ar": "الفلز يعكس كل الضوء الشديد"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Intensity = number of photons. One photon gives all its energy hf to one electron; if hf < W₀, no electron escapes.",
+      "explanationAr": "الشدة = عدد الفوتونات. الفوتون يعطي طاقته hf لإلكترون واحد، فإن كانت أقل من دالة الشغل لا يتحرر.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q6 · Like Book p.54 Q5 · Slide 59",
+      "objectiveAr": "The Photoelectric Effect",
+      "id": 23,
+      "promptEn": "An electron has 3.0 eV of kinetic energy. What is this energy in joules?",
+      "promptAr": "إلكترون طاقته الحركية 3.0 eV. ما قيمتها بالجول؟",
+      "options": {
+        "A": {
+          "en": "1.9 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "B": {
+          "en": "4.8 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "C": {
+          "en": "5.3 × 10⁻²⁰ J",
+          "ar": ""
+        },
+        "D": {
+          "en": "4.8 × 10¹⁹ J",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "1 eV = 1.60 × 10⁻¹⁹ J → 3.0 × 1.60 × 10⁻¹⁹ = 4.8 × 10⁻¹⁹ J",
+      "explanationAr": "3.0 × 1.60 × 10⁻¹⁹ = 4.8 × 10⁻¹⁹ J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q6 · Booklet-style · ملزمة · Slide 61",
+      "objectiveAr": "The Photoelectric Effect",
+      "id": 24,
+      "promptEn": "Which observation can wave theory NOT explain?",
+      "promptAr": "أي ملاحظة لا تستطيع نظرية الموجات تفسيرها؟",
+      "options": {
+        "A": {
+          "en": "Very bright red light ejects no electrons from zinc",
+          "ar": "ضوء أحمر ساطع جداً لا يحرر إلكترونات من الخارصين"
+        },
+        "B": {
+          "en": "Light can be diffracted by a slit",
+          "ar": "يحيد الضوء عند مروره بشق"
+        },
+        "C": {
+          "en": "Brighter UV light gives more current",
+          "ar": "ضوء فوق بنفسجي أشد يعطي تياراً أكبر"
+        },
+        "D": {
+          "en": "Light carries energy",
+          "ar": "الضوء يحمل طاقة"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Wave theory says enough intensity at any frequency should eject electrons; a threshold frequency needs photons.",
+      "explanationAr": "حسب نظرية الموجات تكفي الشدة العالية، لكن وجود تردد عتبة يحتاج نموذج الفوتون.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q7 · Like Book p.58 Q21 · Slide 64",
+      "objectiveAr": "Photon Energy & Intensity",
+      "id": 25,
+      "promptEn": "What is the energy, in eV, of a photon from a laser pointer of wavelength 650 nm?",
+      "promptAr": "ما طاقة الفوتون بوحدة eV الصادر من مؤشر ليزر طوله الموجي 650 nm؟",
+      "options": {
+        "A": {
+          "en": "0.52 eV",
+          "ar": ""
+        },
+        "B": {
+          "en": "1.24 eV",
+          "ar": ""
+        },
+        "C": {
+          "en": "1.91 eV",
+          "ar": ""
+        },
+        "D": {
+          "en": "3.06 eV",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "E = 1240/λ = 1240/650 = 1.91 eV",
+      "explanationAr": "E = 1240/650 = 1.91 eV",
+      "figures": []
+    },
+    {
+      "source": "EOT Q7 · Book p.54 · Slide 66",
+      "objectiveAr": "Photon Energy & Intensity",
+      "id": 26,
+      "promptEn": "Light of frequency 7.5 × 10¹⁴ Hz falls on a metal. What is the energy of one photon?  (h = 6.63 × 10⁻³⁴ J·s)",
+      "promptAr": "يسقط ضوء تردده 7.5 × 10¹⁴ Hz على فلز. ما طاقة الفوتون الواحد؟ (h = 6.63 × 10⁻³⁴ J·s)",
+      "options": {
+        "A": {
+          "en": "5.0 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "B": {
+          "en": "8.8 × 10⁻⁴⁸ J",
+          "ar": ""
+        },
+        "C": {
+          "en": "1.1 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "D": {
+          "en": "5.0 × 10⁻¹⁹ eV",
+          "ar": ""
+        }
+      },
+      "answer": "A",
+      "explanationEn": "E = hf = 6.63 × 10⁻³⁴ × 7.5 × 10¹⁴ = 5.0 × 10⁻¹⁹ J  (= 3.1 eV)",
+      "explanationAr": "E = hf = 5.0 × 10⁻¹⁹ J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q7 · Book p.53 · Slide 68",
+      "objectiveAr": "Photon Energy & Intensity",
+      "id": 27,
+      "promptEn": "The intensity of light on a metal is doubled; the frequency stays the same (above f₀). What happens to the maximum KE and the current?",
+      "promptAr": "ضوعفت شدة الضوء الساقط على فلز مع بقاء التردد ثابتاً (أعلى من f₀). ماذا يحدث للطاقة الحركية العظمى وللتيار؟",
+      "options": {
+        "A": {
+          "en": "KEmax doubles; current stays the same",
+          "ar": "تتضاعف الطاقة الحركية العظمى ويبقى التيار ثابتاً"
+        },
+        "B": {
+          "en": "KEmax stays the same; current doubles",
+          "ar": "تبقى الطاقة الحركية العظمى ثابتة ويتضاعف التيار"
+        },
+        "C": {
+          "en": "Both double",
+          "ar": "يتضاعفان معاً"
+        },
+        "D": {
+          "en": "Both stay the same",
+          "ar": "يبقيان ثابتين"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "More photons → more electrons → more current. Each photon still has the same energy hf, so KEmax is unchanged.",
+      "explanationAr": "فوتونات أكثر ← إلكترونات أكثر ← تيار أكبر، وطاقة كل فوتون ثابتة فلا تتغير الطاقة الحركية العظمى.",
+      "figures": [
+        "assets/figures/physics12/slide-68.png"
+      ]
+    },
+    {
+      "source": "EOT Q7 · Like Book p.55 Ex.2 · in 5 files · Slide 70",
+      "objectiveAr": "Photon Energy & Intensity",
+      "id": 28,
+      "promptEn": "A metal has a threshold wavelength of 500 nm. Ultraviolet light of wavelength 310 nm falls on it. What is the maximum KE of the ejected electrons?",
+      "promptAr": "فلز طوله الموجي للعتبة 500 nm. سقط عليه ضوء فوق بنفسجي طوله الموجي 310 nm. ما الطاقة الحركية العظمى للإلكترونات المنبعثة؟",
+      "options": {
+        "A": {
+          "en": "1.52 eV",
+          "ar": ""
+        },
+        "B": {
+          "en": "2.48 eV",
+          "ar": ""
+        },
+        "C": {
+          "en": "4.00 eV",
+          "ar": ""
+        },
+        "D": {
+          "en": "No electrons are ejected",
+          "ar": "لا تنبعث إلكترونات"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "W₀ = 1240/500 = 2.48 eV;  E = 1240/310 = 4.00 eV;  KEmax = 4.00 − 2.48 = 1.52 eV",
+      "explanationAr": "W₀ = 2.48 eV ، E = 4.00 eV ← KEmax = 1.52 eV",
+      "figures": []
+    },
+    {
+      "source": "EOT Q8 · Like Book p.54 Ex.1 · in 6 files · Slide 73",
+      "objectiveAr": "KEmax, Stopping Potential & Graph",
+      "id": 29,
+      "promptEn": "The stopping potential of a photocell is 4.5 V. What is the maximum KE of the photoelectrons in joules?",
+      "promptAr": "جهد الإيقاف لخلية ضوئية 4.5 V. ما الطاقة الحركية العظمى للإلكترونات بالجول؟",
+      "options": {
+        "A": {
+          "en": "2.8 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "B": {
+          "en": "4.5 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "C": {
+          "en": "7.2 × 10⁻¹⁹ J",
+          "ar": ""
+        },
+        "D": {
+          "en": "7.2 × 10¹⁹ J",
+          "ar": ""
+        }
+      },
+      "answer": "C",
+      "explanationEn": "KEmax = eV₀ = 1.60 × 10⁻¹⁹ × 4.5 = 7.2 × 10⁻¹⁹ J  (= 4.5 eV)",
+      "explanationAr": "KEmax = eV₀ = 7.2 × 10⁻¹⁹ J",
+      "figures": []
+    },
+    {
+      "source": "EOT Q8 · Like Book p.54 Q10 · Slide 75",
+      "objectiveAr": "KEmax, Stopping Potential & Graph",
+      "id": 30,
+      "promptEn": "The maximum KE of photoelectrons is 6.4 × 10⁻¹⁹ J. What is the stopping potential?",
+      "promptAr": "الطاقة الحركية العظمى للإلكترونات الضوئية 6.4 × 10⁻¹⁹ J. ما جهد الإيقاف؟",
+      "options": {
+        "A": {
+          "en": "0.25 V",
+          "ar": ""
+        },
+        "B": {
+          "en": "4.0 V",
+          "ar": ""
+        },
+        "C": {
+          "en": "6.4 V",
+          "ar": ""
+        },
+        "D": {
+          "en": "1.0 × 10⁻³⁷ V",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "V₀ = KEmax / e = 6.4 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 4.0 V",
+      "explanationAr": "V₀ = 6.4 × 10⁻¹⁹ / 1.60 × 10⁻¹⁹ = 4.0 V",
+      "figures": []
+    },
+    {
+      "source": "EOT Q8 · Book p.55 graph · Slide 77",
+      "objectiveAr": "KEmax, Stopping Potential & Graph",
+      "id": 31,
+      "promptEn": "The graph shows KEmax against frequency for two metals A and B. Which statement is correct?",
+      "promptAr": "يبين المنحنى الطاقة الحركية العظمى مقابل التردد لفلزين A و B. أي العبارات صحيحة؟",
+      "options": {
+        "A": {
+          "en": "Both slopes equal h; metal B has the larger work function",
+          "ar": "الميلان يساويان h ، والفلز B دالة شغله أكبر"
+        },
+        "B": {
+          "en": "Line B is steeper, so B has a larger Planck's constant",
+          "ar": "الخط B أشد ميلاً فثابت بلانك له أكبر"
+        },
+        "C": {
+          "en": "Metal A has the larger work function",
+          "ar": "الفلز A دالة شغله أكبر"
+        },
+        "D": {
+          "en": "Brighter light makes line B steeper",
+          "ar": "الضوء الأشد يجعل الخط B أشد ميلاً"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Slope = h for every metal, so the lines are parallel. Line B meets the f-axis at a higher f₀, so W₀ = hf₀ is larger for B.",
+      "explanationAr": "الميل = h لكل الفلزات فالخطان متوازيان، والخط B يقطع محور التردد عند f₀ أكبر، إذن دالة شغله أكبر.",
+      "figures": [
+        "assets/figures/physics12/slide-77.png"
+      ]
+    },
+    {
+      "source": "EOT Q8 · Book p.55 graph · Slide 79",
+      "objectiveAr": "KEmax, Stopping Potential & Graph",
+      "id": 32,
+      "promptEn": "The graph shows KEmax against frequency for a metal. The line crosses the frequency axis at 5.0 × 10¹⁴ Hz. What is the work function?  (h = 4.14 × 10⁻¹⁵ eV·s)",
+      "promptAr": "يبين المنحنى الطاقة الحركية العظمى مقابل التردد لفلز، ويقطع الخط محور التردد عند 5.0 × 10¹⁴ Hz. ما دالة الشغل؟ (h = 4.14 × 10⁻¹⁵ eV·s)",
+      "options": {
+        "A": {
+          "en": "0.83 eV",
+          "ar": ""
+        },
+        "B": {
+          "en": "2.07 eV",
+          "ar": ""
+        },
+        "C": {
+          "en": "3.31 eV",
+          "ar": ""
+        },
+        "D": {
+          "en": "5.00 eV",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "W₀ = hf₀ = 4.14 × 10⁻¹⁵ × 5.0 × 10¹⁴ = 2.07 eV",
+      "explanationAr": "W₀ = hf₀ = 2.07 eV",
+      "figures": [
+        "assets/figures/physics12/slide-79.png"
+      ]
+    },
+    {
+      "source": "EOT Q9 · Book p.57 · Slide 82",
+      "objectiveAr": "Photon Momentum & Compton Effect",
+      "id": 33,
+      "promptEn": "What is the momentum of a photon of wavelength 500 nm?  (h = 6.63 × 10⁻³⁴ J·s)",
+      "promptAr": "ما زخم فوتون طوله الموجي 500 nm؟ (h = 6.63 × 10⁻³⁴ J·s)",
+      "options": {
+        "A": {
+          "en": "1.33 × 10⁻²⁷ kg·m/s",
+          "ar": ""
+        },
+        "B": {
+          "en": "3.32 × 10⁻⁴¹ kg·m/s",
+          "ar": ""
+        },
+        "C": {
+          "en": "1.33 × 10⁻³⁶ kg·m/s",
+          "ar": ""
+        },
+        "D": {
+          "en": "0 (photons have no mass)",
+          "ar": "صفر (الفوتون بلا كتلة)"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "p = h/λ = (6.63 × 10⁻³⁴) / (500 × 10⁻⁹) = 1.33 × 10⁻²⁷ kg·m/s",
+      "explanationAr": "p = h/λ = 1.33 × 10⁻²⁷ kg·m/s",
+      "figures": []
+    },
+    {
+      "source": "EOT Q9 · Book p.57 · Slide 84",
+      "objectiveAr": "Photon Momentum & Compton Effect",
+      "id": 34,
+      "promptEn": "In the Compton effect, an X-ray photon scatters off an electron. Compared with the incident photon, the scattered photon has:",
+      "promptAr": "في تأثير كومبتون يستطار فوتون أشعة سينية عن إلكترون. مقارنة بالفوتون الساقط، فإن الفوتون المستطار له:",
+      "options": {
+        "A": {
+          "en": "more energy and a shorter wavelength",
+          "ar": "طاقة أكبر وطول موجي أقصر"
+        },
+        "B": {
+          "en": "less energy and a longer wavelength",
+          "ar": "طاقة أقل وطول موجي أطول"
+        },
+        "C": {
+          "en": "the same energy and wavelength",
+          "ar": "الطاقة والطول الموجي نفسهما"
+        },
+        "D": {
+          "en": "less energy and a shorter wavelength",
+          "ar": "طاقة أقل وطول موجي أقصر"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The photon gives energy and momentum to the electron: E = hc/λ falls, so λ increases.",
+      "explanationAr": "يعطي الفوتون جزءاً من طاقته وزخمه للإلكترون، فتقل طاقته ويزداد طوله الموجي.",
+      "figures": [
+        "assets/figures/physics12/slide-84.png"
+      ]
+    },
+    {
+      "source": "EOT Q9 · Book p.58 Q18 · Slide 86",
+      "objectiveAr": "Photon Momentum & Compton Effect",
+      "id": 35,
+      "promptEn": "How does the photoelectric effect differ from the Compton effect?",
+      "promptAr": "ما الفرق بين التأثير الكهروضوئي وتأثير كومبتون؟",
+      "options": {
+        "A": {
+          "en": "In the photoelectric effect the photon is absorbed; in the Compton effect it is scattered with less energy",
+          "ar": "في الكهروضوئي يُمتص الفوتون كلياً، وفي كومبتون يستطار بطاقة أقل"
+        },
+        "B": {
+          "en": "Both absorb the photon completely",
+          "ar": "كلاهما يمتص الفوتون كلياً"
+        },
+        "C": {
+          "en": "In the Compton effect the photon gains energy",
+          "ar": "في كومبتون يكسب الفوتون طاقة"
+        },
+        "D": {
+          "en": "The photoelectric effect uses X-rays only",
+          "ar": "الكهروضوئي يحدث بالأشعة السينية فقط"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Photoelectric: visible/UV photon is absorbed and an electron is ejected. Compton: an X-ray photon bounces off with less energy and momentum.",
+      "explanationAr": "الكهروضوئي: يُمتص الفوتون وينبعث إلكترون. كومبتون: يرتد الفوتون بطاقة وزخم أقل.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q9 · Booklet-style · ملزمة · Slide 88",
+      "objectiveAr": "Photon Momentum & Compton Effect",
+      "id": 36,
+      "promptEn": "Photon A has twice the wavelength of photon B. p_A / p_B = ?",
+      "promptAr": "طول موجة الفوتون A ضعف طول موجة الفوتون B. p_A / p_B = ؟",
+      "options": {
+        "A": {
+          "en": "2",
+          "ar": ""
+        },
+        "B": {
+          "en": "1/2",
+          "ar": ""
+        },
+        "C": {
+          "en": "4",
+          "ar": ""
+        },
+        "D": {
+          "en": "1",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "p = h/λ: doubling λ halves the momentum → p_A/p_B = 1/2.",
+      "explanationAr": "p = h/λ ← مضاعفة الطول الموجي تنصّف الزخم.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q10 · Like Book p.60 Ex.3 · Slide 91",
+      "objectiveAr": "Matter Waves (de Broglie)",
+      "id": 37,
+      "promptEn": "An electron is accelerated through a potential difference of 150 V. What is its de Broglie wavelength?  (m = 9.11 × 10⁻³¹ kg)",
+      "promptAr": "سُرّع إلكترون عبر فرق جهد 150 V. ما طول موجة دي برولي له؟ (m = 9.11 × 10⁻³¹ kg)",
+      "options": {
+        "A": {
+          "en": "0.010 nm",
+          "ar": ""
+        },
+        "B": {
+          "en": "0.100 nm",
+          "ar": ""
+        },
+        "C": {
+          "en": "0.150 nm",
+          "ar": ""
+        },
+        "D": {
+          "en": "1.00 nm",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "KE = qΔV → p = √(2mqΔV) = √(2 × 9.11 × 10⁻³¹ × 1.60 × 10⁻¹⁹ × 150) = 6.61 × 10⁻²⁴ kg·m/s;  λ = h/p = 1.00 × 10⁻¹⁰ m = 0.100 nm",
+      "explanationAr": "p = √(2mqΔV) = 6.61 × 10⁻²⁴ ← λ = h/p = 0.100 nm",
+      "figures": []
+    },
+    {
+      "source": "EOT Q10 · Like Book p.60 Q26 · in 5 files · Slide 93",
+      "objectiveAr": "Matter Waves (de Broglie)",
+      "id": 38,
+      "promptEn": "A 6.0 kg bowling ball rolls at 9.0 m/s. Which row gives its de Broglie wavelength and why we see no wave behaviour?",
+      "promptAr": "كرة بولينغ كتلتها 6.0 kg تتدحرج بسرعة 9.0 m/s. أي صف يعطي طول موجة دي برولي لها وسبب عدم ملاحظة سلوكها الموجي؟",
+      "options": {
+        "A": {
+          "en": "1.2 × 10⁻³⁵ m — far too small to detect",
+          "ar": "1.2 × 10⁻³⁵ m — صغير جداً فلا يُكتشف"
+        },
+        "B": {
+          "en": "1.2 × 10⁻³⁵ m — it has no momentum",
+          "ar": "1.2 × 10⁻³⁵ m — ليس لها زخم"
+        },
+        "C": {
+          "en": "8.1 × 10³⁴ m — far too large to detect",
+          "ar": "8.1 × 10³⁴ m — كبير جداً"
+        },
+        "D": {
+          "en": "6.6 × 10⁻³⁴ m — balls are not waves",
+          "ar": "6.6 × 10⁻³⁴ m — الكرات ليست موجات"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "λ = h/(mv) = 6.63 × 10⁻³⁴ / (6.0 × 9.0) = 1.2 × 10⁻³⁵ m — much smaller than anything we can measure.",
+      "explanationAr": "λ = 6.63 × 10⁻³⁴ / 54 = 1.2 × 10⁻³⁵ m — أصغر بكثير من أن يُقاس.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q10 · Book p.59 · Slide 95",
+      "objectiveAr": "Matter Waves (de Broglie)",
+      "id": 39,
+      "promptEn": "Which experiment confirmed de Broglie's idea that matter has wave properties?",
+      "promptAr": "أي تجربة أكدت فكرة دي برولي بأن للمادة خصائص موجية؟",
+      "options": {
+        "A": {
+          "en": "Rutherford's gold-foil experiment",
+          "ar": "تجربة رقاقة الذهب لرذرفورد"
+        },
+        "B": {
+          "en": "Diffraction of electrons by a crystal",
+          "ar": "حيود الإلكترونات بواسطة بلورة"
+        },
+        "C": {
+          "en": "The photoelectric effect",
+          "ar": "التأثير الكهروضوئي"
+        },
+        "D": {
+          "en": "Thermal radiation from a hot object",
+          "ar": "الإشعاع الحراري من جسم ساخن"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Electrons passing through a crystal give a diffraction (interference) pattern — only waves do that.",
+      "explanationAr": "الإلكترونات المارة عبر بلورة تعطي نمط حيود (تداخل) — وهذا سلوك موجي.",
+      "figures": [
+        "assets/figures/physics12/slide-95.png"
+      ]
+    },
+    {
+      "source": "EOT Q10 · Booklet-style · ملزمة · Slide 97",
+      "objectiveAr": "Matter Waves (de Broglie)",
+      "id": 40,
+      "promptEn": "An electron and a proton move at the same speed. Which has the longer de Broglie wavelength?",
+      "promptAr": "إلكترون وبروتون يتحركان بنفس السرعة. أيهما طول موجته أطول؟",
+      "options": {
+        "A": {
+          "en": "the electron",
+          "ar": "الإلكترون"
+        },
+        "B": {
+          "en": "the proton",
+          "ar": "البروتون"
+        },
+        "C": {
+          "en": "they are equal",
+          "ar": "متساويان"
+        },
+        "D": {
+          "en": "neither has a wavelength",
+          "ar": "لا طول موجي لهما"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "λ = h/(mv): same v, smaller mass → longer wavelength → the electron.",
+      "explanationAr": "λ = h/mv: الكتلة الأصغر ← طول موجي أطول.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q11 · Book p.61 · Slide 100",
+      "objectiveAr": "Heisenberg Uncertainty Principle",
+      "id": 41,
+      "promptEn": "Which statement is the Heisenberg uncertainty principle?",
+      "promptAr": "أي العبارات تمثل مبدأ عدم اليقين لهايزنبرغ؟",
+      "options": {
+        "A": {
+          "en": "An electron's energy is always quantized",
+          "ar": "طاقة الإلكترون مكمّاة دائماً"
+        },
+        "B": {
+          "en": "Position and momentum of a particle cannot both be measured precisely at the same time",
+          "ar": "لا يمكن قياس موقع الجسيم وزخمه بدقة في الوقت نفسه"
+        },
+        "C": {
+          "en": "Light always behaves as a wave",
+          "ar": "الضوء يسلك دائماً سلوك الموجة"
+        },
+        "D": {
+          "en": "Momentum is always conserved",
+          "ar": "الزخم محفوظ دائماً"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "There is a limit to how precisely position and momentum can be known together.",
+      "explanationAr": "يوجد حد لدقة معرفة الموقع والزخم معاً.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q11 · Book p.61 · Slide 102",
+      "objectiveAr": "Heisenberg Uncertainty Principle",
+      "id": 42,
+      "promptEn": "To locate an electron more precisely, a shorter-wavelength photon is used. What happens to the uncertainty in its momentum?",
+      "promptAr": "لتحديد موقع إلكترون بدقة أكبر نستخدم فوتوناً أقصر طولاً موجياً. ماذا يحدث لعدم اليقين في زخمه؟",
+      "options": {
+        "A": {
+          "en": "It decreases",
+          "ar": "يقل"
+        },
+        "B": {
+          "en": "It increases",
+          "ar": "يزداد"
+        },
+        "C": {
+          "en": "It stays zero",
+          "ar": "يبقى صفراً"
+        },
+        "D": {
+          "en": "It is not affected",
+          "ar": "لا يتأثر"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Shorter λ = larger photon momentum h/λ, which disturbs the electron more: Δx ↓ → Δp ↑.",
+      "explanationAr": "طول موجي أقصر = زخم فوتون أكبر فيزيد اضطراب الإلكترون: Δx يقل ← Δp يزداد.",
+      "figures": [
+        "assets/figures/physics12/slide-102.png"
+      ]
+    },
+    {
+      "source": "EOT Q11 · Book p.79 Q50 · Slide 104",
+      "objectiveAr": "Heisenberg Uncertainty Principle",
+      "id": 43,
+      "promptEn": "If an electron cloud were squeezed to nearly the size of the nucleus, why would a huge amount of energy be needed?",
+      "promptAr": "إذا ضُغطت السحابة الإلكترونية لتقارب حجم النواة، لماذا تلزم طاقة هائلة؟",
+      "options": {
+        "A": {
+          "en": "Small Δx means large Δp, so the electron's KE becomes very large",
+          "ar": "Δx صغير يعني Δp كبيراً، فتصبح الطاقة الحركية للإلكترون كبيرة جداً"
+        },
+        "B": {
+          "en": "The nucleus repels the electron",
+          "ar": "النواة تتنافر مع الإلكترون"
+        },
+        "C": {
+          "en": "The electron loses its charge",
+          "ar": "الإلكترون يفقد شحنته"
+        },
+        "D": {
+          "en": "Photons cannot enter the nucleus",
+          "ar": "الفوتونات لا تدخل النواة"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Confining the electron (tiny Δx) makes its momentum uncertainty, and so its kinetic energy, very large.",
+      "explanationAr": "حصر الإلكترون (Δx صغير جداً) يجعل زخمه وطاقته الحركية كبيرين جداً.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q11 · Booklet-style · ملزمة · Slide 106",
+      "objectiveAr": "Heisenberg Uncertainty Principle",
+      "id": 44,
+      "promptEn": "In a double-slit experiment with electrons, a detector is placed at the slits to see which slit each electron uses. What happens to the pattern?",
+      "promptAr": "في تجربة الشق المزدوج وُضع كاشف عند الشقين. ماذا يحدث للنمط؟",
+      "options": {
+        "A": {
+          "en": "The interference pattern disappears – two bands appear",
+          "ar": "يختفي نمط التداخل ويظهر شريطان"
+        },
+        "B": {
+          "en": "The pattern becomes brighter",
+          "ar": "يصبح النمط أسطع"
+        },
+        "C": {
+          "en": "Nothing changes",
+          "ar": "لا يتغير شيء"
+        },
+        "D": {
+          "en": "More fringes appear",
+          "ar": "تظهر أهداب أكثر"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Measuring the position disturbs the momentum, so the wave interference is destroyed.",
+      "explanationAr": "قياس الموقع يغير الزخم فيختفي التداخل.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q12 · Book p.62 · Slide 109",
+      "objectiveAr": "Thomson & Rutherford Models",
+      "id": 45,
+      "promptEn": "Which describes Thomson's model of the atom?",
+      "promptAr": "أي العبارات تصف نموذج طومسون للذرة؟",
+      "options": {
+        "A": {
+          "en": "A tiny positive nucleus with electrons orbiting it",
+          "ar": "نواة موجبة صغيرة تدور حولها الإلكترونات"
+        },
+        "B": {
+          "en": "A positive substance filling the atom with electrons spread through it",
+          "ar": "مادة موجبة تملأ الذرة والإلكترونات منتشرة فيها"
+        },
+        "C": {
+          "en": "Electrons in fixed energy levels",
+          "ar": "إلكترونات في مستويات طاقة محددة"
+        },
+        "D": {
+          "en": "An electron cloud of probability",
+          "ar": "سحابة إلكترونية احتمالية"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Thomson: positive charge spread through the atom with electrons embedded, like raisins in a muffin.",
+      "explanationAr": "طومسون: شحنة موجبة موزعة في الذرة والإلكترونات مغروسة فيها كالزبيب في الكعكة.",
+      "figures": [
+        "assets/figures/physics12/slide-109.png"
+      ]
+    },
+    {
+      "source": "EOT Q12 · Book p.63 · Slide 111",
+      "objectiveAr": "Thomson & Rutherford Models",
+      "id": 46,
+      "promptEn": "In Rutherford's gold-foil experiment, a few alpha particles bounced back. What did this show?",
+      "promptAr": "في تجربة رقاقة الذهب لرذرفورد ارتدت قلة من جسيمات ألفا. ماذا أثبت ذلك؟",
+      "options": {
+        "A": {
+          "en": "Most of the atom is empty space",
+          "ar": "معظم الذرة فراغ"
+        },
+        "B": {
+          "en": "The positive charge and mass are in a tiny, dense nucleus",
+          "ar": "الشحنة الموجبة والكتلة مركزة في نواة صغيرة كثيفة"
+        },
+        "C": {
+          "en": "Electrons are heavier than alpha particles",
+          "ar": "الإلكترونات أثقل من جسيمات ألفا"
+        },
+        "D": {
+          "en": "Gold atoms have no electrons",
+          "ar": "ذرات الذهب ليس لها إلكترونات"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Large deflections need a strong repulsion from a small, dense positive region — the nucleus. (Most passing straight through shows empty space.)",
+      "explanationAr": "الانحراف الكبير يتطلب تنافراً قوياً من منطقة موجبة صغيرة كثيفة — النواة.",
+      "figures": [
+        "assets/figures/physics12/slide-111.png"
+      ]
+    },
+    {
+      "source": "EOT Q12 · Book p.63 · Slide 113",
+      "objectiveAr": "Thomson & Rutherford Models",
+      "id": 47,
+      "promptEn": "Why could Rutherford's planetary model not explain a stable atom?",
+      "promptAr": "لماذا لم يستطع النموذج الكوكبي لرذرفورد تفسير استقرار الذرة؟",
+      "options": {
+        "A": {
+          "en": "An accelerating (orbiting) electron should radiate energy and spiral into the nucleus",
+          "ar": "الإلكترون المتسارع (الدائر) يجب أن يشع طاقة ويسقط في النواة"
+        },
+        "B": {
+          "en": "The nucleus has no charge",
+          "ar": "النواة غير مشحونة"
+        },
+        "C": {
+          "en": "Electrons move too slowly",
+          "ar": "الإلكترونات بطيئة جداً"
+        },
+        "D": {
+          "en": "It predicted only line spectra",
+          "ar": "تنبأ بأطياف خطية فقط"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Accelerating charges emit EM waves, so the electron would lose energy and collapse within a fraction of a second; it would also give a continuous spectrum.",
+      "explanationAr": "الشحنة المتسارعة تشع موجات كهرومغناطيسية فيفقد الإلكترون طاقته ويسقط في النواة، كما سيعطي طيفاً متصلاً.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q12 · Booklet-style · ملزمة · Slide 115",
+      "objectiveAr": "Thomson & Rutherford Models",
+      "id": 48,
+      "promptEn": "In the gold-foil experiment most alpha particles went straight through. This shows that:",
+      "promptAr": "في تجربة رقاقة الذهب نفذت معظم جسيمات ألفا دون انحراف. هذا يدل على أن:",
+      "options": {
+        "A": {
+          "en": "the atom is mostly empty space",
+          "ar": "الذرة معظمها فراغ"
+        },
+        "B": {
+          "en": "the nucleus is negative",
+          "ar": "النواة سالبة"
+        },
+        "C": {
+          "en": "electrons are very massive",
+          "ar": "الإلكترونات ثقيلة جداً"
+        },
+        "D": {
+          "en": "positive charge is spread evenly",
+          "ar": "الشحنة الموجبة موزعة بانتظام"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Most particles met nothing → most of the atom is empty space.",
+      "explanationAr": "معظم الجسيمات لم تصطدم بشيء ← الذرة معظمها فراغ.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q13 · Book p.64 Q43 · Slide 118",
+      "objectiveAr": "Emission & Absorption Spectra",
+      "id": 49,
+      "promptEn": "A low-pressure gas in a discharge tube glows. Through a spectroscope its light appears as:",
+      "promptAr": "يتوهج غاز منخفض الضغط في أنبوب تفريغ. عند النظر إليه عبر مطياف يظهر ضوؤه على شكل:",
+      "options": {
+        "A": {
+          "en": "a continuous band of all colours",
+          "ar": "حزمة متصلة من كل الألوان"
+        },
+        "B": {
+          "en": "separate bright lines on a dark background",
+          "ar": "خطوط لامعة منفصلة على خلفية معتمة"
+        },
+        "C": {
+          "en": "dark lines on a continuous band",
+          "ar": "خطوط معتمة على حزمة متصلة"
+        },
+        "D": {
+          "en": "white light only",
+          "ar": "ضوء أبيض فقط"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "An excited gas emits only certain wavelengths: a bright-line emission spectrum. (Hot solids give continuous spectra.)",
+      "explanationAr": "الغاز المثار يبعث أطوالاً موجية محددة فقط: طيف انبعاث خطي. (الصلب الساخن يعطي طيفاً متصلاً).",
+      "figures": []
+    },
+    {
+      "source": "EOT Q13 · Book p.66 Get it · Slide 120",
+      "objectiveAr": "Emission & Absorption Spectra",
+      "id": 50,
+      "promptEn": "The figure shows the emission lines of elements X, Y and Z, and the absorption spectrum of a star. Which elements are in the star's atmosphere?",
+      "promptAr": "يبيّن الشكل خطوط انبعاث العناصر X وY وZ، وطيف امتصاص نجم. ما العناصر الموجودة في غلاف النجم؟",
+      "options": {
+        "A": {
+          "en": "X only",
+          "ar": "X فقط"
+        },
+        "B": {
+          "en": "X and Z",
+          "ar": "X و Z"
+        },
+        "C": {
+          "en": "Y only",
+          "ar": "Y فقط"
+        },
+        "D": {
+          "en": "X, Y and Z",
+          "ar": "X و Y و Z"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Each dark line of the star matches the bright lines of X and of Z, so X and Z are present.",
+      "explanationAr": "خطوط النجم المعتمة تطابق خطوط X و Z، إذن هما موجودان.",
+      "figures": [
+        "assets/figures/physics12/slide-120.png"
+      ]
+    },
+    {
+      "source": "EOT Q13 · Book p.74 Q40 · Slide 122",
+      "objectiveAr": "Emission & Absorption Spectra",
+      "id": 51,
+      "promptEn": "When an atom absorbs a photon, energy is conserved. The photon is absorbed only if its energy equals:",
+      "promptAr": "عندما تمتص ذرة فوتوناً تكون الطاقة محفوظة. يُمتص الفوتون فقط إذا كانت طاقته تساوي:",
+      "options": {
+        "A": {
+          "en": "any value larger than the ground state",
+          "ar": "أي قيمة أكبر من الحالة الأرضية"
+        },
+        "B": {
+          "en": "exactly the difference between two energy levels",
+          "ar": "الفرق بين مستويي طاقة تماماً"
+        },
+        "C": {
+          "en": "the energy of the ground state",
+          "ar": "طاقة الحالة الأرضية"
+        },
+        "D": {
+          "en": "half the ionisation energy",
+          "ar": "نصف طاقة التأين"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The atom gains exactly hf = E(high) − E(low), moving the electron to a higher level.",
+      "explanationAr": "تكسب الذرة hf = E(أعلى) − E(أدنى) تماماً فينتقل الإلكترون إلى مستوى أعلى.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q13 · Booklet-style · ملزمة · Slide 124",
+      "objectiveAr": "Emission & Absorption Spectra",
+      "id": 52,
+      "promptEn": "Dark lines in the Sun's spectrum (Fraunhofer lines) are caused by:",
+      "promptAr": "الخطوط المعتمة في طيف الشمس سببها:",
+      "options": {
+        "A": {
+          "en": "cooler gases in the Sun's atmosphere absorbing certain wavelengths",
+          "ar": "غازات أبرد في جو الشمس تمتص أطوالاً محددة"
+        },
+        "B": {
+          "en": "hot gases emitting extra light",
+          "ar": "غازات ساخنة تصدر ضوءاً إضافياً"
+        },
+        "C": {
+          "en": "the Earth's magnetic field",
+          "ar": "المجال المغناطيسي للأرض"
+        },
+        "D": {
+          "en": "diffraction in the telescope",
+          "ar": "الحيود في المقراب"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "They are absorption lines: cooler gas absorbs the wavelengths it would emit.",
+      "explanationAr": "خطوط امتصاص من الغازات الأبرد.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q14 · Book p.68 · Slide 127",
+      "objectiveAr": "The Bohr Model",
+      "id": 53,
+      "promptEn": "What is the ground state of an atom?",
+      "promptAr": "ما المقصود بالحالة الأرضية للذرة؟",
+      "options": {
+        "A": {
+          "en": "The state with the smallest allowed energy",
+          "ar": "الحالة ذات أقل طاقة مسموحة"
+        },
+        "B": {
+          "en": "Any state above the lowest level",
+          "ar": "أي حالة فوق المستوى الأدنى"
+        },
+        "C": {
+          "en": "The state where the electron is free",
+          "ar": "الحالة التي يكون فيها الإلكترون حراً"
+        },
+        "D": {
+          "en": "The state with the largest radius",
+          "ar": "الحالة ذات أكبر نصف قطر"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Ground state = lowest energy level (n = 1). Any level above it is an excited state.",
+      "explanationAr": "الحالة الأرضية = أدنى مستوى طاقة (n = 1)، وما فوقها حالات مثارة.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q14 · Like Book p.72 Q35 · Slide 129",
+      "objectiveAr": "The Bohr Model",
+      "id": 54,
+      "promptEn": "A hydrogen electron moves from n = 4 to n = 2. Which row is correct?  (Eₙ = −13.6/n² eV)",
+      "promptAr": "ينتقل إلكترون الهيدروجين من n = 4 إلى n = 2. أي صف صحيح؟ (Eₙ = −13.6/n² eV)",
+      "options": {
+        "A": {
+          "en": "Emits a 2.55 eV photon",
+          "ar": "يبعث فوتوناً طاقته 2.55 eV"
+        },
+        "B": {
+          "en": "Absorbs a 2.55 eV photon",
+          "ar": "يمتص فوتوناً طاقته 2.55 eV"
+        },
+        "C": {
+          "en": "Emits a 3.40 eV photon",
+          "ar": "يبعث فوتوناً طاقته 3.40 eV"
+        },
+        "D": {
+          "en": "Absorbs a 0.85 eV photon",
+          "ar": "يمتص فوتوناً طاقته 0.85 eV"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "E₄ = −0.85 eV, E₂ = −3.40 eV. Moving down → emission. E = −0.85 − (−3.40) = 2.55 eV",
+      "explanationAr": "E₄ = −0.85 ، E₂ = −3.40 ← هبوط = انبعاث، E = 2.55 eV",
+      "figures": [
+        "assets/figures/physics12/slide-129.png"
+      ]
+    },
+    {
+      "source": "EOT Q14 · Book p.79 Q47 · Slide 131",
+      "objectiveAr": "The Bohr Model",
+      "id": 55,
+      "promptEn": "What is a limitation of the Bohr model?",
+      "promptAr": "ما أحد حدود نموذج بور؟",
+      "options": {
+        "A": {
+          "en": "It cannot explain hydrogen's spectrum",
+          "ar": "لا يفسّر طيف الهيدروجين"
+        },
+        "B": {
+          "en": "It works only for one-electron atoms like hydrogen",
+          "ar": "ينجح فقط مع الذرات ذات الإلكترون الواحد مثل الهيدروجين"
+        },
+        "C": {
+          "en": "It has no energy levels",
+          "ar": "ليس فيه مستويات طاقة"
+        },
+        "D": {
+          "en": "It says electrons do not exist",
+          "ar": "يفترض عدم وجود الإلكترونات"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Bohr's model predicts hydrogen well but fails for atoms with more electrons and cannot explain chemical behaviour.",
+      "explanationAr": "ينجح نموذج بور مع الهيدروجين لكنه يفشل مع الذرات متعددة الإلكترونات.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q14 · Booklet-style · ملزمة · Slide 133",
+      "objectiveAr": "The Bohr Model",
+      "id": 56,
+      "promptEn": "Which hydrogen transition emits the photon with the longest wavelength?",
+      "promptAr": "أي انتقال في الهيدروجين يطلق فوتوناً بأطول طول موجي؟",
+      "options": {
+        "A": {
+          "en": "n = 4 → n = 3",
+          "ar": ""
+        },
+        "B": {
+          "en": "n = 4 → n = 1",
+          "ar": ""
+        },
+        "C": {
+          "en": "n = 2 → n = 1",
+          "ar": ""
+        },
+        "D": {
+          "en": "n = 3 → n = 1",
+          "ar": ""
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Smallest energy gap → longest λ: E₄ − E₃ = 0.66 eV is the smallest.",
+      "explanationAr": "أصغر فرق طاقة ← أطول طول موجي.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q15 · Like Book p.74 Q44 · Slide 136",
+      "objectiveAr": "Hydrogen Energy Levels & Series",
+      "id": 57,
+      "promptEn": "A helium ion behaves like hydrogen. Its lowest-level radius is 0.0265 nm. What is the radius of the second level (Bohr model)?",
+      "promptAr": "أيون الهيليوم يسلك سلوك الهيدروجين، ونصف قطر أدنى مستوى له 0.0265 nm. ما نصف قطر المستوى الثاني (نموذج بور)؟",
+      "options": {
+        "A": {
+          "en": "0.0530 nm",
+          "ar": ""
+        },
+        "B": {
+          "en": "0.106 nm",
+          "ar": ""
+        },
+        "C": {
+          "en": "0.0133 nm",
+          "ar": ""
+        },
+        "D": {
+          "en": "0.239 nm",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "rₙ = n² r₁ → r₂ = 4 × 0.0265 = 0.106 nm",
+      "explanationAr": "r₂ = 2² × 0.0265 = 0.106 nm",
+      "figures": []
+    },
+    {
+      "source": "EOT Q15 · Book p.70 · Slide 138",
+      "objectiveAr": "Hydrogen Energy Levels & Series",
+      "id": 58,
+      "promptEn": "Why are the energies of the hydrogen atom negative?",
+      "promptAr": "لماذا تكون طاقات ذرة الهيدروجين سالبة؟",
+      "options": {
+        "A": {
+          "en": "Electrons have negative charge",
+          "ar": "لأن الإلكترون سالب الشحنة"
+        },
+        "B": {
+          "en": "Zero energy is chosen where the electron is free (n = ∞); bound electrons have less",
+          "ar": "اختير الصفر عندما يكون الإلكترون حراً (n = ∞)، والإلكترون المرتبط طاقته أقل"
+        },
+        "C": {
+          "en": "The nucleus absorbs energy",
+          "ar": "النواة تمتص الطاقة"
+        },
+        "D": {
+          "en": "Kinetic energy is negative",
+          "ar": "الطاقة الحركية سالبة"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "E = 0 is the free (ionised) electron. You must ADD energy to free a bound electron, so its energy is below zero.",
+      "explanationAr": "الصفر يمثل الإلكترون الحر، ويجب إضافة طاقة لتحرير الإلكترون المرتبط، لذا طاقته أقل من الصفر.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q15 · Book p.71 · Slide 140",
+      "objectiveAr": "Hydrogen Energy Levels & Series",
+      "id": 59,
+      "promptEn": "Which row matches the series to its final level and region?",
+      "promptAr": "أي صف يطابق المتسلسلة مع المستوى النهائي والمنطقة؟",
+      "options": {
+        "A": {
+          "en": "Balmer: n = 2, visible",
+          "ar": "بالمر: n = 2 ، مرئي"
+        },
+        "B": {
+          "en": "Lyman: n = 2, visible",
+          "ar": "ليمان: n = 2 ، مرئي"
+        },
+        "C": {
+          "en": "Paschen: n = 1, ultraviolet",
+          "ar": "باشن: n = 1 ، فوق بنفسجي"
+        },
+        "D": {
+          "en": "Balmer: n = 3, infrared",
+          "ar": "بالمر: n = 3 ، تحت أحمر"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Lyman → n = 1 (UV),  Balmer → n = 2 (visible),  Paschen → n = 3 (IR)",
+      "explanationAr": "ليمان ← n = 1 ، بالمر ← n = 2 ، باشن ← n = 3",
+      "figures": [
+        "assets/figures/physics12/slide-140.png"
+      ]
+    },
+    {
+      "source": "EOT Q15 · Booklet-style · ملزمة · Slide 142",
+      "objectiveAr": "Hydrogen Energy Levels & Series",
+      "id": 60,
+      "promptEn": "What is the radius of the hydrogen orbit for n = 3?  (r₁ = 0.053 nm)",
+      "promptAr": "ما نصف قطر مدار الهيدروجين عند n = 3؟",
+      "options": {
+        "A": {
+          "en": "0.159 nm",
+          "ar": ""
+        },
+        "B": {
+          "en": "0.477 nm",
+          "ar": ""
+        },
+        "C": {
+          "en": "0.212 nm",
+          "ar": ""
+        },
+        "D": {
+          "en": "0.018 nm",
+          "ar": ""
+        }
+      },
+      "answer": "B",
+      "explanationEn": "rₙ = n²r₁ = 9 × 0.053 = 0.477 nm",
+      "explanationAr": "r₃ = 9 × 0.053 = 0.477 nm",
+      "figures": []
+    },
+    {
+      "source": "EOT Q16 · Book p.76 · Slide 145",
+      "objectiveAr": "Quantum Model & Lasers",
+      "id": 61,
+      "promptEn": "In the quantum model of the atom, the electron cloud is:",
+      "promptAr": "في النموذج الكمي للذرة، السحابة الإلكترونية هي:",
+      "options": {
+        "A": {
+          "en": "a fixed circular orbit",
+          "ar": "مدار دائري ثابت"
+        },
+        "B": {
+          "en": "the region where there is a high probability of finding the electron",
+          "ar": "المنطقة التي يكون فيها احتمال وجود الإلكترون كبيراً"
+        },
+        "C": {
+          "en": "a cloud of many electrons in one orbit",
+          "ar": "سحابة من إلكترونات كثيرة في مدار واحد"
+        },
+        "D": {
+          "en": "the nucleus",
+          "ar": "النواة"
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The quantum model gives only probabilities: the electron cloud is where the electron is most likely found.",
+      "explanationAr": "النموذج الكمي يعطي احتمالات فقط: السحابة هي حيث يُرجح وجود الإلكترون.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q16 · Book p.79 Q48 · Slide 147",
+      "objectiveAr": "Quantum Model & Lasers",
+      "id": 62,
+      "promptEn": "Green light can be used to pump a red laser, but red light cannot pump a green laser. Why?",
+      "promptAr": "يمكن استخدام الضوء الأخضر لضخ ليزر أحمر، لكن الضوء الأحمر لا يستطيع ضخ ليزر أخضر. لماذا؟",
+      "options": {
+        "A": {
+          "en": "Red photons have less energy than needed to excite atoms to the green-emitting level",
+          "ar": "فوتونات الأحمر طاقتها أقل من اللازم لإثارة الذرات إلى مستوى الأخضر"
+        },
+        "B": {
+          "en": "Red light travels slower",
+          "ar": "الضوء الأحمر أبطأ"
+        },
+        "C": {
+          "en": "Red light is not coherent",
+          "ar": "الضوء الأحمر غير مترابط"
+        },
+        "D": {
+          "en": "Green photons have less energy",
+          "ar": "فوتونات الأخضر طاقتها أقل"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Pump photons must have MORE energy than the emitted laser photons. E(green) > E(red).",
+      "explanationAr": "فوتونات الضخ يجب أن تكون أعلى طاقة من فوتونات الليزر، وطاقة الأخضر > الأحمر.",
+      "figures": [
+        "assets/figures/physics12/slide-147.png"
+      ]
+    },
+    {
+      "source": "EOT Q16 · Book p.79 Q49 · Slide 149",
+      "objectiveAr": "Quantum Model & Lasers",
+      "id": 63,
+      "promptEn": "Which is NOT a property of laser light?",
+      "promptAr": "أي مما يلي ليس من خصائص ضوء الليزر؟",
+      "options": {
+        "A": {
+          "en": "Coherent (waves in phase)",
+          "ar": "مترابط (الموجات في طور واحد)"
+        },
+        "B": {
+          "en": "Monochromatic (one wavelength)",
+          "ar": "أحادي اللون"
+        },
+        "C": {
+          "en": "Directional (does not spread much)",
+          "ar": "موجَّه (لا ينتشر كثيراً)"
+        },
+        "D": {
+          "en": "Made of many different wavelengths",
+          "ar": "مكوَّن من أطوال موجية كثيرة مختلفة"
+        }
+      },
+      "answer": "D",
+      "explanationEn": "Laser light is coherent, monochromatic, directional and intense — one wavelength only.",
+      "explanationAr": "ضوء الليزر مترابط وأحادي اللون وموجَّه وشديد — طول موجي واحد فقط.",
+      "figures": []
+    },
+    {
+      "source": "EOT Q16 · Booklet-style · ملزمة · Slide 151",
+      "objectiveAr": "Quantum Model & Lasers",
+      "id": 64,
+      "promptEn": "Which electron orbit is allowed (stable) by de Broglie's idea?",
+      "promptAr": "أي مدار مسموح (مستقر) حسب فكرة دي برولي؟",
+      "options": {
+        "A": {
+          "en": "one that fits exactly 3 wavelengths",
+          "ar": "يحتوي 3 أطوال موجية بالضبط"
+        },
+        "B": {
+          "en": "one that fits 2.9 wavelengths",
+          "ar": "يحتوي 2.9 طول موجي"
+        },
+        "C": {
+          "en": "one that fits 3.5 wavelengths",
+          "ar": "يحتوي 3.5 طول موجي"
+        },
+        "D": {
+          "en": "any orbit, if the electron is fast",
+          "ar": "أي مدار إذا كان الإلكترون سريعاً"
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Stable orbits satisfy 2πr = nλ with n a whole number, so the wave joins itself.",
+      "explanationAr": "المدار المستقر يحتوي عدداً صحيحاً من الأطوال الموجية.",
+      "figures": []
+    }
+  ],
+  "written": [
+    {
+      "id": "W1",
+      "contextEn": "Falling branch — A 18.0 kg tree branch is 12.5 m above the ground. In a storm it falls onto a roof 5.0 m high. Ignore air resistance.",
+      "contextAr": "غصن ساقط — غصن شجرة كتلته 18.0 kg على ارتفاع 12.5 m من الأرض. سقط أثناء عاصفة على سطح ارتفاعه 5.0 m. أهمل مقاومة الهواء.",
+      "figures": [
+        "assets/figures/physics12/slide-169.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q17 · Like Book p.27 Ex.5 · in 3 files · Slide 169",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the change in GPE of the branch–Earth system.",
+          "promptAr": "أوجد التغير في طاقة الوضع للنظام.",
+          "answerEn": "ΔGPE = mg(h_f − h_i) = 18.0 × 9.8 × (5.0 − 12.5) = −1.32 × 10³ J",
+          "answerAr": "ΔGPE = −18.0 × 9.8 × 7.5 = −1323 J"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.27 Ex.5 · in 3 files · Slide 169",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the kinetic energy of the branch when it reaches the roof.",
+          "promptAr": "أوجد الطاقة الحركية للغصن عند وصوله للسطح.",
+          "answerEn": "Mechanical energy conserved: KE = −ΔGPE = 1.32 × 10³ J",
+          "answerAr": "حفظ الطاقة: KE = 1323 J"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.27 Ex.5 · in 3 files · Slide 169",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "Find its speed when it hits the roof.",
+          "promptAr": "أوجد سرعته عند اصطدامه بالسطح.",
+          "answerEn": "½mv² = 1323 → v = √(2 × 1323 / 18.0) = √147 = 12.1 m/s",
+          "answerAr": "v = √(2gΔh) = √(2 × 9.8 × 7.5) = 12.1 m/s"
+        }
+      ]
+    },
+    {
+      "id": "W2",
+      "contextEn": "Skier between two hills — A skier starts from rest at the top of a 50.0 m hill, skis down into a valley and up a second hill 35.0 m high (both heights from the valley floor). Friction is negligible.",
+      "contextAr": "متزلج بين تلّين — يبدأ متزلج من السكون من قمة تل ارتفاعه 50.0 m، فينزل إلى وادٍ ثم يصعد تلاً ثانياً ارتفاعه 35.0 m (الارتفاعان من أرض الوادي). الاحتكاك مهمل.",
+      "figures": [
+        "assets/figures/physics12/slide-171.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q17 · Like Book p.28 Q41 · in 3 files · Slide 171",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the skier's speed at the bottom of the valley.",
+          "promptAr": "أوجد سرعة المتزلج في قاع الوادي.",
+          "answerEn": "mgh = ½mv² → v = √(2gh) = √(2 × 9.8 × 50.0) = 31.3 m/s",
+          "answerAr": "v = √(2 × 9.8 × 50.0) = 31.3 m/s"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.28 Q41 · in 3 files · Slide 171",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the speed at the top of the second hill.",
+          "promptAr": "أوجد السرعة عند قمة التل الثاني.",
+          "answerEn": "Height lost = 50.0 − 35.0 = 15.0 m → v = √(2 × 9.8 × 15.0) = 17.1 m/s",
+          "answerAr": "الارتفاع المفقود 15.0 m ← v = 17.1 m/s"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.28 Q41 · in 3 files · Slide 171",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "c",
+          "marks": "2",
+          "promptEn": "Do the angles of the slopes affect your answers? Explain.",
+          "promptAr": "هل تؤثر زوايا المنحدرات في إجاباتك؟ فسّر.",
+          "answerEn": "No. Without friction, only the change in height matters: KE = mgΔh (mass and angle cancel).",
+          "answerAr": "لا، بدون احتكاك يهم التغير في الارتفاع فقط."
+        }
+      ]
+    },
+    {
+      "id": "W3",
+      "contextEn": "Rolling sphere — A solid sphere of mass 2.0 kg (I = ⅖mr²) rolls without slipping at 4.0 m/s on a level floor, then rolls up a ramp.",
+      "contextAr": "كرة متدحرجة — كرة مصمتة كتلتها 2.0 kg (I = ⅖mr²) تتدحرج دون انزلاق بسرعة 4.0 m/s على أرض أفقية ثم تصعد منحدراً.",
+      "figures": [
+        "assets/figures/physics12/slide-173.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q17 · Like Book p.28 Q43 · Slide 173",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "a",
+          "marks": "2",
+          "promptEn": "Calculate the translational KE.",
+          "promptAr": "احسب الطاقة الحركية الانتقالية.",
+          "answerEn": "KE(trans) = ½mv² = ½ × 2.0 × 4.0² = 16 J",
+          "answerAr": "½ × 2.0 × 16 = 16 J"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.28 Q43 · Slide 173",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Show that the rotational KE is ⅕mv², and calculate it.",
+          "promptAr": "بيّن أن الطاقة الدورانية = ⅕mv² واحسبها.",
+          "answerEn": "KE(rot) = ½Iω² = ½(⅖mr²)(v/r)² = ⅕mv² = ⅕ × 2.0 × 16 = 6.4 J",
+          "answerAr": "½(⅖mr²)(v/r)² = ⅕mv² = 6.4 J"
+        },
+        {
+          "source": "EOT Q17 · Like Book p.28 Q43 · Slide 173",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "Find the maximum height it reaches up the ramp.",
+          "promptAr": "أوجد أقصى ارتفاع تصله على المنحدر.",
+          "answerEn": "KE(total) = 16 + 6.4 = 22.4 J = mgh → h = 22.4 / (2.0 × 9.8) = 1.14 m",
+          "answerAr": "h = 22.4 / 19.6 = 1.14 m"
+        }
+      ]
+    },
+    {
+      "id": "W4",
+      "contextEn": "Hockey players — A 90.0 kg hockey player skates at 5.0 m/s. A second 90.0 kg player moving at 8.0 m/s in the same direction hits him from behind and they slide off together.",
+      "contextAr": "لاعبا هوكي — لاعب هوكي كتلته 90.0 kg يتزلج بسرعة 5.0 m/s. اصطدم به من الخلف لاعب آخر كتلته 90.0 kg يتحرك بسرعة 8.0 m/s في الاتجاه نفسه فانزلقا معاً.",
+      "figures": [
+        "assets/figures/physics12/slide-182.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q18 · Like Book p.32 Q45 · in 4 files · Slide 182",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the total momentum and total KE before the collision.",
+          "promptAr": "أوجد الزخم الكلي والطاقة الحركية الكلية قبل التصادم.",
+          "answerEn": "p = 90×5.0 + 90×8.0 = 1170 kg·m/s;   KE = ½·90·5.0² + ½·90·8.0² = 1125 + 2880 = 4005 J",
+          "answerAr": "p = 1170 kg·m/s ، KE = 4005 J"
+        },
+        {
+          "source": "EOT Q18 · Like Book p.32 Q45 · in 4 files · Slide 182",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find their common velocity after the collision.",
+          "promptAr": "أوجد سرعتهما المشتركة بعد التصادم.",
+          "answerEn": "v = 1170 / 180 = 6.5 m/s",
+          "answerAr": "v = 1170 / 180 = 6.5 m/s"
+        },
+        {
+          "source": "EOT Q18 · Like Book p.32 Q45 · in 4 files · Slide 182",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "How much KE is lost? What type of collision is this?",
+          "promptAr": "كم الطاقة الحركية المفقودة؟ وما نوع التصادم؟",
+          "answerEn": "KE after = ½ × 180 × 6.5² = 3803 J → lost = 4005 − 3803 ≈ 2.0 × 10² J. Perfectly inelastic.",
+          "answerAr": "KE بعد = 3803 J ← المفقود ≈ 202 J ، تصادم غير مرن كلياً"
+        }
+      ]
+    },
+    {
+      "id": "W5",
+      "contextEn": "Dart and target (ballistic pendulum) — A 0.030 kg magnetic dart hits a 0.90 kg target hanging on a string and sticks to it. Together they swing up 0.15 m above the starting level.",
+      "contextAr": "سهم وهدف (بندول قذفي) — سهم مغناطيسي كتلته 0.030 kg يصيب هدفاً معلقاً كتلته 0.90 kg ويلتصق به، فيتأرجحان معاً إلى ارتفاع 0.15 m فوق المستوى الابتدائي.",
+      "figures": [
+        "assets/figures/physics12/slide-184.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q18 · Like Book p.32 Q46 · in 3 files · Slide 184",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the speed of dart + target just after the collision.",
+          "promptAr": "أوجد سرعة السهم والهدف بعد التصادم مباشرة.",
+          "answerEn": "Energy in the swing: v = √(2gh) = √(2 × 9.8 × 0.15) = 1.71 m/s",
+          "answerAr": "حفظ الطاقة في التأرجح: v = √(2 × 9.8 × 0.15) = 1.71 m/s"
+        },
+        {
+          "source": "EOT Q18 · Like Book p.32 Q46 · in 3 files · Slide 184",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the initial speed of the dart.",
+          "promptAr": "أوجد السرعة الابتدائية للسهم.",
+          "answerEn": "Momentum in the collision: 0.030 v = 0.93 × 1.71 → v = 53 m/s",
+          "answerAr": "حفظ الزخم: v = (0.93 × 1.71) / 0.030 = 53 m/s"
+        },
+        {
+          "source": "EOT Q18 · Like Book p.32 Q46 · in 3 files · Slide 184",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "c",
+          "marks": "2",
+          "promptEn": "State what is conserved in each step.",
+          "promptAr": "اذكر الكمية المحفوظة في كل مرحلة.",
+          "answerEn": "Collision: momentum only (KE is lost). Swing: mechanical energy (KE → GPE).",
+          "answerAr": "التصادم: الزخم فقط. التأرجح: الطاقة الميكانيكية."
+        }
+      ]
+    },
+    {
+      "id": "W6",
+      "contextEn": "Elastic or inelastic? — A 1.0 kg cart moving at +4.0 m/s hits a 3.0 kg cart at rest. After the collision the 1.0 kg cart moves at −2.0 m/s and the 3.0 kg cart at +2.0 m/s.",
+      "contextAr": "مرن أم غير مرن؟ — عربة كتلتها 1.0 kg تتحرك بسرعة +4.0 m/s تصطدم بعربة ساكنة كتلتها 3.0 kg. بعد التصادم أصبحت سرعة الأولى −2.0 m/s والثانية +2.0 m/s.",
+      "figures": [
+        "assets/figures/physics12/slide-186.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q18 · Book p.31–32 · Slide 186",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Show that momentum is conserved.",
+          "promptAr": "بيّن أن الزخم محفوظ.",
+          "answerEn": "Before: 1.0 × 4.0 = 4.0 kg·m/s.  After: 1.0(−2.0) + 3.0(2.0) = 4.0 kg·m/s ✓",
+          "answerAr": "قبل: 4.0 ، بعد: −2.0 + 6.0 = 4.0 kg·m/s"
+        },
+        {
+          "source": "EOT Q18 · Book p.31–32 · Slide 186",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Is the collision elastic? Show your working.",
+          "promptAr": "هل التصادم مرن؟ وضّح.",
+          "answerEn": "KE before = ½·1.0·4.0² = 8.0 J.  KE after = ½·1.0·2.0² + ½·3.0·2.0² = 2.0 + 6.0 = 8.0 J → elastic",
+          "answerAr": "KE قبل = 8.0 J ، بعد = 8.0 J ← مرن"
+        },
+        {
+          "source": "EOT Q18 · Book p.31–32 · Slide 186",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "If the carts had stuck together, find the final velocity and the KE lost.",
+          "promptAr": "لو التحمت العربتان، أوجد السرعة النهائية والطاقة المفقودة.",
+          "answerEn": "v = 4.0 / 4.0 = 1.0 m/s;  KE = ½ × 4.0 × 1.0² = 2.0 J → lost 6.0 J",
+          "answerAr": "v = 1.0 m/s ، KE = 2.0 J ← المفقود 6.0 J"
+        }
+      ]
+    },
+    {
+      "id": "W7",
+      "contextEn": "Threshold wavelength — The threshold wavelength of a metal is 300 nm. Ultraviolet light of wavelength 200 nm falls on it.  (c = 3.00 × 10⁸ m/s, hc = 1240 eV·nm)",
+      "contextAr": "الطول الموجي للعتبة — الطول الموجي للعتبة لفلز 300 nm. يسقط عليه ضوء فوق بنفسجي طوله الموجي 200 nm.",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Like Book p.56 Q12 · Slide 203",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "a",
+          "marks": "2",
+          "promptEn": "Find the threshold frequency.",
+          "promptAr": "أوجد تردد العتبة.",
+          "answerEn": "f₀ = c/λ₀ = 3.00 × 10⁸ / 300 × 10⁻⁹ = 1.00 × 10¹⁵ Hz",
+          "answerAr": "f₀ = 3.00 × 10⁸ / 3.00 × 10⁻⁷ = 1.00 × 10¹⁵ Hz"
+        },
+        {
+          "source": "EOT Q19 · Like Book p.56 Q12 · Slide 203",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the work function in eV.",
+          "promptAr": "أوجد دالة الشغل بوحدة eV.",
+          "answerEn": "W₀ = 1240/300 = 4.13 eV",
+          "answerAr": "W₀ = 1240/300 = 4.13 eV"
+        },
+        {
+          "source": "EOT Q19 · Like Book p.56 Q12 · Slide 203",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "c",
+          "marks": "4",
+          "promptEn": "Find the maximum KE of the electrons and the stopping potential.",
+          "promptAr": "أوجد الطاقة الحركية العظمى وجهد الإيقاف.",
+          "answerEn": "E = 1240/200 = 6.20 eV → KEmax = 6.20 − 4.13 = 2.07 eV → V₀ = 2.07 V",
+          "answerAr": "E = 6.20 eV ← KEmax = 2.07 eV ← V₀ = 2.07 V"
+        }
+      ]
+    },
+    {
+      "id": "W8",
+      "contextEn": "KEmax–frequency graph — The graph shows KEmax against frequency for a metal. The line crosses the frequency axis at 6.0 × 10¹⁴ Hz and passes through (1.2 × 10¹⁵ Hz, 2.48 eV).",
+      "contextAr": "منحنى الطاقة الحركية العظمى مع التردد — يبين المنحنى الطاقة الحركية العظمى مقابل التردد لفلز. يقطع الخط محور التردد عند 6.0 × 10¹⁴ Hz ويمر بالنقطة (1.2 × 10¹⁵ Hz, 2.48 eV).",
+      "figures": [
+        "assets/figures/physics12/slide-205.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q19 · Book p.55 graph · Slide 205",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "a",
+          "marks": "1",
+          "promptEn": "State the threshold frequency.",
+          "promptAr": "اذكر تردد العتبة.",
+          "answerEn": "f₀ = 6.0 × 10¹⁴ Hz (where KEmax = 0)",
+          "answerAr": "f₀ = 6.0 × 10¹⁴ Hz"
+        },
+        {
+          "source": "EOT Q19 · Book p.55 graph · Slide 205",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "b",
+          "marks": "4",
+          "promptEn": "Use the slope to find Planck's constant.",
+          "promptAr": "استخدم الميل لإيجاد ثابت بلانك.",
+          "answerEn": "slope = 2.48 / (1.2 × 10¹⁵ − 6.0 × 10¹⁴) = 4.13 × 10⁻¹⁵ eV·s = 6.6 × 10⁻³⁴ J·s",
+          "answerAr": "الميل = 2.48 / 6.0 × 10¹⁴ = 4.13 × 10⁻¹⁵ eV·s = h"
+        },
+        {
+          "source": "EOT Q19 · Book p.55 graph · Slide 205",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "Find the work function. What happens to the graph if the intensity is doubled?",
+          "promptAr": "أوجد دالة الشغل. ماذا يحدث للمنحنى إذا ضوعفت الشدة؟",
+          "answerEn": "W₀ = hf₀ = 4.14 × 10⁻¹⁵ × 6.0 × 10¹⁴ = 2.48 eV. Intensity does not change KEmax: the graph stays the same.",
+          "answerAr": "W₀ = 2.48 eV ، والشدة لا تغير المنحنى"
+        }
+      ]
+    },
+    {
+      "id": "W9",
+      "contextEn": "Cesium and violet light — The work function of cesium is 1.95 eV. Violet light of wavelength 410 nm falls on it.  (mₑ = 9.11 × 10⁻³¹ kg)",
+      "contextAr": "السيزيوم والضوء البنفسجي — دالة الشغل للسيزيوم 1.95 eV. يسقط عليه ضوء بنفسجي طوله الموجي 410 nm.",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Like Book p.56 Q13 · in 5 files · Slide 207",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "a",
+          "marks": "2",
+          "promptEn": "Find the photon energy in eV.",
+          "promptAr": "أوجد طاقة الفوتون بوحدة eV.",
+          "answerEn": "E = 1240/410 = 3.02 eV",
+          "answerAr": "E = 1240/410 = 3.02 eV"
+        },
+        {
+          "source": "EOT Q19 · Like Book p.56 Q13 · in 5 files · Slide 207",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the maximum KE in eV and in J.",
+          "promptAr": "أوجد الطاقة الحركية العظمى بوحدة eV و J.",
+          "answerEn": "KEmax = 3.02 − 1.95 = 1.07 eV = 1.07 × 1.60 × 10⁻¹⁹ = 1.71 × 10⁻¹⁹ J",
+          "answerAr": "KEmax = 1.07 eV = 1.71 × 10⁻¹⁹ J"
+        },
+        {
+          "source": "EOT Q19 · Like Book p.56 Q13 · in 5 files · Slide 207",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "Find the maximum speed of the ejected electrons.",
+          "promptAr": "أوجد أقصى سرعة للإلكترونات المنبعثة.",
+          "answerEn": "v = √(2KE/m) = √(2 × 1.71 × 10⁻¹⁹ / 9.11 × 10⁻³¹) = 6.1 × 10⁵ m/s",
+          "answerAr": "v = √(2KE/m) = 6.1 × 10⁵ m/s"
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "contextEn": "Red Balmer line — A hydrogen atom drops from n = 3 to n = 2.  (Eₙ = −13.6/n² eV, h = 4.14 × 10⁻¹⁵ eV·s)",
+      "contextAr": "خط بالمر الأحمر — تهبط ذرة هيدروجين من n = 3 إلى n = 2.",
+      "figures": [
+        "assets/figures/physics12/slide-222.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q20 · Like Book p.73 Ex.5 · Slide 222",
+          "objectiveAr": "Bohr Calculations",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the energy of the emitted photon.",
+          "promptAr": "أوجد طاقة الفوتون المنبعث.",
+          "answerEn": "E₃ = −1.51 eV, E₂ = −3.40 eV → E = −1.51 − (−3.40) = 1.89 eV",
+          "answerAr": "E = −1.51 − (−3.40) = 1.89 eV"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.73 Ex.5 · Slide 222",
+          "objectiveAr": "Bohr Calculations",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find its wavelength and frequency.",
+          "promptAr": "أوجد طوله الموجي وتردده.",
+          "answerEn": "λ = 1240/1.89 = 656 nm;   f = E/h = 1.89 / 4.14 × 10⁻¹⁵ = 4.57 × 10¹⁴ Hz",
+          "answerAr": "λ = 656 nm ، f = 4.57 × 10¹⁴ Hz"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.73 Ex.5 · Slide 222",
+          "objectiveAr": "Bohr Calculations",
+          "label": "c",
+          "marks": "2",
+          "promptEn": "Name the series and the region of the spectrum.",
+          "promptAr": "سمِّ المتسلسلة ومنطقة الطيف.",
+          "answerEn": "Ends on n = 2 → Balmer series, visible (red).",
+          "answerAr": "ينتهي عند n = 2 ← متسلسلة بالمر، مرئي (أحمر)."
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "contextEn": "Absorption and orbit size — A hydrogen atom in the ground state absorbs a photon and moves to n = 4.  (r₁ = 0.0529 nm)",
+      "contextAr": "الامتصاص وحجم المدار — ذرة هيدروجين في الحالة الأرضية تمتص فوتوناً فتنتقل إلى n = 4.",
+      "figures": [
+        "assets/figures/physics12/slide-224.png"
+      ],
+      "parts": [
+        {
+          "source": "EOT Q20 · Like Book p.72 Ex.4 · Slide 224",
+          "objectiveAr": "Bohr Calculations",
+          "label": "a",
+          "marks": "3",
+          "promptEn": "Find the energy absorbed.",
+          "promptAr": "أوجد الطاقة الممتصة.",
+          "answerEn": "E₁ = −13.6 eV, E₄ = −0.85 eV → ΔE = −0.85 − (−13.6) = 12.75 eV",
+          "answerAr": "ΔE = −0.85 + 13.6 = 12.75 eV"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.72 Ex.4 · Slide 224",
+          "objectiveAr": "Bohr Calculations",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "Find the wavelength of the photon. Which region is it in?",
+          "promptAr": "أوجد الطول الموجي للفوتون. في أي منطقة يقع؟",
+          "answerEn": "λ = 1240 / 12.75 = 97.3 nm → ultraviolet",
+          "answerAr": "λ = 97.3 nm ← فوق بنفسجي"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.72 Ex.4 · Slide 224",
+          "objectiveAr": "Bohr Calculations",
+          "label": "c",
+          "marks": "2",
+          "promptEn": "Find the radius of the n = 4 orbit.",
+          "promptAr": "أوجد نصف قطر المدار n = 4.",
+          "answerEn": "r₄ = 4² × 0.0529 = 0.846 nm",
+          "answerAr": "r₄ = 16 × 0.0529 = 0.846 nm"
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "contextEn": "Mercury and helium — (i) A mercury atom's energy drops from 7.80 eV to 5.50 eV.  (ii) A helium ion has a ground state of −54.4 eV; a transition to the ground state emits a 25.6 nm photon.",
+      "contextAr": "الزئبق والهيليوم — (i) تنخفض طاقة ذرة زئبق من 7.80 eV إلى 5.50 eV. (ii) أيون هيليوم طاقة حالته الأرضية −54.4 eV، وانتقاله إلى الحالة الأرضية يبعث فوتوناً طوله 25.6 nm.",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Like Book p.73 Q38, Q39 · in 3 files · Slide 226",
+          "objectiveAr": "Bohr Calculations",
+          "label": "a",
+          "marks": "2",
+          "promptEn": "(i) Find the energy of the photon emitted by mercury.",
+          "promptAr": "(i) أوجد طاقة الفوتون المنبعث من الزئبق.",
+          "answerEn": "E = 7.80 − 5.50 = 2.30 eV",
+          "answerAr": "E = 7.80 − 5.50 = 2.30 eV"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.73 Q38, Q39 · in 3 files · Slide 226",
+          "objectiveAr": "Bohr Calculations",
+          "label": "b",
+          "marks": "3",
+          "promptEn": "(i) Find its wavelength. What colour is it?",
+          "promptAr": "(i) أوجد طوله الموجي. ما لونه؟",
+          "answerEn": "λ = 1240 / 2.30 = 539 nm → green",
+          "answerAr": "λ = 539 nm ← أخضر"
+        },
+        {
+          "source": "EOT Q20 · Like Book p.73 Q38, Q39 · in 3 files · Slide 226",
+          "objectiveAr": "Bohr Calculations",
+          "label": "c",
+          "marks": "3",
+          "promptEn": "(ii) Find the energy of the excited state of the helium ion.",
+          "promptAr": "(ii) أوجد طاقة الحالة المثارة لأيون الهيليوم.",
+          "answerEn": "E(photon) = 1240/25.6 = 48.4 eV → E = −54.4 + 48.4 = −6.0 eV  (this is n = 3)",
+          "answerAr": "E(فوتون) = 48.4 eV ← E = −54.4 + 48.4 = −6.0 eV"
+        }
+      ]
+    }
+  ],
+  "book": [
+    {
+      "id": "B1",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Example Problem 4 · p.19 · Slide 155",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "A 7.30 kg bowling ball is lifted from a rack 0.61 m high to a shoulder 1.12 m high. (a) GPE relative to the floor? (b) relative to the rack? (c) Work by gravity?",
+          "promptAr": "كرة بولينغ 7.30 kg تُرفع من رف 0.61 m إلى الكتف 1.12 m. (أ) GPE بالنسبة للأرض (ب) بالنسبة للرف (ج) شغل الجاذبية",
+          "answerEn": "(a) 80.1 J  (b) 36.5 J  (c) W_g = −36.5 J",
+          "answerAr": "(أ) 80.1 J (ب) 36.5 J (ج) −36.5 J"
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Example Problem 5 · p.27 · Slide 157",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "A 22.0 kg tree limb 13.3 m above the ground falls onto a roof 6.0 m high. (a) KE when it reaches the roof (no air work)? (b) Speed at the roof?",
+          "promptAr": "غصن 22.0 kg على ارتفاع 13.3 m يسقط على سطح ارتفاعه 6.0 m. (أ) الطاقة الحركية عند السطح؟ (ب) السرعة؟",
+          "answerEn": "(a) KE = mgΔh = 22.0 × 9.8 × 7.3 = 1.57 × 10³ J  (b) v = √(2KE/m) = √(2 × 1574 / 22.0) = 12 m/s",
+          "answerAr": "(أ) 1.57 × 10³ J  (ب) 12 m/s"
+        }
+      ]
+    },
+    {
+      "id": "B3",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Practice Problem 39 · p.28 · Slide 159",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "A bike rider approaches a hill at 8.5 m/s; bike + rider mass = 85.0 kg. Choose a system. Initial KE? Coasting up (no friction), at what height does the bike stop?",
+          "promptAr": "دراج يقترب من تل بسرعة 8.5 m/s وكتلته مع الدراجة 85.0 kg. الطاقة الحركية الابتدائية؟ والارتفاع الذي يتوقف عنده؟",
+          "answerEn": "System: bike + rider + Earth. KE = ½ × 85.0 × 8.5² = 3.1 × 10³ J · h = v²/2g = 72.25 / 19.6 = 3.7 m",
+          "answerAr": "KE = 3.1 × 10³ J · h = 3.7 m"
+        }
+      ]
+    },
+    {
+      "id": "B4",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Practice Problem 40 · p.28 · Slide 161",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "The rider in Problem 39 pedals up the hill and never stops. In what system is energy conserved? From what form of energy did the bike gain mechanical energy?",
+          "promptAr": "إذا دوّس الدراج صاعداً ولم يتوقف، في أي نظام تُحفظ الطاقة؟ ومن أي شكل للطاقة اكتسب الطاقة الميكانيكية؟",
+          "answerEn": "In the system bike + rider + Earth (including the rider's body). The mechanical energy came from the rider's chemical (food) energy.",
+          "answerAr": "في نظام الدراجة والراكب والأرض؛ من الطاقة الكيميائية لجسم الراكب."
+        }
+      ]
+    },
+    {
+      "id": "B5",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Practice Problem 41 · p.28 · Slide 163",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "A skier starts from rest on a 45.0 m hill, skis down a 30° slope into a valley and up a 40.0 m hill (no friction). (a) Speed at the valley bottom? (b) Speed at the top of the second hill? (c) Do the angles matter?",
+          "promptAr": "متزلج يبدأ من السكون على تل 45.0 m وينزل إلى الوادي ثم يصعد تلاً 40.0 m. (أ) سرعته في الوادي؟ (ب) عند قمة التل الثاني؟ (ج) هل تؤثر الزوايا؟",
+          "answerEn": "(a) v = √(2 × 9.8 × 45.0) = 29.7 m/s  (b) v = √(2 × 9.8 × 5.0) = 9.9 m/s  (c) No – only the heights matter.",
+          "answerAr": "(أ) 29.7 m/s (ب) 9.9 m/s (ج) لا، الارتفاعات فقط"
+        }
+      ]
+    },
+    {
+      "id": "B6",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Practice Problem 42 · p.28 · Slide 165",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "Belly-flop contest from a 3.00 m platform: a 136 kg diver steps off; a 100 kg diver leaps upward. How high must the second diver leap to hit the water with the same KE?",
+          "promptAr": "مسابقة غطس من منصة 3.00 m: غطاس 136 kg ينزل مباشرة وغطاس 100 kg يقفز لأعلى. كم يجب أن يقفز الثاني ليصل بنفس الطاقة؟",
+          "answerEn": "KE₁ = 136 × 9.8 × 3.00 = 4.0 × 10³ J · 100 × 9.8 × h = 4.0 × 10³ → h = 4.08 m → leap 1.08 m above the platform",
+          "answerAr": "يجب أن يرتفع 1.08 m فوق المنصة"
+        }
+      ]
+    },
+    {
+      "id": "B7",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q17 · Practice Problem 43 · p.28 (Challenge) · Slide 167",
+          "objectiveAr": "Conservation of Mechanical Energy",
+          "label": "",
+          "promptEn": "A pinball spring exerts 2 N on a 0.08 kg ball over 5 cm. The ball (uniform sphere, I = ⅖mr²) gets translational and rotational KE. Linear speed after leaving the spring?",
+          "promptAr": "نابض يؤثر بقوة 2 N على كرة 0.08 kg مسافة 5 cm. الكرة كرة مصمتة I = ⅖mr². السرعة الخطية بعد مغادرة النابض؟",
+          "answerEn": "W = Fd = 2 × 0.05 = 0.10 J = ½mv² + ½(⅖mr²)(v/r)² = 0.7mv² → v = √(0.10 / (0.7 × 0.08)) = 1.3 m/s",
+          "answerAr": "v ≈ 1.3 m/s"
+        }
+      ]
+    },
+    {
+      "id": "B8",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q18 · Example Problem 6 · p.31 · Slide 176",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "",
+          "promptEn": "A 1150 kg car at 15.0 m/s hits the back of a 1575 kg car at 5.0 m/s (same direction); they lock together. (a) Final velocity? (b) Decrease in KE?",
+          "promptAr": "سيارة 1150 kg بسرعة 15.0 m/s تصطدم بسيارة 1575 kg بسرعة 5.0 m/s وتلتحمان. (أ) السرعة النهائية (ب) النقص في KE",
+          "answerEn": "(a) v_f = 25 125 / 2725 = 9.2 m/s  (b) ΔKE = 1.16 × 10⁵ − 1.49 × 10⁵ ≈ −3.3 × 10⁴ J",
+          "answerAr": "(أ) 9.2 m/s (ب) 3.3 × 10⁴ J"
+        }
+      ]
+    },
+    {
+      "id": "B9",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q18 · Practice Problem 45 · p.32 · Slide 178",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "",
+          "promptEn": "A 91.0 kg hockey player skates at 5.50 m/s. An equal-mass player at 8.1 m/s in the same direction hits him from behind; they slide off together. (a) Total KE and momentum before? (b) Velocity after? (c) KE decrease?",
+          "promptAr": "لاعب هوكي 91.0 kg سرعته 5.50 m/s يصطدم به لاعب مماثل سرعته 8.1 m/s من الخلف ويتحركان معاً. (أ) الطاقة والزخم قبل (ب) السرعة بعد (ج) النقص في الطاقة",
+          "answerEn": "(a) KE = 4.36 × 10³ J; p = 1.24 × 10³ kg·m/s  (b) v = 1237.6 / 182 = 6.8 m/s  (c) KE_f = 4.21 × 10³ J → decrease ≈ 1.5 × 10² J",
+          "answerAr": "(أ) 4.36 × 10³ J و 1.24 × 10³ kg·m/s (ب) 6.8 m/s (ج) حوالي 150 J"
+        }
+      ]
+    },
+    {
+      "id": "B10",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q18 · Practice Problem 46 · p.32 (Challenge) · Slide 180",
+          "objectiveAr": "Analysing 1-D Collisions",
+          "label": "",
+          "promptEn": "A 0.025 kg magnetic dart hits a 0.73 kg target hanging on a string; together they swing up 12.0 cm. (a) Sketch and choose a system. (b) What is conserved in each step? (c) Initial speed of the dart?",
+          "promptAr": "سهم مغناطيسي 0.025 kg يصيب هدفاً 0.73 kg معلقاً فيتأرجحان لارتفاع 12.0 cm. (أ) ارسم مخططاً وحدد النظام. (ب) ما المحفوظ في كل مرحلة؟ (ج) سرعة السهم الابتدائية؟",
+          "answerEn": "(a) Dart → hanging target → joined pair swinging up by 0.120 m. For the collision take the dart and target. For the swing include Earth.\n(b) Collision: momentum is conserved. Swing: mechanical energy is conserved.\n(c) V = √(2gh) = √(2 × 9.8 × 0.120) = 1.53 m/s → v = (0.755 × 1.53) / 0.025 = 46 m/s",
+          "answerAr": "(أ) سهم يصطدم بهدف معلق ثم يرتفعان معاً بمقدار 0.120 m. نظام التصادم: السهم والهدف. أضف الأرض عند حساب طاقة التأرجح.\n(ب) التصادم: الزخم. التأرجح: الطاقة الميكانيكية.\n(ج) 46 m/s"
+        }
+      ]
+    },
+    {
+      "id": "B11",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Example Problem 2 · p.56 · Slide 189",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Sodium: threshold wavelength 526 nm. (a) Work function in eV? (b) With 348 nm UV, are electrons emitted? KE_max?",
+          "promptAr": "الصوديوم: طول موجة العتبة 526 nm. (أ) دالة الشغل (ب) مع ضوء 348 nm: هل تنبعث إلكترونات؟ KE_max؟",
+          "answerEn": "(a) 2.36 eV  (b) E = 3.56 eV > W → yes, KE_max = 1.20 eV",
+          "answerAr": "(أ) 2.36 eV (ب) نعم، 1.20 eV"
+        }
+      ]
+    },
+    {
+      "id": "B12",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Practice Problem 12 · p.56 · Slide 191",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Zinc: threshold wavelength 310 nm. Threshold frequency and work function?",
+          "promptAr": "الخارصين: طول موجة العتبة 310 nm. تردد العتبة ودالة الشغل؟",
+          "answerEn": "f₀ = 9.68 × 10¹⁴ Hz · W = 4.00 eV",
+          "answerAr": "f₀ = 9.68 × 10¹⁴ Hz · W = 4.00 eV"
+        }
+      ]
+    },
+    {
+      "id": "B13",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Practice Problem 13 · p.56 · Slide 193",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Cesium W = 1.95 eV; light of 425 nm. KE_max?",
+          "promptAr": "السيزيوم W = 1.95 eV وضوء 425 nm. KE_max؟",
+          "answerEn": "2.92 − 1.95 = 0.97 eV",
+          "answerAr": "0.97 eV"
+        }
+      ]
+    },
+    {
+      "id": "B14",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Practice Problem 14 · p.56 · Slide 195",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "193 nm UV gives electrons of 3.5 eV. Work function?",
+          "promptAr": "أشعة 193 nm تعطي إلكترونات طاقتها 3.5 eV. دالة الشغل؟",
+          "answerEn": "6.42 − 3.5 = 2.9 eV",
+          "answerAr": "2.9 eV"
+        }
+      ]
+    },
+    {
+      "id": "B15",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Practice Problem 15 · p.56 (Challenge) · Slide 197",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Longest wavelength that ejects electrons = 273 nm. Which metal (Table 1)?",
+          "promptAr": "أطول طول موجي يحرر الإلكترونات 273 nm. ما الفلز؟",
+          "answerEn": "W = 1240/273 = 4.5 eV → silver (W = 4.6 eV, λ₀ = 270 nm)",
+          "answerAr": "الفضة"
+        }
+      ]
+    },
+    {
+      "id": "B16",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Check Your Progress 20 · p.58 · Slide 199",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Green light 532 nm, stopping potential 1.44 V. Work function?",
+          "promptAr": "ضوء أخضر 532 nm وجهد إيقاف 1.44 V. دالة الشغل؟",
+          "answerEn": "2.33 − 1.44 = 0.89 eV",
+          "answerAr": "0.89 eV"
+        }
+      ]
+    },
+    {
+      "id": "B17",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q19 · Check Your Progress 21 · p.58 · Slide 201",
+          "objectiveAr": "Photoelectric Problems & the Graph",
+          "label": "",
+          "promptEn": "Photon energy in eV of a 650 nm laser pointer?",
+          "promptAr": "طاقة الفوتون بوحدة eV لليزر 650 nm؟",
+          "answerEn": "1240/650 = 1.91 eV",
+          "answerAr": "1.91 eV"
+        }
+      ]
+    },
+    {
+      "id": "B18",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Example Problem 4 · p.72 · Slide 210",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "An electron in hydrogen moves from n = 1 to n = 2. Energies of the two levels and the energy absorbed?",
+          "promptAr": "ينتقل إلكترون الهيدروجين من n = 1 إلى n = 2. طاقة المستويين والطاقة الممتصة؟",
+          "answerEn": "E₁ = −13.6 eV · E₂ = −3.40 eV · absorbed = E₂ − E₁ = 10.2 eV",
+          "answerAr": "الطاقة الممتصة 10.2 eV"
+        }
+      ]
+    },
+    {
+      "id": "B19",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Example Problem 5 · p.73 · Slide 212",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "An excited hydrogen atom drops from n = 2 to n = 1. Energy and wavelength of the emitted photon?",
+          "promptAr": "تهبط ذرة هيدروجين من n = 2 إلى n = 1. طاقة وطول موجة الفوتون المنبعث؟",
+          "answerEn": "E = −3.40 − (−13.6) = 10.2 eV · λ = 1240/10.2 = 122 nm (ultraviolet)",
+          "answerAr": "10.2 eV · 122 nm (فوق بنفسجي)"
+        }
+      ]
+    },
+    {
+      "id": "B20",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Practice Problem 37 · p.73 · Slide 214",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "Find the wavelengths for the transitions 3 → 2 and 4 → 2 of hydrogen (the previous practice problems). Which visible lines are they?",
+          "promptAr": "أوجد الأطوال الموجية للانتقالين 3 → 2 و4 → 2 في الهيدروجين.",
+          "answerEn": "3→2: 1.89 eV → 656 nm (red) · 4→2: 2.55 eV → 486 nm (blue-green) – Balmer lines",
+          "answerAr": "656 nm أحمر · 486 nm أزرق مخضر"
+        }
+      ]
+    },
+    {
+      "id": "B21",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Practice Problem 38 · p.73 · Slide 216",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "A mercury atom's energy drops from 8.82 eV to 6.67 eV. (a) Photon energy? (b) Wavelength?",
+          "promptAr": "تنخفض طاقة ذرة زئبق من 8.82 eV إلى 6.67 eV. (أ) طاقة الفوتون (ب) طوله الموجي",
+          "answerEn": "(a) 8.82 − 6.67 = 2.15 eV  (b) λ = 1240/2.15 = 577 nm",
+          "answerAr": "(أ) 2.15 eV (ب) 577 nm"
+        }
+      ]
+    },
+    {
+      "id": "B22",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Practice Problem 39 · p.73 (Challenge) · Slide 218",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "The ground state of a helium ion is −54.4 eV. A transition to the ground state emits a 304 nm photon. Energy of the excited state?",
+          "promptAr": "الحالة الأرضية لأيون الهيليوم −54.4 eV، والانتقال إليها يطلق فوتوناً 304 nm. طاقة الحالة المثارة؟",
+          "answerEn": "Using 304 nm as printed: E_photon = 1240/304 = 4.08 eV, so E = −54.4 + 4.08 = −50.3 eV.\nPhysics note: −50.3 eV is not an allowed He⁺ level in the Bohr model. If the intended wavelength was 304 Å (30.4 nm), the transition is n = 2 → n = 1 and the initial energy is about −13.6 eV.",
+          "answerAr": "باستخدام القيمة المكتوبة 304 nm تكون طاقة المستوى المحسوبة −50.3 eV.\nملاحظة: هذه القيمة ليست مستوى مسموحاً لأيون He⁺ في نموذج بور. إذا كانت الوحدة المقصودة 304 Å (أي 30.4 nm)، فالانتقال من n = 2 إلى n = 1، وطاقة المستوى الابتدائي نحو −13.6 eV."
+        }
+      ]
+    },
+    {
+      "id": "B23",
+      "figures": [],
+      "parts": [
+        {
+          "source": "EOT Q20 · Check Your Progress 42 · p.74 · Slide 220",
+          "objectiveAr": "Bohr Calculations",
+          "label": "",
+          "promptEn": "Absorption spectrum of hydrogen: explain how it is obtained and why it looks as it does.",
+          "promptAr": "طيف امتصاص الهيدروجين: كيف نحصل عليه ولماذا يظهر بهذا الشكل؟",
+          "answerEn": "White light passes through cool hydrogen into a spectroscope; photons matching level differences are absorbed → dark lines at the wavelengths hydrogen emits.",
+          "answerAr": "ضوء أبيض عبر هيدروجين بارد ← خطوط معتمة عند أطوال انبعاثه نفسها"
+        }
+      ]
+    }
+  ]
+}

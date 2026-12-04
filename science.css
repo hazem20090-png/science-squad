@@ -66,3 +66,7 @@
   .hub-video-card{grid-template-columns:minmax(0,45%) minmax(0,1fr);gap:10px}
 }
 @media(max-width:480px){.science10-en-page .science10-choices{grid-template-columns:1fr}}
+@media(max-width:460px){
+  .subject-switch{gap:4px}
+  .subject-switch a{min-width:0;padding-inline:9px}
+}

@@ -1,0 +1,85 @@
+.physics-page {
+  --science-green: #b6a0ff;
+  --science-cyan: #63e2ff;
+  --science-yellow: #ffdc50;
+  background: radial-gradient(ellipse at 78% 12%, #29224d, #0b0d1b 56%, #080a15);
+}
+.physics-page .science-hero::before {
+  background: linear-gradient(145deg, #211d38eb, #0b1020ed);
+  border-color: #a18aff45;
+}
+.physics-page .science-hero h1 em {
+  color: var(--science-green);
+  font-size: .7em;
+}
+.physics-page .science-topbar,
+.physics-page .science-footer { background: #0b0d1bf5; }
+.physics-page .science-primary,
+.physics-page .subject-switch a.active {
+  background: linear-gradient(135deg, #beaaff, #74d9ff);
+  color: #101026;
+}
+.physics-page .practice-card, .physics-page .science-question {
+  background: linear-gradient(145deg, #1c1932, #101525);
+}
+.physics-page .practice-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.physics-core { background: radial-gradient(ellipse at 50% 42%, #3d2866, #12182e 74%); }
+.physics-atom { position: relative; width: 44%; aspect-ratio: 1; display: grid; place-items: center; }
+.physics-atom i {
+  position: absolute;
+  width: 94%;
+  height: 36%;
+  border: 2px solid #8aeaff;
+  border-radius: 50%;
+  box-shadow: 0 0 16px #7866ed75;
+}
+.physics-atom i:nth-child(2) { transform: rotate(60deg); }
+.physics-atom i:nth-child(3) { transform: rotate(-60deg); }
+.physics-atom b {
+  width: 14%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #ffdc50;
+  box-shadow: 0 0 22px #ffdc50;
+}
+.physics-wave {
+  position: absolute;
+  inset: 23% -12% auto;
+  height: 170px;
+  border-radius: 50%;
+  border-top: 2px solid #947dff48;
+  box-shadow: 0 -5px 40px #947dff20;
+  transform: rotate(-13deg);
+  animation: physics-wave 16s ease-in-out infinite alternate;
+}
+.physics-wave.wave-low {
+  top: 70%;
+  border-color: #63e2ff30;
+  animation-delay: -7s;
+}
+@keyframes physics-wave { to { transform: translateY(58px) rotate(8deg); } }
+.physics-page .physics-en, .physics-page .physics-ar {
+  display: block;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.physics-page .physics-en { text-align: left; }
+.physics-page .physics-ar { margin-top: 5px; text-align: right; color: #dbd4f0; }
+.physics-page .prompt-en { font-size: clamp(1.25rem, 2.6vw, 2rem); line-height: 1.45; }
+.physics-page .prompt-ar { font-size: clamp(1rem, 2vw, 1.28rem); line-height: 1.75; }
+.physics-page .science-choice { min-height: 76px; }
+.physics-page .science-figures img { width: min(100%, 660px); object-fit: contain; }
+.physics-page .answer-ar { white-space: pre-line; }
+.physics-page .review-answer .physics-en { margin-bottom: 8px; }
+.physics-page .science-review img { max-width: min(100%, 640px); }
+.physics-page .science-exam { padding-bottom: 90px; }
+@media (max-width: 880px) {
+  .physics-page .practice-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .physics-page .science-choices { grid-template-columns: 1fr; }
+  .physics-page .science-controls { bottom: 68px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .physics-wave { animation: none; }
+}
