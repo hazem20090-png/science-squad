@@ -1,0 +1,724 @@
+{
+  "mcq": [
+    {
+      "id": 1,
+      "promptEn": "Which is the best explanation of the change in energy shown in the model?",
+      "promptAr": "ما أفضل تفسير لتغيّر الطاقة في النموذج؟",
+      "source": "الملزمة · سؤال 1 · ص 1",
+      "options": {
+        "A": {
+          "en": "New energy is produced by plants during photosynthesis.",
+          "ar": "تنتج النباتات طاقة جديدة أثناء البناء الضوئي."
+        },
+        "B": {
+          "en": "Large amounts of energy are released into the environment during photosynthesis.",
+          "ar": "تنطلق كميات كبيرة من الطاقة إلى البيئة أثناء البناء الضوئي."
+        },
+        "C": {
+          "en": "Energy from sunlight is destroyed as it powers photosynthesis.",
+          "ar": "تُدمَّر طاقة ضوء الشمس أثناء البناء الضوئي."
+        },
+        "D": {
+          "en": "Energy input from the environment is stored in food molecules during photosynthesis.",
+          "ar": "تُخزّن الطاقة القادمة من البيئة في جزيئات الغذاء أثناء البناء الضوئي."
+        }
+      },
+      "answer": "D",
+      "explanationEn": "Light energy is converted into chemical energy stored in sugars.",
+      "explanationAr": "تتحول الطاقة الضوئية إلى طاقة كيميائية مختزنة في السكريات.",
+      "figures": [
+        "assets/figures/science7/photosynthesis.png"
+      ]
+    },
+    {
+      "id": 2,
+      "promptEn": "A population of coyotes lives in a habitat with plentiful food and no predators. What is happening to their population size at the one-year mark?",
+      "promptAr": "تعيش جماعة من ذئاب البراري في موطن وفير الغذاء بلا مفترسات. ماذا يحدث لحجم الجماعة عند علامة السنة الأولى؟",
+      "source": "الملزمة · سؤال 12 · ص 4",
+      "options": {
+        "A": {
+          "en": "The population size is increasing.",
+          "ar": "يزداد حجم الجماعة."
+        },
+        "B": {
+          "en": "The population size is decreasing.",
+          "ar": "ينخفض حجم الجماعة."
+        },
+        "C": {
+          "en": "The population size is remaining the same.",
+          "ar": "يبقى حجم الجماعة ثابتًا."
+        },
+        "D": {
+          "en": "The population size cannot be inferred from the graph.",
+          "ar": "لا يمكن الاستدلال على حجم الجماعة من الرسم."
+        }
+      },
+      "answer": "A",
+      "explanationEn": "The curve is rising at year one.",
+      "explanationAr": "المنحنى صاعد عند السنة الأولى.",
+      "figures": [
+        "assets/figures/science7/carrying-capacity.png"
+      ]
+    },
+    {
+      "id": 3,
+      "promptEn": "What happened to the coyote population size when it reached its carrying capacity, and why?",
+      "promptAr": "ماذا حدث لحجم جماعة ذئاب البراري عند بلوغ السعة التحملية؟ ولماذا؟",
+      "source": "الملزمة · سؤال 12 · ص 4",
+      "options": {
+        "A": {
+          "en": "It continued to increase because the ecosystem had not changed.",
+          "ar": "استمر في الزيادة لأن النظام البيئي لم يتغيّر."
+        },
+        "B": {
+          "en": "It stopped increasing because it reached the largest number the ecosystem could support.",
+          "ar": "توقف عن الزيادة لأنه بلغ أكبر عدد يستطيع النظام البيئي إعالته."
+        },
+        "C": {
+          "en": "It became zero because the ecosystem could no longer support it.",
+          "ar": "صار صفرًا لأن النظام البيئي لم يعد قادرًا على إعالته."
+        },
+        "D": {
+          "en": "It can no longer be inferred from the graph.",
+          "ar": "لم يعد يمكن الاستدلال عليه من الرسم."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The curve levels off at the carrying capacity.",
+      "explanationAr": "يتسطّح المنحنى عندما تبلغ الجماعة السعة التحملية.",
+      "figures": [
+        "assets/figures/science7/carrying-capacity.png"
+      ]
+    },
+    {
+      "id": 4,
+      "promptEn": "How might a lake suffering from eutrophication affect a population of fish?",
+      "promptAr": "كيف قد يؤثر الإثراء الغذائي في البحيرة على جماعة الأسماك؟",
+      "source": "الملزمة · سؤال 18 · ص 6",
+      "options": {
+        "A": {
+          "en": "The population will grow because of the extra nutrients.",
+          "ar": "ستنمو الجماعة بسبب المغذيات الزائدة."
+        },
+        "B": {
+          "en": "The population will suffer due to decreases in oxygen and habitat loss.",
+          "ar": "ستتضرر الجماعة بسبب انخفاض الأكسجين وفقدان الموطن."
+        },
+        "C": {
+          "en": "The fish population will not be affected.",
+          "ar": "لن تتأثر جماعة الأسماك."
+        },
+        "D": {
+          "en": "The size of the population will waver.",
+          "ar": "سيتذبذب حجم الجماعة."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "When excess algae die, their decomposition uses dissolved oxygen, harming fish.",
+      "explanationAr": "عند موت الطحالب الزائدة يستهلك تحللها الأكسجين المذاب، فتتضرر الأسماك.",
+      "figures": []
+    },
+    {
+      "id": 5,
+      "promptEn": "Analyze the food web. Which statement is correct?",
+      "promptAr": "حلّل الشبكة الغذائية. أي العبارات صحيحة؟",
+      "source": "الملزمة · سؤال 21 · ص 7",
+      "options": {
+        "A": {
+          "en": "The model tracks the transfer of energy as energy flows in this ecosystem.",
+          "ar": "يتتبّع النموذج انتقال الطاقة في هذا النظام البيئي."
+        },
+        "B": {
+          "en": "The transfer of matter back into the environment occurs only at the detritivore level.",
+          "ar": "تعود المادة إلى البيئة عند مستوى الكائنات آكلة الفتات فقط."
+        },
+        "C": {
+          "en": "The model shows the transfer of matter only.",
+          "ar": "يوضح النموذج انتقال المادة فقط."
+        },
+        "D": {
+          "en": "The decomposers in the model use matter but not energy for their life processes.",
+          "ar": "تستخدم المحللات المادة دون الطاقة في عملياتها الحيوية."
+        }
+      },
+      "answer": "A",
+      "explanationEn": "Arrows connect food sources to organisms receiving energy from them.",
+      "explanationAr": "تنتقل الطاقة مع اتجاه الأسهم من مصادر الغذاء إلى الكائنات التي تتغذّى عليها.",
+      "figures": [
+        "assets/figures/science7/food-web.png"
+      ]
+    },
+    {
+      "id": 6,
+      "promptEn": "In an energy pyramid, approximately 10 percent of the energy available in one trophic level is transferred to the next level. Why?",
+      "promptAr": "ينتقل نحو 10% من طاقة كل مستوى غذائي إلى المستوى التالي في هرم الطاقة. لماذا؟",
+      "source": "الملزمة · سؤال 21 · ص 7",
+      "options": {
+        "A": {
+          "en": "Consumers eat both producers and other consumers.",
+          "ar": "تأكل المستهلكات المنتجات ومستهلكات أخرى."
+        },
+        "B": {
+          "en": "Organisms use most of the available energy to fuel their own life processes.",
+          "ar": "تستخدم الكائنات معظم الطاقة المتاحة للقيام بعملياتها الحيوية."
+        },
+        "C": {
+          "en": "Predators eat more organisms in their own level than organisms in other levels.",
+          "ar": "تأكل المفترسات كائنات من مستواها أكثر من المستويات الأخرى."
+        },
+        "D": {
+          "en": "Producers exist only in the lowest level of the pyramid.",
+          "ar": "توجد المنتجات في المستوى الأدنى فقط."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Most energy supports life processes and dissipates as heat. Only part is stored in biomass for the next level.",
+      "explanationAr": "تُستخدم معظم الطاقة في العمليات الحيوية ويتبدد جزء كبير منها على شكل حرارة، ولا ينتقل إلا جزء مخزّن في الكتلة الحيوية.",
+      "figures": []
+    },
+    {
+      "id": 7,
+      "promptEn": "After a devastating forest fire, small green sprouts begin to appear on the forest floor. What is happening?",
+      "promptAr": "بعد حريق غابة مدمّر، بدأت براعم خضراء صغيرة تظهر على أرض الغابة. ما الذي يحدث؟",
+      "source": "الملزمة · سؤال 23 · ص 8",
+      "options": {
+        "A": {
+          "en": "The forest is undergoing primary succession.",
+          "ar": "تمر الغابة بتعاقب أولي."
+        },
+        "B": {
+          "en": "The forest is undergoing secondary succession.",
+          "ar": "تمر الغابة بتعاقب ثانوي."
+        },
+        "C": {
+          "en": "The green sprouts will not grow into full plants and the forest will not recover.",
+          "ar": "لن تنمو البراعم ولن تتعافى الغابة."
+        },
+        "D": {
+          "en": "The forest is suffering from eutrophication.",
+          "ar": "تعاني الغابة من الإثراء الغذائي."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The fire disturbed an existing ecosystem but left soil, so succession is secondary.",
+      "explanationAr": "الحريق اضطراب في نظام قائم وبقيت التربة، لذلك فهذا تعاقب ثانوي.",
+      "figures": [
+        "assets/figures/science7/forest-fire.png"
+      ]
+    },
+    {
+      "id": 8,
+      "promptEn": "What is the function of the bacteria shown in the model?",
+      "promptAr": "ما وظيفة البكتيريا الموضّحة في النموذج؟",
+      "source": "الملزمة · سؤال 25 · ص 9",
+      "options": {
+        "A": {
+          "en": "They prevent the nitrogen from harming the plants.",
+          "ar": "تمنع النيتروجين من الإضرار بالنباتات."
+        },
+        "B": {
+          "en": "They remove the nitrogen from the soil.",
+          "ar": "تزيل النيتروجين من التربة."
+        },
+        "C": {
+          "en": "They remove the oxygen from the soil.",
+          "ar": "تزيل الأكسجين من التربة."
+        },
+        "D": {
+          "en": "They return the nitrogen to the system.",
+          "ar": "تعيد النيتروجين إلى النظام."
+        }
+      },
+      "answer": "D",
+      "explanationEn": "Decomposer bacteria return nitrogen compounds from waste and remains to the soil.",
+      "explanationAr": "تعيد البكتيريا المحللة مركّبات النيتروجين من الفضلات والبقايا إلى التربة.",
+      "figures": [
+        "assets/figures/science7/nitrogen-cycle.png"
+      ]
+    },
+    {
+      "id": 9,
+      "promptEn": "What conclusion can be made by analyzing the data from the graph?",
+      "promptAr": "ما الاستنتاج من بيانات الرسم البياني؟",
+      "source": "الملزمة · سؤال 28 · ص 10",
+      "options": {
+        "A": {
+          "en": "As plant biodiversity increases, resistance to drought decreases.",
+          "ar": "كلما زاد التنوع النباتي قلّت مقاومة الجفاف."
+        },
+        "B": {
+          "en": "As plant biodiversity increases, resistance to drought increases.",
+          "ar": "كلما زاد التنوع النباتي زادت مقاومة الجفاف."
+        },
+        "C": {
+          "en": "Ecosystems with lower biodiversity are better able to respond to changes.",
+          "ar": "الأنظمة الأقل تنوعًا أقدر على الاستجابة للتغيّرات."
+        },
+        "D": {
+          "en": "Ecosystems with higher biodiversity are less able to respond to changes.",
+          "ar": "الأنظمة الأكثر تنوعًا أقل قدرة على الاستجابة للتغيّرات."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "The graph shows higher drought resistance as plant species diversity rises.",
+      "explanationAr": "يوضح الرسم ارتفاع مقاومة الجفاف مع زيادة تنوع الأنواع النباتية.",
+      "figures": [
+        "assets/figures/science7/drought.png"
+      ]
+    },
+    {
+      "id": 10,
+      "promptEn": "What would happen to the biodiversity index if the number of species stayed the same and the total number of individuals increased?",
+      "promptAr": "ماذا يحدث لمؤشر التنوع الحيوي إذا بقي عدد الأنواع ثابتًا وزاد العدد الكلي للأفراد؟",
+      "source": "الملزمة · سؤال 28 · ص 10",
+      "options": {
+        "A": {
+          "en": "The index would increase.",
+          "ar": "يزداد المؤشر."
+        },
+        "B": {
+          "en": "The index would decrease.",
+          "ar": "ينخفض المؤشر."
+        },
+        "C": {
+          "en": "The index would stay the same.",
+          "ar": "يبقى المؤشر كما هو."
+        },
+        "D": {
+          "en": "The index would increase, and then decrease.",
+          "ar": "يزداد المؤشر ثم ينخفض."
+        }
+      },
+      "answer": "B",
+      "explanationEn": "Using the lesson’s simple index (number of species ÷ number of individuals), a larger denominator lowers the index when the numerator stays fixed.",
+      "explanationAr": "بحسب مؤشر الدرس المبسّط (عدد الأنواع ÷ عدد الأفراد)، يؤدي ارتفاع المقام مع ثبات البسط إلى انخفاض المؤشر.",
+      "figures": []
+    },
+    {
+      "id": 11,
+      "promptEn": "Which of the following is NOT true about systems that cycle matter?",
+      "promptAr": "أي مما يلي غير صحيح عن الأنظمة التي تدوّر المادة؟",
+      "source": "الملزمة · سؤال 29 · ص 10",
+      "options": {
+        "A": {
+          "en": "Living things play a role in the cycling of matter.",
+          "ar": "تؤدي الكائنات الحية دورًا في تدوير المادة."
+        },
+        "B": {
+          "en": "Matter changes form as it cycles.",
+          "ar": "يتغير شكل المادة خلال دورتها."
+        },
+        "C": {
+          "en": "Some matter is destroyed as it cycles through the environment.",
+          "ar": "يُدمَّر بعض المادة خلال دورانها في البيئة."
+        },
+        "D": {
+          "en": "Matter is constantly cycling through the environment.",
+          "ar": "تستمر المادة بالدوران في البيئة."
+        }
+      },
+      "answer": "C",
+      "explanationEn": "Matter changes form or location during cycles, but it is not destroyed.",
+      "explanationAr": "تتغير صورة المادة أو مكانها أثناء الدورات، لكنها لا تفنى.",
+      "figures": []
+    }
+  ],
+  "written": [
+    {
+      "id": 1,
+      "figures": [
+        "assets/figures/science7/photosynthesis.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe photosynthesis. What are its sites in plants?",
+          "promptAr": "صِف البناء الضوئي وحدد أين يحدث في النبات.",
+          "answerEn": "Plants use light energy to convert carbon dioxide and water into glucose and oxygen. Photosynthesis occurs in chloroplasts, mainly in leaf cells.",
+          "answerAr": "يستخدم النبات ضوء الشمس لتحويل ثاني أكسيد الكربون والماء إلى جلوكوز وأكسجين. تحدث العملية داخل البلاستيدات الخضراء، خصوصًا في خلايا الأوراق.",
+          "source": "الملزمة · سؤال 1 · ص 1"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe cellular respiration, say where it occurs, and relate it to playing in gym class.",
+          "promptAr": "صِف التنفس الخلوي وحدد أين يحدث، واربطه بالنشاط الرياضي.",
+          "answerEn": "Cells transfer energy from glucose to ATP. In aerobic respiration, oxygen is used and carbon dioxide and water are produced. Glycolysis starts in the cytoplasm and later stages occur mainly in mitochondria. During exercise, muscles use more ATP.",
+          "answerAr": "تنقل الخلايا طاقة الجلوكوز إلى ATP. في التنفس الهوائي يُستهلك الأكسجين وينتج ثاني أكسيد الكربون والماء. يبدأ التحلل السكري في السيتوبلازم وتحدث المراحل الهوائية التالية أساسًا في الميتوكوندريا. تحتاج العضلات أثناء التمرين إلى مزيد من ATP.",
+          "source": "الملزمة · سؤال 2 · ص 1"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "figures": [
+        "assets/figures/science7/energy-transfer.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Compare photosynthesis and cellular respiration. Label the energy-transfer model with the inputs and outputs of each process.",
+          "promptAr": "قارن البناء الضوئي بالتنفس الخلوي، وسمِّ مدخلات ومخرجات كل عملية في الرسم.",
+          "answerEn": "Photosynthesis: CO₂ + water + light → glucose + oxygen. Aerobic respiration: glucose + oxygen → CO₂ + water, with energy transferred to ATP. The arrow from chloroplast to mitochondrion carries glucose and oxygen. The return arrow represents carbon dioxide and water.",
+          "answerAr": "يستخدم البناء الضوئي ثاني أكسيد الكربون والماء وطاقة الضوء لإنتاج الجلوكوز والأكسجين. التنفس الهوائي يستهلك الجلوكوز والأكسجين وينتج ثاني أكسيد الكربون والماء وينقل الطاقة إلى ATP. من البلاستيدة إلى الميتوكوندريا: الجلوكوز والأكسجين. في الاتجاه العكسي: ثاني أكسيد الكربون والماء.",
+          "source": "الملزمة · سؤال 3 · ص 1"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe the process of glycolysis.",
+          "promptAr": "صِف عملية التحلل السكري.",
+          "answerEn": "In the cytoplasm, one glucose molecule splits into two pyruvate molecules, yielding a net two ATP and transferring electrons to NADH. This step does not require oxygen.",
+          "answerAr": "في السيتوبلازم ينقسم جزيء جلوكوز إلى جزيئين من البيروفات بصافي جزيئين من ATP، وتُحمَل إلكترونات بواسطة NADH. لا تتطلب هذه المرحلة الأكسجين.",
+          "source": "الملزمة · سؤال 4 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define ecosystem.",
+          "promptAr": "عرّف النظام البيئي.",
+          "answerEn": "An ecosystem consists of living organisms and the nonliving environment with which they interact in an area.",
+          "answerAr": "النظام البيئي هو الكائنات الحية والعوامل غير الحية التي تتفاعل معها في منطقة معينة.",
+          "source": "الملزمة · سؤال 5 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define producers and consumers by their energy source, give an example of each, and explain their relationship to detritivores.",
+          "promptAr": "عرّف المنتجات والمستهلكات حسب مصدر الطاقة، وأعط مثالًا لكل منهما واشرح علاقتها بالكائنات آكلة الفتات.",
+          "answerEn": "Producers such as grasses make food using light energy. Consumers such as rabbits get energy by eating organisms. Detritivores such as earthworms eat dead material or waste from both groups and help recycle nutrients.",
+          "answerAr": "تصنع المنتجات مثل الأعشاب غذاءها باستخدام ضوء الشمس. تحصل المستهلكات مثل الأرانب على الطاقة من تناول الكائنات. تأكل كائنات مثل ديدان الأرض البقايا والفضلات من المجموعتين وتساعد على تدوير المغذيات.",
+          "source": "الملزمة · سؤال 6 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define detritivore, give an example, and explain what would happen without detritivores.",
+          "promptAr": "عرّف الكائن آكل الفتات، وأعط مثالًا، ووضّح ماذا يحدث في غيابه.",
+          "answerEn": "A detritivore gets energy by ingesting dead organic material or waste, as earthworms do. Without detritivores, debris would build up and nutrient recycling would slow. Decomposers such as fungi and bacteria would still break down some material.",
+          "answerAr": "يحصل آكل الفتات مثل دودة الأرض على طاقته من تناول بقايا الكائنات وفضلاتها. في غيابه تتراكم البقايا وتتباطأ إعادة تدوير المغذيات، بينما تظل بعض المحللات كالفطريات والبكتيريا قادرة على تفكيكها.",
+          "source": "الملزمة · سؤال 7 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "figures": [
+        "assets/figures/science7/water-cycle.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe the water cycle. Define evaporation, condensation and precipitation, and label A, B and C.",
+          "promptAr": "صِف دورة الماء. عرّف التبخر والتكاثف والهطول وحدد A وB وC.",
+          "answerEn": "B: evaporation converts liquid water to vapor. C: condensation cools vapor into droplets that form clouds. A: precipitation returns water to Earth as rain, snow, sleet or hail. Runoff and groundwater return water to bodies of water.",
+          "answerAr": "B التبخر: يتحول الماء السائل إلى بخار. C التكاثف: يبرد البخار ويتحول إلى قطرات تكوّن السحب. A الهطول: يعود الماء إلى الأرض مطرًا أو ثلجًا أو بردًا. يعيد الجريان السطحي والمياه الجوفية الماء إلى المسطحات.",
+          "source": "الملزمة · سؤال 8 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "figures": [
+        "assets/figures/science7/oxygen-cycle.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe the oxygen cycle and complete the blanks in the diagram (top left, lower left, right).",
+          "promptAr": "صِف دورة الأكسجين وأكمل فراغات الرسم (أعلى اليسار، أسفل اليسار، اليمين).",
+          "answerEn": "Top left: oxygen. Lower left: photosynthesis. Right: dioxide, completing carbon dioxide. Plants release oxygen during photosynthesis. Organisms use oxygen during aerobic respiration and release carbon dioxide, which plants can use again.",
+          "answerAr": "أعلى اليسار: الأكسجين. أسفل اليسار: البناء الضوئي. اليمين: كلمة dioxide لتكملة ثاني أكسيد الكربون. تطلق النباتات الأكسجين بالبناء الضوئي، وتستخدمه الكائنات في التنفس الهوائي وتطلق ثاني أكسيد الكربون الذي يمكن للنباتات استخدامه مجددًا.",
+          "source": "الملزمة · سؤال 9 · ص 2"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "figures": [
+        "assets/figures/science7/organization.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define and label the levels of organization from one organism to the whole Earth.",
+          "promptAr": "عرّف مستويات التنظيم وسمِّها في الرسم من كائن واحد إلى الأرض كلها.",
+          "answerEn": "Individual: one organism. Population: the same species in one area. Community: interacting populations in an area. Ecosystem: the community plus its nonliving environment. Biosphere: all parts of Earth where life exists.",
+          "answerAr": "الفرد كائن حي واحد. الجماعة أفراد من النوع نفسه في منطقة واحدة. المجتمع جماعات متفاعلة في منطقة. النظام البيئي هو المجتمع وبيئته غير الحية. الغلاف الحيوي جميع أجزاء الأرض التي توجد فيها حياة.",
+          "source": "الملزمة · سؤال 10 · ص 3"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "What are limiting factors? Give examples, including factors that might limit salamanders in a small lake.",
+          "promptAr": "ما العوامل المحدِّدة؟ أعط أمثلة، ومنها عوامل تحد من نمو جماعة السلمندر في بحيرة صغيرة.",
+          "answerEn": "Limiting factors restrict the size or growth of a population. Examples for salamanders include scarce prey, limited shelter or breeding sites, unsuitable water temperature or quality, disease, and predation.",
+          "answerAr": "العوامل المحددة تقلل نمو الجماعة أو حجمها. أمثلة للسلمندر: قلة الفرائس أو المأوى أو أماكن التكاثر، وحرارة الماء أو جودته غير المناسبة، والأمراض والافتراس.",
+          "source": "الملزمة · سؤال 11 · ص 3"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "figures": [
+        "assets/figures/science7/carrying-capacity.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define biotic potential and carrying capacity.",
+          "promptAr": "عرّف القدرة الحيوية والسعة التحملية.",
+          "answerEn": "Biotic potential is the maximum reproductive or population growth rate under ideal conditions. Carrying capacity is the largest population an environment can sustainably support given its resources and conditions.",
+          "answerAr": "القدرة الحيوية هي أقصى معدل تكاثر أو نمو للجماعة في الظروف المثالية. السعة التحملية أكبر حجم للجماعة تستطيع البيئة دعمه باستمرار بما لديها من موارد وظروف.",
+          "source": "الملزمة · سؤال 12 · ص 4"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe predator–prey, cooperative, competitive and symbiotic interactions. Distinguish mutualism, parasitism and commensalism.",
+          "promptAr": "صِف علاقات المفترس والفريسة والتعاون والتنافس والتكافل. ميّز بين تبادل المنفعة والتطفل والتعايش.",
+          "answerEn": "Predation: one organism captures and eats another. Cooperation: organisms act together for a benefit. Competition: they seek the same limited resource. Symbiosis is a close association between species: both benefit in mutualism, one benefits and the other is harmed in parasitism, and one benefits while the other is largely unaffected in commensalism.",
+          "answerAr": "الافتراس: يمسك كائن بآخر ويتغذّى عليه. التعاون: تعمل كائنات معًا لمنفعة. التنافس: تتزاحم على مورد محدود. التكافل علاقة وثيقة بين نوعين؛ في تبادل المنفعة يستفيد الطرفان، وفي التطفل يستفيد أحدهما ويتضرر الآخر، وفي التعايش يستفيد أحدهما ولا يتأثر الآخر تأثرًا ملحوظًا.",
+          "source": "الملزمة · سؤال 13 · ص 5"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Find examples in your book and make your own for each relationship listed in question 13.",
+          "promptAr": "ابحث عن أمثلة لها في كتابك، واقترح مثالًا من عندك لكل علاقة في السؤال 13.",
+          "answerEn": "Possible examples: owl and mouse (predator–prey); wolves hunting together (cooperative); seedlings competing for sunlight (competitive); clownfish and sea anemone (symbiosis and mutualism); tick on a dog (parasitism); barnacles on a whale (commensalism). Match each example to its definition.",
+          "answerAr": "أمثلة ممكنة: البومة والفأر (افتراس)، ذئاب تصطاد معًا (تعاون)، شتلات تتنافس على الضوء (تنافس)، سمكة المهرج وشقائق النعمان (تكافل وتبادل منفعة)، قرادة على كلب (تطفل)، وبرنقيلات على حوت (تعايش).",
+          "source": "الملزمة · سؤال 14 · ص 5"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe aquatic succession. How do aquatic ecosystems change?",
+          "promptAr": "صِف التعاقب المائي. كيف تتغيّر الأنظمة البيئية المائية؟",
+          "answerEn": "Over time, sediment and dead organic matter can accumulate and make a pond shallower. New plants colonize as conditions change. In some settings the pond becomes a marsh or eventually a terrestrial habitat.",
+          "answerAr": "قد تترسب الرواسب وتتراكم المادة العضوية الميتة فتصبح البركة أقل عمقًا. تظهر نباتات جديدة مع تغيّر الظروف، وقد تتحول البركة في بعض الحالات إلى مستنقع ثم موطن بري.",
+          "source": "الملزمة · سؤال 15 · ص 5"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe ecological succession. How do ecosystems change? Compare primary and secondary succession.",
+          "promptAr": "صِف التعاقب البيئي. كيف تتغيّر الأنظمة البيئية؟ قارن التعاقب الأولي والثانوي.",
+          "answerEn": "Succession is gradual change in the species and structure of a community. Primary succession begins on a surface without soil, such as bare rock. Secondary succession follows disturbance where soil remains, such as after many forest fires; it is generally faster.",
+          "answerAr": "التعاقب تغير تدريجي في أنواع المجتمع وبنيته. يبدأ الأولي على سطح بلا تربة مثل الصخور العارية. ويبدأ الثانوي بعد اضطراب تبقى معه التربة مثل كثير من حرائق الغابات، ويكون عادة أسرع.",
+          "source": "الملزمة · سؤال 16 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "What is a climax community?",
+          "promptAr": "ما مجتمع الذروة؟",
+          "answerEn": "A climax community is a mature community that is relatively stable under existing conditions. It still changes and can be altered by disturbances.",
+          "answerAr": "مجتمع الذروة مجتمع ناضج مستقر نسبيًا في الظروف السائدة، لكنه يستمر بالتغيّر وقد يتأثر بالاضطرابات.",
+          "source": "الملزمة · سؤال 17 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define eutrophication. Explain why allowing nitrogen fertilizer to enter local waterways could hurt aquatic species.",
+          "promptAr": "عرّف الإثراء الغذائي، ووضّح لماذا قد يضر السماح بوصول الأسمدة النيتروجينية إلى المجاري المائية بالكائنات المائية.",
+          "answerEn": "Too many nutrients such as nitrogen and phosphorus can cause algal blooms. The algae can shade underwater plants. When algae die, decomposers consume oxygen, so fish and other animals may lose suitable habitat or die.",
+          "answerAr": "تسبب زيادة المغذيات كالنيتروجين والفوسفور ازدهار الطحالب التي قد تحجب الضوء عن النباتات المغمورة. وعند موت الطحالب تستهلك المحللات الأكسجين، فتفقد بعض الكائنات موطنًا مناسبًا أو تموت.",
+          "source": "الملزمة · سؤال 18 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "How do scientists measure biodiversity? Describe practical methods, including how you could help collect local data.",
+          "promptAr": "كيف يقيس العلماء التنوع الحيوي؟ صِف طرقًا عملية وطريقة للمساعدة في جمع بيانات محلية.",
+          "answerEn": "Identify and count species (richness) and count how many individuals belong to each (abundance and evenness). Sample with quadrats or transects, or use repeated observations and camera traps. A local survey can record each species, count, location and date using the same sampling procedure.",
+          "answerAr": "يمكن تحديد الأنواع وعدّها لقياس الغنى، وعدّ أفراد كل نوع لمعرفة الوفرة وتوزيع الأفراد. تُستخدم مربعات العينات أو خطوط المسح أو الرصد المتكرر والكاميرات. في مسح محلي، سجّل النوع والعدد والمكان والتاريخ بطريقة موحّدة.",
+          "source": "الملزمة · سؤال 19 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define biome and list characteristics of desert, grassland, tropical rainforest, temperate rainforest, temperate deciduous forest, taiga and tundra.",
+          "promptAr": "عرّف الإقليم الحيوي واذكر خصائص الصحراء والأراضي العشبية والغابة المطيرة الاستوائية والمعتدلة والغابة النفضية المعتدلة والتايغا والتندرا.",
+          "answerEn": "A biome is a large ecological region with characteristic climate and life. Desert: very low precipitation. Grassland: grasses dominate, with seasonal rain. Tropical rainforest: warm and wet year-round. Temperate rainforest: mild temperatures and heavy precipitation. Temperate deciduous forest: distinct seasons and trees that shed leaves. Taiga: long cold winters with conifers. Tundra: very cold, short growing season, low plants and often permafrost.",
+          "answerAr": "الإقليم الحيوي منطقة بيئية واسعة لها مناخ وكائنات مميزة. الصحراء قليلة الأمطار. الأراضي العشبية تسودها الأعشاب وأمطارها موسمية. الغابة المطيرة الاستوائية حارة ورطبة طوال العام، والمعتدلة أمطارها غزيرة وحرارتها معتدلة. الغابة النفضية المعتدلة لها فصول واضحة وأشجار تسقط أوراقها. التايغا شتاؤها طويل بارد وتكثر فيها الصنوبريات. التندرا شديدة البرودة ونباتاتها قصيرة وكثيرًا ما توجد بها تربة دائمة التجمد.",
+          "source": "الملزمة · سؤال 20 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "figures": [
+        "assets/figures/science7/food-web.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Compare a food chain, a food web and an energy pyramid. Make a food web and show the direction of energy transfer.",
+          "promptAr": "قارن السلسلة الغذائية والشبكة الغذائية وهرم الطاقة، ومثّل شبكة توضّح اتجاه انتقال الطاقة.",
+          "answerEn": "A chain shows one feeding pathway. A web connects multiple pathways. An energy pyramid compares the energy available at trophic levels. Example web: grass → grasshopper → frog → snake; grass → mouse → snake; grass → rabbit → hawk. Arrows run from food to eater.",
+          "answerAr": "السلسلة تمثّل مسار تغذية واحدًا، والشبكة تربط مسارات متعددة، والهرم يقارن الطاقة المتاحة في المستويات الغذائية. مثال: يتغذّى الجراد على العشب والضفدع على الجراد والثعبان على الضفدع والفأر، ويتغذّى الفأر والأرنب على العشب. ارسم السهم من الغذاء إلى الكائن الذي يتغذّى عليه.",
+          "source": "الملزمة · سؤال 21 · ص 6"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define overpopulation, population decrease, extinction, endangered species and threatened species. Predict how drought may affect deer that eat prairie grass.",
+          "promptAr": "عرّف فرط التعداد وتناقص الجماعة والانقراض والأنواع المهددة بالانقراض والمعرّضة للخطر. توقّع أثر الجفاف على أيل يتغذّى على عشب البراري.",
+          "answerEn": "Overpopulation means the population exceeds what the environment can support. Population decrease means numbers fall. Extinction is the loss of all individuals of a species. Endangered means at serious risk of extinction. Threatened means likely to become endangered. Drought reduces available grass, so deer may leave, reproduce less or have higher mortality.",
+          "answerAr": "فرط التعداد يعني تجاوز الجماعة قدرة البيئة على إعالتها. التناقص انخفاض عدد الأفراد، والانقراض اختفاء جميع أفراد النوع. النوع المهدد بالانقراض يواجه خطرًا كبيرًا، والمعرّض للخطر قد يصبح مهددًا به. يقلّل الجفاف العشب المتاح، فقد تهاجر الأيائل أو يقلّ تكاثرها أو ترتفع وفياتها.",
+          "source": "الملزمة · سؤال 22 · ص 7"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "figures": [
+        "assets/figures/science7/forest-fire.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define dynamic equilibrium and what changes it. Compare primary and secondary succession and climax communities. Explain how a pond near cattle and farmland might change.",
+          "promptAr": "عرّف الاتزان الديناميكي وما يغيّره. قارن خصائص التعاقب الأولي والثانوي ومجتمع الذروة، واشرح كيف قد تتغيّر بركة قرب الماشية والأراضي الزراعية.",
+          "answerEn": "Dynamic equilibrium means changes continue while overall conditions remain relatively stable. Fire, drought or nutrient input can disrupt it. Primary succession starts without soil; secondary starts with existing soil; a climax community is relatively stable and mature. In a farm pond runoff can bring sediments and nutrients. Plants may expand as the pond gets shallower, but excess nutrients can lower oxygen and harm fish, frogs and aquatic insects.",
+          "answerAr": "الاتزان الديناميكي يعني استمرار تغيرات مع بقاء الحالة العامة مستقرة نسبيًا. قد يغيّره حريق أو جفاف أو زيادة مغذيات. يبدأ التعاقب الأولي دون تربة والثانوي مع بقاء التربة، ومجتمع الذروة ناضج ومستقر نسبيًا. قد يجلب الجريان من المزرعة الرواسب والمغذيات، فتنتشر النباتات مع ضحالة البركة، وقد تخفض المغذيات الزائدة الأكسجين وتؤثر في الأسماك والضفادع والحشرات المائية.",
+          "source": "الملزمة · سؤال 23 · ص 7"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Define biodiversity and species. Compare genetic, species and ecosystem diversity.",
+          "promptAr": "عرّف التنوع الحيوي والنوع، وقارن بين التنوع الوراثي وتنوع الأنواع وتنوع النظم البيئية.",
+          "answerEn": "Biodiversity is the variety of life. In the usual biological definition, a species is a group whose members can reproduce with one another and produce fertile offspring. Genetic diversity is variation within a species; species diversity considers the variety and relative abundance of species; ecosystem diversity is the variety of ecosystems.",
+          "answerAr": "التنوع الحيوي هو تنوع الحياة. النوع، وفق التعريف الحيوي الشائع، مجموعة تتزاوج أفرادها وتنتج نسلًا قادرًا على التكاثر. التنوع الوراثي اختلافات داخل النوع، وتنوع الأنواع يتناول تنوعها ووفرتها النسبية، وتنوع النظم البيئية هو تعدّد أنواع الأنظمة البيئية.",
+          "source": "الملزمة · سؤال 24 · ص 8"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "figures": [
+        "assets/figures/science7/nitrogen-cycle.png"
+      ],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe the nitrogen cycle and nitrogen fixation. What role do living things, including humans, play?",
+          "promptAr": "صِف دورة النيتروجين وتثبيت النيتروجين. ما دور الكائنات الحية، ومنها الإنسان؟",
+          "answerEn": "Fixing bacteria convert atmospheric nitrogen to ammonia or ammonium. Other bacteria convert ammonium into nitrites and nitrates. Plants absorb usable nitrogen, animals obtain it in food, and decomposers return it from remains and waste. Denitrifying bacteria return nitrogen gas to the atmosphere. People obtain nitrogen in proteins and return some in waste.",
+          "answerAr": "تحوّل بكتيريا التثبيت نيتروجين الهواء إلى أمونيا أو أمونيوم. وتحوّل بكتيريا أخرى الأمونيوم إلى نتريت ونترات. تمتص النباتات النيتروجين المتاح، وتحصل عليه الحيوانات من الغذاء، وتعيده المحللات من البقايا والفضلات. تعيده بكتيريا نزع النيتروجين إلى الهواء، ويحصل الإنسان عليه من البروتينات ويعيد جزءًا منه في الفضلات.",
+          "source": "الملزمة · سؤال 25 · ص 8"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "Describe the carbon cycle. Explain how you participate in the carbon and oxygen cycles.",
+          "promptAr": "صِف دورة الكربون واشرح كيف تشارك في دورتي الكربون والأكسجين.",
+          "answerEn": "Photosynthesis removes CO₂ from the air and builds organic molecules. Carbon moves through food webs and is released by respiration, decomposition and combustion. Oceans and rocks can store carbon. You get carbon in food, breathe in oxygen and exhale CO₂ from respiration.",
+          "answerAr": "يسحب البناء الضوئي ثاني أكسيد الكربون من الجو لبناء مواد عضوية. ينتقل الكربون خلال الشبكات الغذائية ويعود بالتنفس والتحلل والاحتراق، ويمكن أن تخزنه المحيطات والصخور. تحصل على الكربون من الغذاء، وتستنشق الأكسجين وتزفر ثاني أكسيد الكربون الناتج عن التنفس.",
+          "source": "الملزمة · سؤال 26 · ص 9"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "figures": [],
+      "parts": [
+        {
+          "label": "",
+          "promptEn": "List reasons why populations decrease or increase.",
+          "promptAr": "اذكر أسباب تناقص الجماعات الحيوية أو تزايدها.",
+          "answerEn": "A population increases when births plus immigration exceed deaths plus emigration. It decreases when the reverse is true. Food, habitat, disease, predation and climate affect these rates.",
+          "answerAr": "تزداد الجماعة إذا تجاوز مجموع المواليد والوافدين مجموع الوفيات والمغادرين، وتتناقص في الحالة العكسية. تؤثر الموارد والموطن والأمراض والافتراس والمناخ على هذه المعدلات.",
+          "source": "الملزمة · سؤال 27 · ص 9"
+        }
+      ]
+    }
+  ]
+}
