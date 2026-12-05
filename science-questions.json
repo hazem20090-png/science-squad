@@ -212,8 +212,8 @@
         }
       },
       "figures": "assets/figures/9g/q7.png",
-      "explanationEn": "Photosynthesis moves carbon from atmospheric CO₂ into living producers.",
-      "explanationAr": "ينقل البناء الضوئي الكربون من ثاني أكسيد الكربون الموجود في الهواء إلى الكائنات المنتجة."
+      "explanationEn": "Through photosynthesis, producers take up atmospheric CO₂ and incorporate its carbon into the biotic components of the ecosystem.",
+      "explanationAr": "ينقل البناء الضوئي الكربون من ثاني أكسيد الكربون في الغلاف الجوي إلى المكونات الحيوية، إذ تستخدمه الكائنات المنتجة لتكوين الكربوهيدرات."
     },
     {
       "id": 8,
@@ -268,12 +268,12 @@
         },
         "D": {
           "en": "invasive species",
-          "ar": "الأنواع الدخيلة"
+          "ar": "الأنواع الغازية"
         }
       },
       "figures": "assets/figures/9g/q9.png",
       "explanationEn": "Several different species share the watering hole. This illustrates species diversity.",
-      "explanationAr": "تعيش أنواع مختلفة من الحيوانات في هذا الموطن وتستخدم مورد الماء نفسه؛ وهذا يدل على تنوع الأنواع."
+      "explanationAr": "تستخدم أنواع مختلفة من الحيوانات مورد الماء نفسه، وهذا مثال على تنوع الأنواع (species diversity)."
     },
     {
       "id": 10,
@@ -324,7 +324,7 @@
         },
         "C": {
           "en": "the species will become invasive",
-          "ar": "يصبح النوع دخيلًا"
+          "ar": "يصبح النوع غازيًا"
         },
         "D": {
           "en": "the habitat will be destroyed",
@@ -354,7 +354,7 @@
         },
         "C": {
           "en": "invasive species",
-          "ar": "الأنواع الدخيلة"
+          "ar": "الأنواع الغازية"
         },
         "D": {
           "en": "only the largest species",
@@ -549,7 +549,7 @@
       "id": 19,
       "answer": "D",
       "promptEn": "Invasive species are species that:",
-      "promptAr": "أي وصف ينطبق على الأنواع الدخيلة؟",
+      "promptAr": "أي وصف ينطبق على الأنواع الغازية؟",
       "objectiveEn": "Q10  Conclude that disruptions to any physical or biological component of an ecosystem can lead to shifts in some or all of its populations",
       "objectiveAr": "استنتاج أن اضطراب أي مكون فيزيائي أو حيوي في النظام البيئي قد يؤدي إلى تغيرات في بعض جماعاته الحيوية أو جميعها.",
       "source": "MCQ p.11 Q51",
@@ -572,14 +572,14 @@
         }
       },
       "figures": "assets/figures/9g/q19.png",
-      "explanationEn": "An invasive species significantly disrupts the habitat it enters. Fire ants are the source example.",
-      "explanationAr": "تُحدث الأنواع الدخيلة تغيرًا كبيرًا في الموطن الجديد أو تُخل بتوازنه. ومن أمثلتها النمل الناري."
+      "explanationEn": "Invasive species are introduced species that significantly modify or disrupt their new habitat. Fire ants are one example.",
+      "explanationAr": "النوع الغازي (invasive species) نوع أُدخل إلى موطن جديد ثم غيّره بصورة كبيرة أو أحدث اضطرابًا فيه. النمل الناري مثال على ذلك."
     },
     {
       "id": 20,
       "answer": "B",
       "promptEn": "Invasive species often reproduce in large numbers because of:",
-      "promptAr": "لماذا تتكاثر الأنواع الدخيلة غالبًا بأعداد كبيرة في موطنها الجديد؟",
+      "promptAr": "لماذا تتكاثر الأنواع الغازية غالبًا بأعداد كبيرة في موطنها الجديد؟",
       "objectiveEn": "Q10  Conclude that disruptions to any physical or biological component of an ecosystem can lead to shifts in some or all of its populations",
       "objectiveAr": "استنتاج أن اضطراب أي مكون فيزيائي أو حيوي في النظام البيئي قد يؤدي إلى تغيرات في بعض جماعاته الحيوية أو جميعها.",
       "source": "MCQ p.11 Q52",
@@ -632,7 +632,7 @@
         }
       },
       "figures": null,
-      "explanationEn": "An intact community with many plant and animal species generally maintains more ecological functions.",
+      "explanationEn": "High biodiversity can help an ecosystem maintain its functions and stability. Among the choices, the forest has many plant and animal species.",
       "explanationAr": "تضم الغابة أنواعًا كثيرة من النباتات والحيوانات، مما يساعد على استمرار وظائف النظام البيئي."
     },
     {
@@ -668,8 +668,8 @@
     {
       "id": 23,
       "answer": "B",
-      "promptEn": "About how long does it take an area to recover from a landslide?",
-      "promptAr": "ما الزمن التقريبي اللازم لتعافي منطقة تعرضت لانهيار أرضي؟",
+      "promptEn": "According to the graph, about how long does it take an area to recover from a landslide?",
+      "promptAr": "وفقًا للرسم البياني، ما الزمن التقريبي لتعافي منطقة تعرضت لانهيار أرضي؟",
       "objectiveEn": "Q12  Explain that ecosystems are dynamic in nature and that their characteristics can vary over time",
       "objectiveAr": "تفسير أن الأنظمة البيئية ديناميكية بطبيعتها وأن خصائصها قد تتغير مع الزمن.",
       "source": "Exam Blueprint p.32 Q12.1",
@@ -698,8 +698,8 @@
     {
       "id": 24,
       "answer": "C",
-      "promptEn": "Which disaster needs the longest recovery time?",
-      "promptAr": "أي الكوارث الآتية يستغرق التعافي منها أطول وقت؟",
+      "promptEn": "According to the graph, which disaster has the longest recovery time?",
+      "promptAr": "وفقًا للرسم البياني، أي الكوارث الآتية يستغرق التعافي منها أطول وقت؟",
       "objectiveEn": "Q12  Explain that ecosystems are dynamic in nature and that their characteristics can vary over time",
       "objectiveAr": "تفسير أن الأنظمة البيئية ديناميكية بطبيعتها وأن خصائصها قد تتغير مع الزمن.",
       "source": "Exam Blueprint p.32 Q12.2",
@@ -748,7 +748,7 @@
         },
         "D": {
           "en": "Introduce an invasive tree species",
-          "ar": "إدخال نوع من الأشجار الدخيلة"
+          "ar": "إدخال نوع غازٍ من الأشجار"
         }
       },
       "figures": null,
@@ -1058,8 +1058,8 @@
     {
       "id": 36,
       "answer": "B",
-      "promptEn": "According to Figure 12, the boiling point of water on the Kelvin scale is:",
-      "promptAr": "وفقًا للشكل ١٢، ما درجة غليان الماء على مقياس كلفن؟",
+      "promptEn": "According to Figure 12, what is the boiling point of water to the nearest kelvin?",
+      "promptAr": "وفقًا للشكل ١٢، ما درجة غليان الماء لأقرب كلفن؟",
       "objectiveEn": "Q18  Explain the scientific tools and techniques used to conduct accurate measurements",
       "objectiveAr": "شرح الأدوات والتقنيات العلمية المستخدمة لإجراء قياسات دقيقة.",
       "source": "MCQ p.20 Q96",
@@ -1082,8 +1082,8 @@
         }
       },
       "figures": "assets/figures/9g/q36.png",
-      "explanationEn": "The figure aligns the boiling point at 100 °C, 212 °F and 373 K.",
-      "explanationAr": "يوضح الشكل أن الماء يغلي عند ١٠٠ درجة مئوية، وهي تعادل ٢١٢ درجة فهرنهايت و٣٧٣ كلفن."
+      "explanationEn": "Figure 12 shows 100.00 °C, 212.00 °F and 373.15 K for the boiling point of water. Rounded to the nearest kelvin, that is 373 K.",
+      "explanationAr": "يوضح الشكل أن ١٠٠ درجة مئوية تقابل ٢١٢ درجة فهرنهايت و٣٧٣٫١٥ كلفن. بالتقريب لأقرب كلفن، الإجابة ٣٧٣ كلفن."
     },
     {
       "id": 37,
@@ -1216,8 +1216,8 @@
           "label": "A",
           "promptEn": "A. Identify two biotic factors and two abiotic factors that affect the deer in Figure A.",
           "promptAr": "انظر إلى الغزال في الشكل (A). حدد عاملين حيويين وعاملين غير حيويين يؤثران فيه.",
-          "answerEn": "Biotic: plants and other animals. Abiotic: water and rocks, soil or sunlight. Accept any two suitable examples of each.",
-          "answerAr": "العوامل الحيوية: النباتات والحيوانات الأخرى.\nالعوامل غير الحيوية: الماء والصخور. وتُقبل أيضًا التربة أو ضوء الشمس.",
+          "answerEn": "Biotic factors: plants and other animals, such as fish or frogs. Abiotic factors: air temperature and minerals in the rocks. Sunlight and water are also valid examples.",
+          "answerAr": "العوامل الحيوية (biotic): النباتات وحيوانات أخرى كالأسماك أو الضفادع.\nالعوامل غير الحيوية (abiotic): درجة حرارة الهواء والمعادن في الصخور. الماء وضوء الشمس مثالان صحيحان أيضًا.",
           "source": "Summary and Exam p.50 Q21(a)",
           "figures": "assets/figures/9g/w1a.png"
         },
@@ -1225,17 +1225,17 @@
           "label": "B",
           "promptEn": "B. Compare and contrast biotic and abiotic factors. Give one similarity and two differences.",
           "promptAr": "قارن بين العوامل الحيوية وغير الحيوية. اذكر وجه شبه واحدًا ووجهين للاختلاف.",
-          "answerEn": "Similarity: both influence organisms and ecosystem conditions. Differences: biotic factors are living organisms and carry out life processes. Abiotic factors are non-living physical or chemical conditions.",
-          "answerAr": "وجه الشبه: تؤثر جميعها في الكائنات الحية والنظام البيئي.\nالاختلاف: العوامل الحيوية كائنات حية تقوم بعمليات الحياة، أما العوامل غير الحيوية فهي مكونات أو ظروف غير حية لا تقوم بهذه العمليات.",
+          "answerEn": "Similarity: both affect organisms in an ecosystem. Biotic factors are living components, such as predators and competitors, and can affect organisms through feeding and competition. Abiotic factors are nonliving components, such as temperature and sunlight, and affect organisms through physical or chemical conditions.",
+          "answerAr": "وجه الشبه: يؤثر النوعان في الكائنات الحية داخل النظام البيئي.\nالعوامل الحيوية (biotic) مكوّنات حية، مثل المفترسات والكائنات المنافسة، وتؤثّر بالتغذي أو التنافس. العوامل غير الحيوية (abiotic) مكوّنات غير حية، مثل درجة الحرارة وضوء الشمس، وتؤثّر بالظروف الفيزيائية أو الكيميائية.",
           "source": "Summary and Exam p.50 Q21(b)",
           "figures": "assets/figures/9g/w1b.png"
         },
         {
           "label": "C",
-          "promptEn": "C. Identify the living and non-living parts of the carbon cycle, and explain the role of plants in this cycle.",
-          "promptAr": "حدد المكونات الحية وغير الحية في دورة الكربون، ثم وضّح دور النباتات في هذه الدورة.",
-          "answerEn": "Living parts include plants, consumers and decomposers. Non-living parts include atmospheric or dissolved CO₂, water, soil, rocks and fossil fuels. Plants absorb CO₂ during photosynthesis to make organic food, and return CO₂ to the environment through respiration.",
-          "answerAr": "المكونات الحية: النباتات والمستهلكات والمحللات.\nالمكونات غير الحية: ثاني أكسيد الكربون في الهواء والماء، والتربة والصخور والوقود الأحفوري.\nتمتص النباتات ثاني أكسيد الكربون خلال البناء الضوئي لصنع الغذاء، وتعيده إلى البيئة بالتنفس.",
+          "promptEn": "C. Identify the biotic and abiotic components of the carbon cycle, and explain the role of plants in this cycle.",
+          "promptAr": "حدّد المكونات الحيوية (biotic) وغير الحيوية (abiotic) في دورة الكربون، ثم وضّح دور النباتات فيها.",
+          "answerEn": "Biotic components include producers (plants and algae), consumers and decomposers. Abiotic components include carbon dioxide in the atmosphere and carbon stored in water, rocks and fossil fuels. Plants take up CO₂ during photosynthesis and use its carbon to make carbohydrates. They release CO₂ during cellular respiration.",
+          "answerAr": "المكونات الحيوية (biotic): المنتجات كالنباتات والطحالب، والمستهلكات والمحللات.\nالمكونات غير الحيوية (abiotic): ثاني أكسيد الكربون في الغلاف الجوي، والكربون في الماء والصخور والوقود الأحفوري.\nتمتص النباتات ثاني أكسيد الكربون أثناء البناء الضوئي وتستخدم الكربون في تكوين الكربوهيدرات، وتطلق ثاني أكسيد الكربون بالتنفس الخلوي.",
           "source": "Summary and Exam p.51 (carbon cycle)",
           "figures": "assets/figures/9g/w1c.png"
         },
@@ -1277,8 +1277,8 @@
           "label": "C",
           "promptEn": "C. Compare and contrast a sustainable aquatic ecosystem with the unsustainable pond in Figure C. Name the human activities that cause this problem.",
           "promptAr": "قارن نظامًا بيئيًا مائيًا مستدامًا بالبركة غير المستدامة في الشكل (C). ما الأنشطة البشرية التي تسبب هذه المشكلة؟",
-          "answerEn": "Both contain living organisms and water. A sustainable system maintains sufficient oxygen and balanced populations. Excess nutrients from fertilizer runoff or sewage can cause algal blooms. Decomposition then lowers oxygen, harming fish and other organisms.",
-          "answerAr": "يحتوي كلاهما على الماء وكائنات حية. ويحافظ النظام المستدام على أكسجين كافٍ وجماعات متوازنة.\nقد تصل الأسمدة ومياه الصرف إلى البركة فتزيد المغذيات ونمو الطحالب. ثم يستهلك التحلل الأكسجين، فتتضرر الأسماك.",
+          "answerEn": "Both contain biotic components, such as fish and algae, and abiotic components, such as water and dissolved oxygen. A sustainable aquatic ecosystem maintains sufficient dissolved oxygen. Excess nutrients from fertilizer runoff or sewage can cause eutrophication. Decomposition of excess algae consumes dissolved oxygen and harms aquatic organisms.",
+          "answerAr": "في كليهما مكوّنات حيوية مثل الأسماك والطحالب، ومكوّنات غير حيوية مثل الماء والأكسجين المذاب. يحافظ النظام المستدام على مستوى كافٍ من الأكسجين المذاب.\nقد يسبّب جريان الأسمدة أو وصول مياه الصرف الإثراء الغذائي (eutrophication). وعند تحلّل الطحالب الزائدة يُستهلك الأكسجين المذاب فتتضرّر الكائنات المائية.",
           "source": "Summary and Exam p.51 Q21(f)",
           "figures": "assets/figures/9g/w2c.png"
         }
@@ -1302,8 +1302,8 @@
           "label": "B",
           "promptEn": "B. Create a simple food web from your community that includes at least two producers, three consumers and one decomposer. Use it to identify each organism’s role.",
           "promptAr": "أنشئ شبكة غذائية من بيئتك المحلية تضم منتجَين على الأقل، وثلاثة مستهلكات، ومحللًا واحدًا. حدد دور كل كائن فيها.",
-          "answerEn": "One valid example: grass and seed plants are producers. Grasshoppers, mice and birds are consumers. Fungi are decomposers. Arrows run from food to its consumer. Accept a locally appropriate web with the required roles and correct links.",
-          "answerAr": "مثال: الأعشاب والنباتات البذرية منتجات؛ والجنادب والفئران والطيور مستهلكات؛ والفطريات محللات.\nتتجه الأسهم من الغذاء إلى الكائن الذي يتناوله. وتُقبل شبكة محلية صحيحة تحقق الأدوار المطلوبة.",
+          "answerEn": "Example food web: grass → grasshopper → bird; a seed-producing shrub → mouse; seeds from the shrub → bird. Grass and the shrub are producers. The grasshopper, mouse and bird are consumers. Fungi decompose dead organic matter from both pathways. Arrows in the feeding paths point from food to the consumer.",
+          "answerAr": "مثال: يتغذّى الجندب على العشب، ويتغذّى الطائر على الجندب وبذور الشجيرة، ويتغذّى الفأر على بذورها أيضًا. العشب والشجيرة منتجان، والجندب والطائر والفأر مستهلكات. تحلّل الفطريات بقايا الكائنات في المسارين.\nفي مسارات التغذية، يتجه السهم من الغذاء إلى الكائن الذي يتناوله.",
           "source": "Summary and Exam p.53 Q22(c)",
           "figures": "assets/figures/9g/w3b.png"
         },
@@ -1380,7 +1380,7 @@
           "promptEn": "C. Explain three ways in which human (anthropogenic) changes threaten biodiversity.",
           "promptAr": "اشرح ثلاث طرق تهدد بها الأنشطة البشرية التنوع الحيوي.",
           "answerEn": "Habitat destruction removes resources and breeding sites. Pollution can poison organisms or alter oxygen and nutrient balance. Introducing invasive species can increase predation or competition and reduce native populations. Other well-explained source examples are acceptable.",
-          "answerAr": "تدمير الموطن يزيل الموارد ومواقع التكاثر.\nالتلوث قد يسمم الكائنات أو يغير توازن الأكسجين والمغذيات.\nإدخال الأنواع الدخيلة قد يزيد الافتراس والتنافس، فتقل أعداد الأنواع الأصلية.",
+          "answerAr": "تدمير الموطن يزيل الموارد ومواقع التكاثر.\nالتلوث قد يسمم الكائنات أو يغير توازن الأكسجين والمغذيات.\nإدخال الأنواع الغازية قد يزيد الافتراس والتنافس، فتقل أعداد الأنواع الأصلية.",
           "source": "Summary and Exam p.56 Q23(d)",
           "figures": "assets/figures/9g/w5c.png"
         }
@@ -1405,7 +1405,7 @@
           "promptEn": "B. Choose one factor that threatens biodiversity and suggest one way biodiversity can be preserved in a real-life scenario.",
           "promptAr": "اختر عاملًا يهدد التنوع الحيوي في موقف واقعي، ثم اقترح وسيلة مناسبة للحفاظ عليه.",
           "answerEn": "For habitat fragmentation, protect large patches and connect them using appropriate wildlife corridors or crossings. For invasive species, prevent introductions and use carefully monitored control. Accept one justified threat–solution pair.",
-          "answerAr": "عند تجزئة الموطن، يمكن حماية المساحات الكبيرة وربطها بممرات للحياة البرية.\nولمواجهة الأنواع الدخيلة، يُمنع إدخالها وتُراقب وسائل مكافحتها. وتُقبل أمثلة أخرى تربط التهديد بحل مناسب.",
+          "answerAr": "عند تجزئة الموطن، يمكن حماية المساحات الكبيرة وربطها بممرات للحياة البرية.\nولمواجهة الأنواع الغازية، يُمنع إدخالها وتُراقب وسائل مكافحتها. وتُقبل أمثلة أخرى تربط التهديد بحل مناسب.",
           "source": "Summary and Exam p.56 Q23(e)",
           "figures": "assets/figures/9g/w6b.png"
         },
