@@ -4,15 +4,16 @@ const science10Home=science10Root.innerHTML;
 const science10English=science10Root.dataset.curriculum==='en';
 const science10Physics=science10Root.dataset.subject==='physics';
 const science7Practice=science10Root.dataset.grade==='7';
-const science10Storage=science7Practice?'science-squad-7g-science':science10Physics?'science-squad-12a-physics':science10English?'science-squad-10g-science-en':'science-squad-10g-science';
-const science10Grade=science7Practice?'علوم الصف السابع عام':science10Physics?'الفيزياء · الثاني عشر متقدم':'علوم الصف العاشر عام'+(science10English?' (المنهاج الإنجليزي)':'');
-const science10HomeLabel=science7Practice?'صفحة السابع':science10Physics?'صفحة الفيزياء':'صفحة العاشر';
+const science8Practice=science10Root.dataset.grade==='8';
+const science10Storage=science8Practice?'science-squad-8g-science':science7Practice?'science-squad-7g-science':science10Physics?'science-squad-12a-physics':science10English?'science-squad-10g-science-en':'science-squad-10g-science';
+const science10Grade=science8Practice?'علوم الصف الثامن عام':science7Practice?'علوم الصف السابع عام':science10Physics?'الفيزياء · الثاني عشر متقدم':'علوم الصف العاشر عام'+(science10English?' (المنهاج الإنجليزي)':'');
+const science10HomeLabel=science8Practice?'صفحة الثامن':science7Practice?'صفحة السابع':science10Physics?'صفحة الفيزياء':'صفحة العاشر';
 const safe10=(value='')=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#039;'}[c]));
 const list10=value=>Array.isArray(value)?value:(value?[value]:[]);
 
 
-fetch(science7Practice?'science7-questions.json?v=20261205-1':science10Physics?'physics12-questions.json?v=20261205-1':science10English?'science10-en-questions.json?v=20261204-1':'science10-questions.json?v=20261203-1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('science10 data');return response.json()}).then(data=>{
-  const expected=science7Practice?[11,27,27]:science10Physics?[64,12,36]:science10English?[50,4,12]:[50,15,45];
+fetch(science8Practice?'science8-questions.json?v=20261205-1':science7Practice?'science7-questions.json?v=20261205-1':science10Physics?'physics12-questions.json?v=20261205-1':science10English?'science10-en-questions.json?v=20261204-1':'science10-questions.json?v=20261203-1',{cache:'no-store'}).then(response=>{if(!response.ok)throw new Error('science10 data');return response.json()}).then(data=>{
+  const expected=science8Practice?[80,8,32]:science7Practice?[11,27,27]:science10Physics?[64,12,36]:science10English?[50,4,12]:[50,15,45];
   if(data.mcq?.length!==expected[0]||data.written?.length!==expected[1]||
     data.written.reduce((sum,group)=>sum+group.parts.length,0)!==expected[2]||
     (science10Physics&&data.book?.length!==23))throw new Error('invalid practice data');

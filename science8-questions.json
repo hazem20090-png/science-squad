@@ -1,0 +1,2744 @@
+{
+  "mcq": [
+    {
+      "id": 1,
+      "promptEn": "What is a reference point?",
+      "promptAr": "ما المقصود بنقطة المرجع؟",
+      "source": "Q1 · Book U2 p. 11 · Slide 5",
+      "objectiveAr": "يفهم كيف يُحدَّد موقع جسم باستخدام نقطة مرجع.",
+      "options": {
+        "A": {
+          "en": "The starting point chosen to describe an object’s position",
+          "ar": "نقطة البداية المختارة لوصف موقع الجسم"
+        },
+        "B": {
+          "en": "The distance travelled in a given time",
+          "ar": "المسافة المقطوعة في زمن معيّن"
+        },
+        "C": {
+          "en": "A push or a pull on an object",
+          "ar": "قوة دفع أو سحب تؤثر في جسم"
+        },
+        "D": {
+          "en": "The fastest point along a path",
+          "ar": "أسرع نقطة على المسار"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "No reference point → no position",
+      "explanationAr": "بدون نقطة مرجع لا يمكن تحديد الموقع"
+    },
+    {
+      "id": 2,
+      "promptEn": "To determine an object’s location, you need a ______.",
+      "promptAr": "لتحديد موقع جسم، تحتاج إلى ______.",
+      "source": "Q1 · Book U2 p. 11 · Slide 5",
+      "objectiveAr": "يفهم كيف يُحدَّد موقع جسم باستخدام نقطة مرجع.",
+      "options": {
+        "A": {
+          "en": "net force",
+          "ar": "قوة محصلة"
+        },
+        "B": {
+          "en": "reference point",
+          "ar": "نقطة مرجع"
+        },
+        "C": {
+          "en": "time interval",
+          "ar": "فترة زمنية"
+        },
+        "D": {
+          "en": "kinetic energy",
+          "ar": "طاقة حركية"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "No reference point → no position",
+      "explanationAr": "بدون نقطة مرجع لا يمكن تحديد الموقع"
+    },
+    {
+      "id": 3,
+      "promptEn": "Hamad is riding his bicycle. Relative to the bicycle, Hamad is ______.",
+      "promptAr": "يركب حمد درّاجته. بالنسبة للدراجة، يكون حمد ______.",
+      "source": "Q1 · Book U2 p. 11 · Slide 6",
+      "objectiveAr": "يفهم كيف يُحدَّد موقع جسم باستخدام نقطة مرجع.",
+      "options": {
+        "A": {
+          "en": "moving east",
+          "ar": "متحركاً نحو الشرق"
+        },
+        "B": {
+          "en": "at rest",
+          "ar": "في حالة سكون"
+        },
+        "C": {
+          "en": "moving south",
+          "ar": "متحركاً نحو الجنوب"
+        },
+        "D": {
+          "en": "cannot be determined",
+          "ar": "لا يمكن تحديد ذلك"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image4.png"
+      ],
+      "explanationEn": "No reference point → no position",
+      "explanationAr": "بدون نقطة مرجع لا يمكن تحديد الموقع"
+    },
+    {
+      "id": 4,
+      "promptEn": "A passenger sits in a bus moving along a highway. Which statement is correct?",
+      "promptAr": "يجلس راكب في حافلة تسير على طريق سريع. أيّ العبارات صحيحة؟",
+      "source": "Q1 · Book U2 p. 11 · Slide 6",
+      "objectiveAr": "يفهم كيف يُحدَّد موقع جسم باستخدام نقطة مرجع.",
+      "options": {
+        "A": {
+          "en": "At rest relative to the driver, moving relative to a roadside tree",
+          "ar": "ساكن بالنسبة للسائق، ومتحرك بالنسبة لشجرة على الطريق"
+        },
+        "B": {
+          "en": "Moving relative to the driver, at rest relative to the tree",
+          "ar": "متحرك بالنسبة للسائق، وساكن بالنسبة للشجرة"
+        },
+        "C": {
+          "en": "At rest relative to every object he can see",
+          "ar": "ساكن بالنسبة لكل الأجسام التي يراها"
+        },
+        "D": {
+          "en": "His position cannot be described",
+          "ar": "لا يمكن وصف موقعه"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "No reference point → no position",
+      "explanationAr": "بدون نقطة مرجع لا يمكن تحديد الموقع"
+    },
+    {
+      "id": 5,
+      "promptEn": "Which is the LEAST useful reference point for describing the location of the parked car?",
+      "promptAr": "أيّ مما يلي هو الأقل فائدة كنقطة مرجع لوصف موقع السيارة المتوقفة؟",
+      "source": "Q2 · Book U2 p. 11, 18 · Slide 8",
+      "objectiveAr": "يحدّد نقاط مرجع مناسبة لوصف موقع جسم.",
+      "options": {
+        "A": {
+          "en": "the tree",
+          "ar": "الشجرة"
+        },
+        "B": {
+          "en": "the store",
+          "ar": "المتجر"
+        },
+        "C": {
+          "en": "the streetlamp",
+          "ar": "عمود الإنارة"
+        },
+        "D": {
+          "en": "the bird",
+          "ar": "الطائر"
+        }
+      },
+      "answer": "D",
+      "figures": [
+        "assets/figures/science8/image6.png"
+      ],
+      "explanationEn": "10 m from A = 40 m from B → same place",
+      "explanationAr": "10 m من A = 40 m من B ← المكان نفسه"
+    },
+    {
+      "id": 6,
+      "promptEn": "Which object is the MOST suitable reference point?",
+      "promptAr": "أيّ الأجسام التالية هو الأنسب كنقطة مرجع؟",
+      "source": "Q2 · Book U2 p. 11, 18 · Slide 8",
+      "objectiveAr": "يحدّد نقاط مرجع مناسبة لوصف موقع جسم.",
+      "options": {
+        "A": {
+          "en": "a flying bird",
+          "ar": "طائر يطير"
+        },
+        "B": {
+          "en": "a moving car",
+          "ar": "سيارة متحركة"
+        },
+        "C": {
+          "en": "a tall building",
+          "ar": "مبنى مرتفع"
+        },
+        "D": {
+          "en": "a rolling ball",
+          "ar": "كرة متدحرجة"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "10 m from A = 40 m from B → same place",
+      "explanationAr": "10 m من A = 40 m من B ← المكان نفسه"
+    },
+    {
+      "id": 7,
+      "promptEn": "A player is 10 m from the goal (A), or 40 m from point B. Did the player move?",
+      "promptAr": "لاعب يبعد 10 m عن المرمى (A)، أو 40 m عن النقطة B. هل تحرّك اللاعب؟",
+      "source": "Q2 · Book U2 p. 11, 18 · Slide 9",
+      "objectiveAr": "يحدّد نقاط مرجع مناسبة لوصف موقع جسم.",
+      "options": {
+        "A": {
+          "en": "Yes – he walked 30 m",
+          "ar": "نعم – مشى 30 m"
+        },
+        "B": {
+          "en": "No – only the description changed because the reference point changed",
+          "ar": "لا – تغيّر الوصف فقط لأن نقطة المرجع تغيّرت"
+        },
+        "C": {
+          "en": "Yes – the goal moved",
+          "ar": "نعم – المرمى تحرّك"
+        },
+        "D": {
+          "en": "No – because 10 m equals 40 m",
+          "ar": "لا – لأن 10 m تساوي 40 m"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image5.png"
+      ],
+      "explanationEn": "10 m from A = 40 m from B → same place",
+      "explanationAr": "10 m من A = 40 m من B ← المكان نفسه"
+    },
+    {
+      "id": 8,
+      "promptEn": "Using the water fountain (F) as reference point, where is Hamad at the bench (B)?",
+      "promptAr": "باستخدام النافورة (F) كنقطة مرجع، أين يقع حمد عند المقعد (B)؟",
+      "source": "Q2 · Book U2 p. 11, 18 · Slide 9",
+      "objectiveAr": "يحدّد نقاط مرجع مناسبة لوصف موقع جسم.",
+      "options": {
+        "A": {
+          "en": "20 m south",
+          "ar": "20 m جنوباً"
+        },
+        "B": {
+          "en": "50 m east",
+          "ar": "50 m شرقاً"
+        },
+        "C": {
+          "en": "20 m north",
+          "ar": "20 m شمالاً"
+        },
+        "D": {
+          "en": "70 m southeast",
+          "ar": "70 m جنوب شرق"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image4.png"
+      ],
+      "explanationEn": "10 m from A = 40 m from B → same place",
+      "explanationAr": "10 m من A = 40 m من B ← المكان نفسه"
+    },
+    {
+      "id": 9,
+      "promptEn": "Speed is ______.",
+      "promptAr": "السرعة هي ______.",
+      "source": "Q3 · Book U2 p. 22 · Slide 11",
+      "objectiveAr": "يتذكّر تعريف السرعة.",
+      "options": {
+        "A": {
+          "en": "a push or a pull on an object",
+          "ar": "قوة دفع أو سحب"
+        },
+        "B": {
+          "en": "the distance an object travels in a given amount of time",
+          "ar": "المسافة التي يقطعها الجسم في زمن معيّن"
+        },
+        "C": {
+          "en": "the amount of matter in an object",
+          "ar": "كمية المادة في الجسم"
+        },
+        "D": {
+          "en": "the distance and direction from a reference point",
+          "ar": "المسافة والاتجاه من نقطة مرجع"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "s = d ÷ t",
+      "explanationAr": "السرعة = المسافة ÷ الزمن"
+    },
+    {
+      "id": 10,
+      "promptEn": "Which formula calculates speed (s) for a distance (d) in a time (t)?",
+      "promptAr": "أيّ قانون يُستخدم لحساب السرعة (s) لمسافة (d) في زمن (t)؟",
+      "source": "Q3 · Book U2 p. 22 · Slide 11",
+      "objectiveAr": "يتذكّر تعريف السرعة.",
+      "options": {
+        "A": {
+          "en": "s = d ÷ t",
+          "ar": "s = d ÷ t"
+        },
+        "B": {
+          "en": "s = t ÷ d",
+          "ar": "s = t ÷ d"
+        },
+        "C": {
+          "en": "s = d × t",
+          "ar": "s = d × t"
+        },
+        "D": {
+          "en": "s = d + t",
+          "ar": "s = d + t"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "s = d ÷ t",
+      "explanationAr": "السرعة = المسافة ÷ الزمن"
+    },
+    {
+      "id": 11,
+      "promptEn": "What is the SI unit of speed?",
+      "promptAr": "ما وحدة السرعة في النظام الدولي؟",
+      "source": "Q3 · Book U2 p. 22 · Slide 12",
+      "objectiveAr": "يتذكّر تعريف السرعة.",
+      "options": {
+        "A": {
+          "en": "N",
+          "ar": "N"
+        },
+        "B": {
+          "en": "kg",
+          "ar": "kg"
+        },
+        "C": {
+          "en": "m/s",
+          "ar": "m/s"
+        },
+        "D": {
+          "en": "m/s²",
+          "ar": "m/s²"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "s = d ÷ t",
+      "explanationAr": "السرعة = المسافة ÷ الزمن"
+    },
+    {
+      "id": 12,
+      "promptEn": "Which statement correctly describes the difference between speed and velocity?",
+      "promptAr": "أيّ عبارة تصف الفرق بين السرعة والسرعة المتجهة بشكل صحيح؟",
+      "source": "Q3 · Book U2 p. 22 · Slide 12",
+      "objectiveAr": "يتذكّر تعريف السرعة.",
+      "options": {
+        "A": {
+          "en": "Velocity includes speed and direction; speed does not include direction",
+          "ar": "السرعة المتجهة تشمل السرعة والاتجاه، والسرعة لا تشمل الاتجاه"
+        },
+        "B": {
+          "en": "Speed includes direction; velocity does not",
+          "ar": "السرعة تشمل الاتجاه، والسرعة المتجهة لا تشمله"
+        },
+        "C": {
+          "en": "Velocity is used only for objects at rest",
+          "ar": "السرعة المتجهة تُستخدم للأجسام الساكنة فقط"
+        },
+        "D": {
+          "en": "Speed is measured in newtons",
+          "ar": "السرعة تُقاس بالنيوتن"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "s = d ÷ t",
+      "explanationAr": "السرعة = المسافة ÷ الزمن"
+    },
+    {
+      "id": 13,
+      "promptEn": "Calculate the runner’s average speed between 0 s and 20 s.",
+      "promptAr": "احسب السرعة المتوسطة للعدّاء بين 0 s و 20 s.",
+      "source": "Q4 · Book U2 p. 27–29 · Slide 14",
+      "objectiveAr": "يفهم كيف تمثّل منحنيات المسافة–الزمن الحركة، وكيف تُحسب السرعة المتوسطة من الميل.",
+      "options": {
+        "A": {
+          "en": "0.2 m/s",
+          "ar": "0.2 m/s"
+        },
+        "B": {
+          "en": "5 m/s",
+          "ar": "5 m/s"
+        },
+        "C": {
+          "en": "100 m/s",
+          "ar": "100 m/s"
+        },
+        "D": {
+          "en": "2000 m/s",
+          "ar": "2000 m/s"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image8.png"
+      ],
+      "explanationEn": "Average speed = 100 m ÷ 20 s = 5 m/s.",
+      "explanationAr": "السرعة المتوسطة = 100 ÷ 20 = 5 m/s."
+    },
+    {
+      "id": 14,
+      "promptEn": "Calculate the runner’s average speed between 50 s and 80 s.",
+      "promptAr": "احسب السرعة المتوسطة للعدّاء بين 50 s و 80 s.",
+      "source": "Q4 · Book U2 p. 27–29 · Slide 14",
+      "objectiveAr": "يفهم كيف تمثّل منحنيات المسافة–الزمن الحركة، وكيف تُحسب السرعة المتوسطة من الميل.",
+      "options": {
+        "A": {
+          "en": "2.19 m/s",
+          "ar": "2.19 m/s"
+        },
+        "B": {
+          "en": "5.0 m/s",
+          "ar": "5.0 m/s"
+        },
+        "C": {
+          "en": "25.0 m/s",
+          "ar": "25.0 m/s"
+        },
+        "D": {
+          "en": "0.83 m/s",
+          "ar": "0.83 m/s"
+        }
+      },
+      "answer": "D",
+      "figures": [
+        "assets/figures/science8/image8.png"
+      ],
+      "explanationEn": "Average speed = (175 − 150) m ÷ (80 − 50) s ≈ 0.83 m/s.",
+      "explanationAr": "قطع العدّاء 25 m في 30 s، أي نحو 0.83 m/s."
+    },
+    {
+      "id": 15,
+      "promptEn": "For how long was the runner at rest?",
+      "promptAr": "كم من الزمن بقي العدّاء ساكناً؟",
+      "source": "Q4 · Book U2 p. 27–29 · Slide 15",
+      "objectiveAr": "يفهم كيف تمثّل منحنيات المسافة–الزمن الحركة، وكيف تُحسب السرعة المتوسطة من الميل.",
+      "options": {
+        "A": {
+          "en": "10 s",
+          "ar": "10 s"
+        },
+        "B": {
+          "en": "20 s",
+          "ar": "20 s"
+        },
+        "C": {
+          "en": "30 s",
+          "ar": "30 s"
+        },
+        "D": {
+          "en": "40 s",
+          "ar": "40 s"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image8.png"
+      ],
+      "explanationEn": "Distance stays at 100 m from 20 s to 40 s, so the runner is at rest for 20 s.",
+      "explanationAr": "لم تتغيّر المسافة من 20 s إلى 40 s؛ إذن بقي العدّاء ساكنًا لمدة 20 s."
+    },
+    {
+      "id": 16,
+      "promptEn": "What is the speed of the turtle from Day 0 to Day 2?",
+      "promptAr": "ما سرعة السلحفاة من اليوم 0 إلى اليوم 2؟",
+      "source": "Q4 · Book U2 p. 27–29 · Slide 15",
+      "objectiveAr": "يفهم كيف تمثّل منحنيات المسافة–الزمن الحركة، وكيف تُحسب السرعة المتوسطة من الميل.",
+      "options": {
+        "A": {
+          "en": "2 km/day",
+          "ar": "2 km/day"
+        },
+        "B": {
+          "en": "10 km/day",
+          "ar": "10 km/day"
+        },
+        "C": {
+          "en": "5 km/day",
+          "ar": "5 km/day"
+        },
+        "D": {
+          "en": "12 km/day",
+          "ar": "12 km/day"
+        }
+      },
+      "answer": "C",
+      "figures": [
+        "assets/figures/science8/image9.png"
+      ],
+      "explanationEn": "Average speed = 10 km ÷ 2 days = 5 km/day.",
+      "explanationAr": "قطعت السلحفاة 10 km في يومين، أي 5 km/day."
+    },
+    {
+      "id": 17,
+      "promptEn": "The net force on a 2100 kg car is 8400 N. What is its acceleration?",
+      "promptAr": "القوة المحصلة على سيارة كتلتها 2100 kg هي 8400 N. ما تسارعها؟",
+      "source": "Q5 · Book U2 p. 44 · Slide 17",
+      "objectiveAr": "يطبّق قانون نيوتن الثاني لحساب التسارع باستخدام الكتلة والقوة المحصلة.",
+      "options": {
+        "A": {
+          "en": "4 m/s²",
+          "ar": "4 m/s²"
+        },
+        "B": {
+          "en": "0.25 m/s²",
+          "ar": "0.25 m/s²"
+        },
+        "C": {
+          "en": "6 m/s²",
+          "ar": "6 m/s²"
+        },
+        "D": {
+          "en": "10.5 m/s²",
+          "ar": "10.5 m/s²"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image10.png"
+      ],
+      "explanationEn": "a = Fnet ÷ m = 8400 N ÷ 2100 kg = 4 m/s².",
+      "explanationAr": "التسارع = القوة المحصلة ÷ الكتلة = 8400 ÷ 2100 = 4 m/s²."
+    },
+    {
+      "id": 18,
+      "promptEn": "A 25 kg shopping trolley is pushed with a net force of 100 N. Calculate its acceleration.",
+      "promptAr": "تُدفع عربة تسوّق كتلتها 25 kg بقوة محصلة 100 N. احسب تسارعها.",
+      "source": "Q5 · Book U2 p. 44 · Slide 17",
+      "objectiveAr": "يطبّق قانون نيوتن الثاني لحساب التسارع باستخدام الكتلة والقوة المحصلة.",
+      "options": {
+        "A": {
+          "en": "0.25 m/s²",
+          "ar": "0.25 m/s²"
+        },
+        "B": {
+          "en": "4 m/s²",
+          "ar": "4 m/s²"
+        },
+        "C": {
+          "en": "125 m/s²",
+          "ar": "125 m/s²"
+        },
+        "D": {
+          "en": "2500 m/s²",
+          "ar": "2500 m/s²"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "a = Fnet ÷ m = 100 N ÷ 25 kg = 4 m/s².",
+      "explanationAr": "التسارع = القوة المحصلة ÷ الكتلة = 100 ÷ 25 = 4 m/s²."
+    },
+    {
+      "id": 19,
+      "promptEn": "Acceleration depends on which two factors?",
+      "promptAr": "يعتمد التسارع على أيّ عاملين؟",
+      "source": "Q5 · Book U2 p. 44 · Slide 18",
+      "objectiveAr": "يطبّق قانون نيوتن الثاني لحساب التسارع باستخدام الكتلة والقوة المحصلة.",
+      "options": {
+        "A": {
+          "en": "mass and position",
+          "ar": "الكتلة والموقع"
+        },
+        "B": {
+          "en": "net force and mass",
+          "ar": "القوة المحصلة والكتلة"
+        },
+        "C": {
+          "en": "mass and velocity",
+          "ar": "الكتلة والسرعة المتجهة"
+        },
+        "D": {
+          "en": "position and net force",
+          "ar": "الموقع والقوة المحصلة"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Acceleration depends on net force and mass",
+      "explanationAr": "يعتمد التسارع على القوة المحصلة والكتلة"
+    },
+    {
+      "id": 20,
+      "promptEn": "A bicycle and rider (60 kg) have a net force of 180 N. Calculate the acceleration.",
+      "promptAr": "درّاجة وراكبها (60 kg) تؤثر عليهما قوة محصلة 180 N. احسب التسارع.",
+      "source": "Q5 · Book U2 p. 44 · Slide 18",
+      "objectiveAr": "يطبّق قانون نيوتن الثاني لحساب التسارع باستخدام الكتلة والقوة المحصلة.",
+      "options": {
+        "A": {
+          "en": "0.33 m/s²",
+          "ar": "0.33 m/s²"
+        },
+        "B": {
+          "en": "120 m/s²",
+          "ar": "120 m/s²"
+        },
+        "C": {
+          "en": "10 800 m/s²",
+          "ar": "10 800 m/s²"
+        },
+        "D": {
+          "en": "3 m/s²",
+          "ar": "3 m/s²"
+        }
+      },
+      "answer": "D",
+      "figures": [],
+      "explanationEn": "a = Fnet ÷ m = 180 N ÷ 60 kg = 3 m/s².",
+      "explanationAr": "التسارع = القوة المحصلة ÷ الكتلة = 180 ÷ 60 = 3 m/s²."
+    },
+    {
+      "id": 21,
+      "promptEn": "What force resists the sliding motion of two surfaces that are in contact?",
+      "promptAr": "ما القوة التي تقاوم انزلاق سطحين متلامسين؟",
+      "source": "Q6 · Book U2 p. 46 · Slide 20",
+      "objectiveAr": "يحدّد الاحتكاك كقوة تعاكس الحركة، ويفسّر كيف يُبطئ الأجسام المتحركة أو يوقفها.",
+      "options": {
+        "A": {
+          "en": "gravity",
+          "ar": "الجاذبية"
+        },
+        "B": {
+          "en": "magnetic force",
+          "ar": "القوة المغناطيسية"
+        },
+        "C": {
+          "en": "friction",
+          "ar": "الاحتكاك"
+        },
+        "D": {
+          "en": "elastic force",
+          "ar": "القوة المرنة"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Friction acts opposite to the direction of motion",
+      "explanationAr": "يعمل الاحتكاك عكس اتجاه الحركة"
+    },
+    {
+      "id": 22,
+      "promptEn": "Ali glides on his skateboard, then stops. The force that stopped him is ____; it opposes Ali’s ____.",
+      "promptAr": "ينزلق علي على لوح التزلج ثم يتوقف. القوة التي أوقفته هي ____ وتعاكس ____ علي.",
+      "source": "Q6 · Book U2 p. 46 · Slide 20",
+      "objectiveAr": "يحدّد الاحتكاك كقوة تعاكس الحركة، ويفسّر كيف يُبطئ الأجسام المتحركة أو يوقفها.",
+      "options": {
+        "A": {
+          "en": "gravity; friction",
+          "ar": "الجاذبية؛ الاحتكاك"
+        },
+        "B": {
+          "en": "friction; motion",
+          "ar": "الاحتكاك؛ حركة"
+        },
+        "C": {
+          "en": "motion; gravity",
+          "ar": "الحركة؛ الجاذبية"
+        },
+        "D": {
+          "en": "friction; gravity",
+          "ar": "الاحتكاك؛ جاذبية"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image12.png"
+      ],
+      "explanationEn": "Friction acts opposite to the direction of motion",
+      "explanationAr": "يعمل الاحتكاك عكس اتجاه الحركة"
+    },
+    {
+      "id": 23,
+      "promptEn": "Soapy water and oil are lubricants. What effect do they have on friction?",
+      "promptAr": "الماء المخلوط بالصابون والزيت مواد مزلّقة. ما تأثيرها في الاحتكاك؟",
+      "source": "Q6 · Book U2 p. 46 · Slide 21",
+      "objectiveAr": "يحدّد الاحتكاك كقوة تعاكس الحركة، ويفسّر كيف يُبطئ الأجسام المتحركة أو يوقفها.",
+      "options": {
+        "A": {
+          "en": "They increase friction",
+          "ar": "تزيد الاحتكاك"
+        },
+        "B": {
+          "en": "They reduce friction",
+          "ar": "تقلّل الاحتكاك"
+        },
+        "C": {
+          "en": "They do not change friction",
+          "ar": "لا تغيّر الاحتكاك"
+        },
+        "D": {
+          "en": "They double friction",
+          "ar": "تضاعف الاحتكاك"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Friction acts opposite to the direction of motion",
+      "explanationAr": "يعمل الاحتكاك عكس اتجاه الحركة"
+    },
+    {
+      "id": 24,
+      "promptEn": "Why does a car leave skid marks and stop when its brakes lock?",
+      "promptAr": "لماذا تترك السيارة آثار انزلاق وتتوقف عند قفل الفرامل؟",
+      "source": "Q6 · Book U2 p. 46 · Slide 21",
+      "objectiveAr": "يحدّد الاحتكاك كقوة تعاكس الحركة، ويفسّر كيف يُبطئ الأجسام المتحركة أو يوقفها.",
+      "options": {
+        "A": {
+          "en": "Gravity pushes the car backward",
+          "ar": "الجاذبية تدفع السيارة للخلف"
+        },
+        "B": {
+          "en": "Friction between tyres and road opposes the motion",
+          "ar": "الاحتكاك بين الإطارات والطريق يعاكس الحركة"
+        },
+        "C": {
+          "en": "The forces on the car are balanced",
+          "ar": "القوى المؤثرة في السيارة متزنة"
+        },
+        "D": {
+          "en": "No forces act on the car",
+          "ar": "لا توجد قوى تؤثر في السيارة"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image13.png"
+      ],
+      "explanationEn": "Friction acts opposite to the direction of motion",
+      "explanationAr": "يعمل الاحتكاك عكس اتجاه الحركة"
+    },
+    {
+      "id": 25,
+      "promptEn": "The same push is given to a block on carpet, a dry floor and a soapy wet floor. Where does it go farthest?",
+      "promptAr": "دُفع مكعب بالقوة نفسها على سجاد، وأرضية جافة، وأرضية مبللة بالصابون. أين يقطع أطول مسافة؟",
+      "source": "Q7 · Book U2 p. 47 · Slide 23",
+      "objectiveAr": "يتنبّأ ويفسّر كيف يؤثر تغيّر الاحتكاك في المسافة المقطوعة عند الظروف الابتدائية نفسها.",
+      "options": {
+        "A": {
+          "en": "Carpet – least friction",
+          "ar": "السجاد – أقل احتكاك"
+        },
+        "B": {
+          "en": "Dry floor – most friction",
+          "ar": "الأرضية الجافة – أكبر احتكاك"
+        },
+        "C": {
+          "en": "Soapy wet floor – least friction",
+          "ar": "الأرضية المبللة بالصابون – أقل احتكاك"
+        },
+        "D": {
+          "en": "All three – same push",
+          "ar": "الثلاثة متساوية – الدفعة نفسها"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Smooth surface = less friction = longer distance",
+      "explanationAr": "سطح أملس = احتكاك أقل = مسافة أطول"
+    },
+    {
+      "id": 26,
+      "promptEn": "A hockey puck gets the same push on a rough floor and on smooth ice. Where does it travel farther?",
+      "promptAr": "قرص هوكي يُدفع بالقوة نفسها على أرضية خشنة وعلى جليد أملس. أين يقطع مسافة أبعد؟",
+      "source": "Q7 · Book U2 p. 47 · Slide 23",
+      "objectiveAr": "يتنبّأ ويفسّر كيف يؤثر تغيّر الاحتكاك في المسافة المقطوعة عند الظروف الابتدائية نفسها.",
+      "options": {
+        "A": {
+          "en": "On the ice – less friction",
+          "ar": "على الجليد – احتكاك أقل"
+        },
+        "B": {
+          "en": "On the rough floor – less friction",
+          "ar": "على الأرضية الخشنة – احتكاك أقل"
+        },
+        "C": {
+          "en": "On the rough floor – more friction",
+          "ar": "على الأرضية الخشنة – احتكاك أكبر"
+        },
+        "D": {
+          "en": "Same distance – same push",
+          "ar": "المسافة نفسها – الدفعة نفسها"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "Smooth surface = less friction = longer distance",
+      "explanationAr": "سطح أملس = احتكاك أقل = مسافة أطول"
+    },
+    {
+      "id": 27,
+      "promptEn": "When friction is reduced, the distance covered by a moving object ______.",
+      "promptAr": "عندما يقلّ الاحتكاك، فإن المسافة التي يقطعها الجسم المتحرك ______.",
+      "source": "Q7 · Book U2 p. 47 · Slide 24",
+      "objectiveAr": "يتنبّأ ويفسّر كيف يؤثر تغيّر الاحتكاك في المسافة المقطوعة عند الظروف الابتدائية نفسها.",
+      "options": {
+        "A": {
+          "en": "decreases",
+          "ar": "تقلّ"
+        },
+        "B": {
+          "en": "increases",
+          "ar": "تزداد"
+        },
+        "C": {
+          "en": "stays the same",
+          "ar": "تبقى ثابتة"
+        },
+        "D": {
+          "en": "becomes zero",
+          "ar": "تصبح صفراً"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Smooth surface = less friction = longer distance",
+      "explanationAr": "سطح أملس = احتكاك أقل = مسافة أطول"
+    },
+    {
+      "id": 28,
+      "promptEn": "If there were NO friction between a pushed book and a table, the book would ______.",
+      "promptAr": "لو لم يوجد احتكاك بين كتاب مدفوع والطاولة، فإن الكتاب ______.",
+      "source": "Q7 · Book U2 p. 47 · Slide 24",
+      "objectiveAr": "يتنبّأ ويفسّر كيف يؤثر تغيّر الاحتكاك في المسافة المقطوعة عند الظروف الابتدائية نفسها.",
+      "options": {
+        "A": {
+          "en": "stop immediately",
+          "ar": "يتوقف فوراً"
+        },
+        "B": {
+          "en": "slow down gradually",
+          "ar": "يتباطأ تدريجياً"
+        },
+        "C": {
+          "en": "keep moving at the same speed and direction",
+          "ar": "يستمر بالسرعة والاتجاه نفسيهما"
+        },
+        "D": {
+          "en": "move backward",
+          "ar": "يتحرك للخلف"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Smooth surface = less friction = longer distance",
+      "explanationAr": "سطح أملس = احتكاك أقل = مسافة أطول"
+    },
+    {
+      "id": 29,
+      "promptEn": "What are the magnitude and direction of the net force on the box?",
+      "promptAr": "ما مقدار القوة المحصلة على الصندوق واتجاهها؟",
+      "source": "Q8 · Book U2 p. 48, 49, 55 · Slide 26",
+      "objectiveAr": "يحسب مقدار القوة المحصلة ويحدّد اتجاهها عند تأثير قوتين في جسم.",
+      "options": {
+        "A": {
+          "en": "70 N to the right",
+          "ar": "70 N نحو اليمين"
+        },
+        "B": {
+          "en": "30 N to the right",
+          "ar": "30 N نحو اليمين"
+        },
+        "C": {
+          "en": "30 N to the left",
+          "ar": "30 N نحو اليسار"
+        },
+        "D": {
+          "en": "20 N to the right",
+          "ar": "20 N نحو اليمين"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image15.png"
+      ],
+      "explanationEn": "50 N − 20 N = 30 N to the right.",
+      "explanationAr": "نطرح القوتين المتعاكستين فتبقى 30 N نحو اليمين."
+    },
+    {
+      "id": 30,
+      "promptEn": "What are the magnitude and direction of the net force?",
+      "promptAr": "ما مقدار القوة المحصلة واتجاهها؟",
+      "source": "Q8 · Book U2 p. 48, 49, 55 · Slide 26",
+      "objectiveAr": "يحسب مقدار القوة المحصلة ويحدّد اتجاهها عند تأثير قوتين في جسم.",
+      "options": {
+        "A": {
+          "en": "7 N to the right",
+          "ar": "7 N نحو اليمين"
+        },
+        "B": {
+          "en": "5 N to the left",
+          "ar": "5 N نحو اليسار"
+        },
+        "C": {
+          "en": "5 N to the right",
+          "ar": "5 N نحو اليمين"
+        },
+        "D": {
+          "en": "6 N to the right",
+          "ar": "6 N نحو اليمين"
+        }
+      },
+      "answer": "C",
+      "figures": [
+        "assets/figures/science8/image16.png"
+      ],
+      "explanationEn": "6 N − 1 N = 5 N to the right.",
+      "explanationAr": "نطرح القوتين المتعاكستين فتبقى 5 N نحو اليمين."
+    },
+    {
+      "id": 31,
+      "promptEn": "What are the magnitude and direction of the net force?",
+      "promptAr": "ما مقدار القوة المحصلة واتجاهها؟",
+      "source": "Q8 · Book U2 p. 48, 49, 55 · Slide 27",
+      "objectiveAr": "يحسب مقدار القوة المحصلة ويحدّد اتجاهها عند تأثير قوتين في جسم.",
+      "options": {
+        "A": {
+          "en": "1 N to the right",
+          "ar": "1 N نحو اليمين"
+        },
+        "B": {
+          "en": "5 N to the right",
+          "ar": "5 N نحو اليمين"
+        },
+        "C": {
+          "en": "5 N to the left",
+          "ar": "5 N نحو اليسار"
+        },
+        "D": {
+          "en": "6 N to the right",
+          "ar": "6 N نحو اليمين"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image17.png"
+      ],
+      "explanationEn": "3 N + 2 N = 5 N to the right.",
+      "explanationAr": "نجمع القوتين لأنهما في الاتجاه نفسه، فتكون المحصلة 5 N نحو اليمين."
+    },
+    {
+      "id": 32,
+      "promptEn": "Lizzie pushes Alex’s scooter 75 N to the left; Alex helps with 20 N to the left. What is the net force?",
+      "promptAr": "تدفع ليزي سكوتر أليكس بقوة 75 N نحو اليسار، ويساعدها أليكس بقوة 20 N نحو اليسار. ما القوة المحصلة؟",
+      "source": "Q8 · Book U2 p. 48, 49, 55 · Slide 27",
+      "objectiveAr": "يحسب مقدار القوة المحصلة ويحدّد اتجاهها عند تأثير قوتين في جسم.",
+      "options": {
+        "A": {
+          "en": "55 N to the left",
+          "ar": "55 N نحو اليسار"
+        },
+        "B": {
+          "en": "95 N to the right",
+          "ar": "95 N نحو اليمين"
+        },
+        "C": {
+          "en": "95 N to the left",
+          "ar": "95 N نحو اليسار"
+        },
+        "D": {
+          "en": "55 N to the right",
+          "ar": "55 N نحو اليمين"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "75 N + 20 N = 95 N to the left.",
+      "explanationAr": "نجمع القوتين لأنهما في الاتجاه نفسه، فتكون المحصلة 95 N نحو اليسار."
+    },
+    {
+      "id": 33,
+      "promptEn": "A student pushes on a wall with 30 N. With what force does the wall push on the student?",
+      "promptAr": "يدفع طالب جداراً بقوة 30 N. ما القوة التي يدفع بها الجدار الطالب؟",
+      "source": "Q9 · Book U2 p. 64, 66, 73 · Slide 29",
+      "objectiveAr": "يطبّق قانون نيوتن الثالث لتحديد مقدار واتجاه القوتين اللتين يؤثر بهما جسمان متفاعلان كلٌّ في الآخر.",
+      "options": {
+        "A": {
+          "en": "0 N – the wall does not move",
+          "ar": "0 N – الجدار لا يتحرك"
+        },
+        "B": {
+          "en": "15 N in the opposite direction",
+          "ar": "15 N في الاتجاه المعاكس"
+        },
+        "C": {
+          "en": "30 N in the opposite direction",
+          "ar": "30 N في الاتجاه المعاكس"
+        },
+        "D": {
+          "en": "60 N in the same direction",
+          "ar": "60 N في الاتجاه نفسه"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Equal size · opposite direction · different objects",
+      "explanationAr": "متساويتان مقداراً · متعاكستان اتجاهاً · في جسمين مختلفين"
+    },
+    {
+      "id": 34,
+      "promptEn": "‘For every action, there is an equal but opposite reaction’ is a statement of ______.",
+      "promptAr": "عبارة «لكل فعل ردّ فعل مساوٍ له في المقدار ومعاكس له في الاتجاه» هي نص ______.",
+      "source": "Q9 · Book U2 p. 64, 66, 73 · Slide 29",
+      "objectiveAr": "يطبّق قانون نيوتن الثالث لتحديد مقدار واتجاه القوتين اللتين يؤثر بهما جسمان متفاعلان كلٌّ في الآخر.",
+      "options": {
+        "A": {
+          "en": "Newton’s first law",
+          "ar": "قانون نيوتن الأول"
+        },
+        "B": {
+          "en": "Newton’s second law",
+          "ar": "قانون نيوتن الثاني"
+        },
+        "C": {
+          "en": "Newton’s third law",
+          "ar": "قانون نيوتن الثالث"
+        },
+        "D": {
+          "en": "the law of conservation of momentum",
+          "ar": "قانون حفظ الزخم"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Equal size · opposite direction · different objects",
+      "explanationAr": "متساويتان مقداراً · متعاكستان اتجاهاً · في جسمين مختلفين"
+    },
+    {
+      "id": 35,
+      "promptEn": "Which of the following correctly names a force pair?",
+      "promptAr": "أيّ مما يلي يمثّل زوج قوى بشكل صحيح؟",
+      "source": "Q9 · Book U2 p. 64, 66, 73 · Slide 30",
+      "objectiveAr": "يطبّق قانون نيوتن الثالث لتحديد مقدار واتجاه القوتين اللتين يؤثر بهما جسمان متفاعلان كلٌّ في الآخر.",
+      "options": {
+        "A": {
+          "en": "Earth pulls a book down; the table pushes the book up",
+          "ar": "الأرض تجذب الكتاب للأسفل؛ والطاولة تدفعه للأعلى"
+        },
+        "B": {
+          "en": "A hammer pushes on a nail; the nail pushes back on the hammer",
+          "ar": "المطرقة تدفع المسمار؛ والمسمار يدفع المطرقة"
+        },
+        "C": {
+          "en": "A student pushes a wall; Earth pulls the student",
+          "ar": "الطالب يدفع الجدار؛ والأرض تجذب الطالب"
+        },
+        "D": {
+          "en": "A ball’s weight and the air resistance on it",
+          "ar": "وزن الكرة ومقاومة الهواء عليها"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Equal size · opposite direction · different objects",
+      "explanationAr": "متساويتان مقداراً · متعاكستان اتجاهاً · في جسمين مختلفين"
+    },
+    {
+      "id": 36,
+      "promptEn": "A drone pushes air downward. What pushes the drone upward?",
+      "promptAr": "تدفع الطائرة المسيّرة الهواء إلى الأسفل. ما الذي يدفعها إلى الأعلى؟",
+      "source": "Q9 · Book U2 p. 64, 66, 73 · Slide 30",
+      "objectiveAr": "يطبّق قانون نيوتن الثالث لتحديد مقدار واتجاه القوتين اللتين يؤثر بهما جسمان متفاعلان كلٌّ في الآخر.",
+      "options": {
+        "A": {
+          "en": "Its own weight",
+          "ar": "وزنها"
+        },
+        "B": {
+          "en": "The air pushes the drone up with an equal force",
+          "ar": "الهواء يدفعها للأعلى بقوة مساوية"
+        },
+        "C": {
+          "en": "Gravity",
+          "ar": "الجاذبية"
+        },
+        "D": {
+          "en": "Nothing – no force",
+          "ar": "لا شيء – لا توجد قوة"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image18.png"
+      ],
+      "explanationEn": "Equal size · opposite direction · different objects",
+      "explanationAr": "متساويتان مقداراً · متعاكستان اتجاهاً · في جسمين مختلفين"
+    },
+    {
+      "id": 37,
+      "promptEn": "According to the graph, what happens to gravitational force as distance increases?",
+      "promptAr": "حسب المنحنى، ماذا يحدث لقوة الجاذبية عندما تزداد المسافة؟",
+      "source": "Q10 · Book U2 p. 84 · Slide 32",
+      "objectiveAr": "يفسّر منحنيات العلاقة بين قوة الجاذبية والمسافة.",
+      "options": {
+        "A": {
+          "en": "It increases",
+          "ar": "تزداد"
+        },
+        "B": {
+          "en": "It decreases",
+          "ar": "تقلّ"
+        },
+        "C": {
+          "en": "It stays the same",
+          "ar": "تبقى ثابتة"
+        },
+        "D": {
+          "en": "It becomes zero at once",
+          "ar": "تصبح صفراً فوراً"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image19.png"
+      ],
+      "explanationEn": "Closer = stronger pull",
+      "explanationAr": "كلما اقترب الجسمان زاد التجاذب"
+    },
+    {
+      "id": 38,
+      "promptEn": "X and Y move closer together. The gravitational force on X ____ and on Y ____.",
+      "promptAr": "اقترب X و Y من بعضهما. قوة الجاذبية على X ____ وعلى Y ____.",
+      "source": "Q10 · Book U2 p. 84 · Slide 32",
+      "objectiveAr": "يفسّر منحنيات العلاقة بين قوة الجاذبية والمسافة.",
+      "options": {
+        "A": {
+          "en": "increases; increases",
+          "ar": "تزداد؛ تزداد"
+        },
+        "B": {
+          "en": "decreases; decreases",
+          "ar": "تقلّ؛ تقلّ"
+        },
+        "C": {
+          "en": "increases; decreases",
+          "ar": "تزداد؛ تقلّ"
+        },
+        "D": {
+          "en": "stays the same; stays the same",
+          "ar": "تبقى ثابتة؛ تبقى ثابتة"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image20.png"
+      ],
+      "explanationEn": "Closer = stronger pull",
+      "explanationAr": "كلما اقترب الجسمان زاد التجاذب"
+    },
+    {
+      "id": 39,
+      "promptEn": "As a spacecraft travels farther from Earth, Earth’s gravitational pull on it ______.",
+      "promptAr": "كلما ابتعدت مركبة فضائية عن الأرض، فإن جذب الأرض لها ______.",
+      "source": "Q10 · Book U2 p. 84 · Slide 33",
+      "objectiveAr": "يفسّر منحنيات العلاقة بين قوة الجاذبية والمسافة.",
+      "options": {
+        "A": {
+          "en": "increases steadily",
+          "ar": "يزداد باستمرار"
+        },
+        "B": {
+          "en": "decreases",
+          "ar": "يقلّ"
+        },
+        "C": {
+          "en": "pushes it away",
+          "ar": "يدفعها بعيداً"
+        },
+        "D": {
+          "en": "stays 9.8 N/kg everywhere",
+          "ar": "يبقى 9.8 N/kg في كل مكان"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Closer = stronger pull",
+      "explanationAr": "كلما اقترب الجسمان زاد التجاذب"
+    },
+    {
+      "id": 40,
+      "promptEn": "What type of relationship exists between gravitational force and distance?",
+      "promptAr": "ما نوع العلاقة بين قوة الجاذبية والمسافة؟",
+      "source": "Q10 · Book U2 p. 84 · Slide 33",
+      "objectiveAr": "يفسّر منحنيات العلاقة بين قوة الجاذبية والمسافة.",
+      "options": {
+        "A": {
+          "en": "direct – both increase together",
+          "ar": "طردية – تزدادان معاً"
+        },
+        "B": {
+          "en": "inverse – force decreases as distance increases",
+          "ar": "عكسية – تقلّ القوة كلما زادت المسافة"
+        },
+        "C": {
+          "en": "no relationship",
+          "ar": "لا توجد علاقة"
+        },
+        "D": {
+          "en": "force always equals distance",
+          "ar": "القوة تساوي المسافة دائماً"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Closer = stronger pull",
+      "explanationAr": "كلما اقترب الجسمان زاد التجاذب"
+    },
+    {
+      "id": 41,
+      "promptEn": "Mass depends on ______. Weight depends on ______.",
+      "promptAr": "تعتمد الكتلة على ______، ويعتمد الوزن على ______.",
+      "source": "Q11 · Practice pdf 11a–11c · Slide 35",
+      "objectiveAr": "يميّز بين الكتلة والوزن، ويحسب الوزن باستخدام الكتلة وتسارع الجاذبية.",
+      "options": {
+        "A": {
+          "en": "gravitational force; the amount of matter",
+          "ar": "قوة الجاذبية؛ كمية المادة"
+        },
+        "B": {
+          "en": "placement; force",
+          "ar": "المكان؛ القوة"
+        },
+        "C": {
+          "en": "force; placement",
+          "ar": "القوة؛ المكان"
+        },
+        "D": {
+          "en": "the amount of matter; gravitational force",
+          "ar": "كمية المادة؛ قوة الجاذبية"
+        }
+      },
+      "answer": "D",
+      "figures": [],
+      "explanationEn": "On the Moon: same mass, less weight",
+      "explanationAr": "على القمر: الكتلة نفسها والوزن أقل"
+    },
+    {
+      "id": 42,
+      "promptEn": "A rock has a mass of 5 kg. Calculate its weight on Earth (g = 9.8 m/s²).",
+      "promptAr": "صخرة كتلتها 5 kg. احسب وزنها على الأرض (g = 9.8 m/s²).",
+      "source": "Q11 · Practice pdf 11a–11c · Slide 35",
+      "objectiveAr": "يميّز بين الكتلة والوزن، ويحسب الوزن باستخدام الكتلة وتسارع الجاذبية.",
+      "options": {
+        "A": {
+          "en": "0.51 N",
+          "ar": "0.51 N"
+        },
+        "B": {
+          "en": "4.9 N",
+          "ar": "4.9 N"
+        },
+        "C": {
+          "en": "14.8 N",
+          "ar": "14.8 N"
+        },
+        "D": {
+          "en": "49 N",
+          "ar": "49 N"
+        }
+      },
+      "answer": "D",
+      "figures": [],
+      "explanationEn": "W = m × g = 5 kg × 9.8 N/kg = 49 N.",
+      "explanationAr": "الوزن = الكتلة × شدة مجال الجاذبية = 5 × 9.8 = 49 N."
+    },
+    {
+      "id": 43,
+      "promptEn": "The scale reads 50 kg. What is the student’s weight on Earth?",
+      "promptAr": "يقرأ الميزان 50 kg. ما وزن الطالب على الأرض؟",
+      "source": "Q11 · Practice pdf 11a–11c · Slide 36",
+      "objectiveAr": "يميّز بين الكتلة والوزن، ويحسب الوزن باستخدام الكتلة وتسارع الجاذبية.",
+      "options": {
+        "A": {
+          "en": "50 N",
+          "ar": "50 N"
+        },
+        "B": {
+          "en": "490 N",
+          "ar": "490 N"
+        },
+        "C": {
+          "en": "5.1 N",
+          "ar": "5.1 N"
+        },
+        "D": {
+          "en": "59.8 N",
+          "ar": "59.8 N"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image21.png"
+      ],
+      "explanationEn": "W = m × g = 50 kg × 9.8 N/kg = 490 N.",
+      "explanationAr": "الوزن = الكتلة × شدة مجال الجاذبية = 50 × 9.8 = 490 N."
+    },
+    {
+      "id": 44,
+      "promptEn": "A 40 kg astronaut goes to the Moon (g = 1.6 N/kg). What are the mass and weight there?",
+      "promptAr": "رائد فضاء كتلته 40 kg ذهب إلى القمر (g = 1.6 N/kg). ما كتلته ووزنه هناك؟",
+      "source": "Q11 · Practice pdf 11a–11c · Slide 36",
+      "objectiveAr": "يميّز بين الكتلة والوزن، ويحسب الوزن باستخدام الكتلة وتسارع الجاذبية.",
+      "options": {
+        "A": {
+          "en": "mass 6.5 kg, weight 64 N",
+          "ar": "الكتلة 6.5 kg، الوزن 64 N"
+        },
+        "B": {
+          "en": "mass 40 kg, weight 64 N",
+          "ar": "الكتلة 40 kg، الوزن 64 N"
+        },
+        "C": {
+          "en": "mass 40 kg, weight 392 N",
+          "ar": "الكتلة 40 kg، الوزن 392 N"
+        },
+        "D": {
+          "en": "mass 64 kg, weight 40 N",
+          "ar": "الكتلة 64 kg، الوزن 40 N"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Mass stays 40 kg. Lunar weight = 40 kg × 1.6 N/kg = 64 N.",
+      "explanationAr": "تظلّ الكتلة 40 kg، والوزن على القمر = 40 × 1.6 = 64 N."
+    },
+    {
+      "id": 45,
+      "promptEn": "A and B have the same mass. What happens to the gravitational force if the mass of A is increased?",
+      "promptAr": "لـ A و B الكتلة نفسها. ماذا يحدث لقوة الجاذبية إذا زادت كتلة A؟",
+      "source": "Q12 · Book U2 p. 83–85 · Slide 38",
+      "objectiveAr": "يتنبّأ بأثر تغيّر كتل الأجسام في قوة الجاذبية بينها عند ثبات المسافة.",
+      "options": {
+        "A": {
+          "en": "It increases on A only",
+          "ar": "تزداد على A فقط"
+        },
+        "B": {
+          "en": "It increases on both A and B",
+          "ar": "تزداد على A و B معاً"
+        },
+        "C": {
+          "en": "It stays the same",
+          "ar": "تبقى ثابتة"
+        },
+        "D": {
+          "en": "It decreases on both",
+          "ar": "تقلّ على الاثنين"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image22.png"
+      ],
+      "explanationEn": "Bigger mass = stronger gravitational pull",
+      "explanationAr": "كتلة أكبر = جذب أقوى"
+    },
+    {
+      "id": 46,
+      "promptEn": "What happens to the force on A and B if the mass of B is decreased?",
+      "promptAr": "ماذا يحدث للقوة على A و B إذا قلّت كتلة B؟",
+      "source": "Q12 · Book U2 p. 83–85 · Slide 38",
+      "objectiveAr": "يتنبّأ بأثر تغيّر كتل الأجسام في قوة الجاذبية بينها عند ثبات المسافة.",
+      "options": {
+        "A": {
+          "en": "It decreases on both A and B",
+          "ar": "تقلّ على A و B معاً"
+        },
+        "B": {
+          "en": "It increases on both",
+          "ar": "تزداد على الاثنين"
+        },
+        "C": {
+          "en": "It decreases on B only",
+          "ar": "تقلّ على B فقط"
+        },
+        "D": {
+          "en": "It stays the same",
+          "ar": "تبقى ثابتة"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image22.png"
+      ],
+      "explanationEn": "Bigger mass = stronger gravitational pull",
+      "explanationAr": "كتلة أكبر = جذب أقوى"
+    },
+    {
+      "id": 47,
+      "promptEn": "Planets P and Q are the same distance from the star. The pull on P is ____ than on Q, because P’s mass is ____.",
+      "promptAr": "يبعد الكوكبان P و Q المسافة نفسها عن النجم. الجذب على P ____ منه على Q لأن كتلة P ____.",
+      "source": "Q12 · Book U2 p. 83–85 · Slide 39",
+      "objectiveAr": "يتنبّأ بأثر تغيّر كتل الأجسام في قوة الجاذبية بينها عند ثبات المسافة.",
+      "options": {
+        "A": {
+          "en": "stronger; less",
+          "ar": "أقوى؛ أقل"
+        },
+        "B": {
+          "en": "stronger; more",
+          "ar": "أقوى؛ أكبر"
+        },
+        "C": {
+          "en": "weaker; more",
+          "ar": "أضعف؛ أكبر"
+        },
+        "D": {
+          "en": "weaker; less",
+          "ar": "أضعف؛ أقل"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image23.png"
+      ],
+      "explanationEn": "Bigger mass = stronger gravitational pull",
+      "explanationAr": "كتلة أكبر = جذب أقوى"
+    },
+    {
+      "id": 48,
+      "promptEn": "Gravitational force increases with increasing ______ and decreases with increasing ______.",
+      "promptAr": "تزداد قوة الجاذبية بزيادة ______ وتقلّ بزيادة ______.",
+      "source": "Q12 · Book U2 p. 83–85 · Slide 39",
+      "objectiveAr": "يتنبّأ بأثر تغيّر كتل الأجسام في قوة الجاذبية بينها عند ثبات المسافة.",
+      "options": {
+        "A": {
+          "en": "distance; mass",
+          "ar": "المسافة؛ الكتلة"
+        },
+        "B": {
+          "en": "mass; distance",
+          "ar": "الكتلة؛ المسافة"
+        },
+        "C": {
+          "en": "speed; time",
+          "ar": "السرعة؛ الزمن"
+        },
+        "D": {
+          "en": "time; speed",
+          "ar": "الزمن؛ السرعة"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Bigger mass = stronger gravitational pull",
+      "explanationAr": "كتلة أكبر = جذب أقوى"
+    },
+    {
+      "id": 49,
+      "promptEn": "Which vehicle has the LARGEST kinetic energy?",
+      "promptAr": "أيّ مركبة لها أكبر طاقة حركية؟",
+      "source": "Q13 · Book U2 p. 113–124 · Slide 41",
+      "objectiveAr": "يقارن الطاقة الحركية للأجسام بناءً على كتلها وسرعاتها.",
+      "options": {
+        "A": {
+          "en": "P – large mass of 1800 kg",
+          "ar": "P – كتلتها كبيرة 1800 kg"
+        },
+        "B": {
+          "en": "Q – moving and the greatest mass of the moving vehicles",
+          "ar": "Q – متحركة ولها أكبر كتلة بين المركبات المتحركة"
+        },
+        "C": {
+          "en": "R – fast sports car",
+          "ar": "R – سيارة رياضية سريعة"
+        },
+        "D": {
+          "en": "S – it is a truck",
+          "ar": "S – لأنها شاحنة"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image24.png"
+      ],
+      "explanationEn": "Moving + heavy + fast = most KE",
+      "explanationAr": "متحرك + ثقيل + سريع = أكبر طاقة حركية"
+    },
+    {
+      "id": 50,
+      "promptEn": "Which vehicles have the LEAST kinetic energy, and why?",
+      "promptAr": "أيّ المركبات لها أقل طاقة حركية، ولماذا؟",
+      "source": "Q13 · Book U2 p. 113–124 · Slide 41",
+      "objectiveAr": "يقارن الطاقة الحركية للأجسام بناءً على كتلها وسرعاتها.",
+      "options": {
+        "A": {
+          "en": "R – its mass is 1000 kg",
+          "ar": "R – كتلتها 1000 kg"
+        },
+        "B": {
+          "en": "P and S – speed 0 km/h, so KE = 0",
+          "ar": "P و S – سرعتهما 0 km/h فطاقتهما الحركية صفر"
+        },
+        "C": {
+          "en": "Q – its speed is 50 km/h",
+          "ar": "Q – سرعتها 50 km/h"
+        },
+        "D": {
+          "en": "Q and R – same speed",
+          "ar": "Q و R – السرعة نفسها"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image24.png"
+      ],
+      "explanationEn": "Moving + heavy + fast = most KE",
+      "explanationAr": "متحرك + ثقيل + سريع = أكبر طاقة حركية"
+    },
+    {
+      "id": 51,
+      "promptEn": "A dump truck, a sports car and a bicycle travel at the same velocity. Which is true?",
+      "promptAr": "شاحنة وسيارة رياضية ودرّاجة تتحرك بالسرعة المتجهة نفسها. أيّ العبارات صحيحة؟",
+      "source": "Q13 · Book U2 p. 113–124 · Slide 42",
+      "objectiveAr": "يقارن الطاقة الحركية للأجسام بناءً على كتلها وسرعاتها.",
+      "options": {
+        "A": {
+          "en": "They all have the same KE",
+          "ar": "لها جميعاً الطاقة الحركية نفسها"
+        },
+        "B": {
+          "en": "The sports car has the most KE",
+          "ar": "السيارة الرياضية لها أكبر طاقة حركية"
+        },
+        "C": {
+          "en": "The bicycle has the least KE",
+          "ar": "الدرّاجة لها أقل طاقة حركية"
+        },
+        "D": {
+          "en": "More information is needed",
+          "ar": "نحتاج إلى معلومات إضافية"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Moving + heavy + fast = most KE",
+      "explanationAr": "متحرك + ثقيل + سريع = أكبر طاقة حركية"
+    },
+    {
+      "id": 52,
+      "promptEn": "If an object’s speed is doubled and its mass stays the same, its kinetic energy ______.",
+      "promptAr": "إذا تضاعفت سرعة جسم وبقيت كتلته ثابتة، فإن طاقته الحركية ______.",
+      "source": "Q13 · Book U2 p. 113–124 · Slide 42",
+      "objectiveAr": "يقارن الطاقة الحركية للأجسام بناءً على كتلها وسرعاتها.",
+      "options": {
+        "A": {
+          "en": "doubles (× 2)",
+          "ar": "تتضاعف (× 2)"
+        },
+        "B": {
+          "en": "quadruples (× 4)",
+          "ar": "تصبح 4 أضعاف (× 4)"
+        },
+        "C": {
+          "en": "is cut in half",
+          "ar": "تقلّ إلى النصف"
+        },
+        "D": {
+          "en": "stays the same",
+          "ar": "تبقى ثابتة"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Moving + heavy + fast = most KE",
+      "explanationAr": "متحرك + ثقيل + سريع = أكبر طاقة حركية"
+    },
+    {
+      "id": 53,
+      "promptEn": "At which position does the ball have the MOST gravitational potential energy?",
+      "promptAr": "عند أيّ موقع تكون للكرة أكبر طاقة وضع جاذبية؟",
+      "source": "Q14 · Book U2 p. 135 · Slide 44",
+      "objectiveAr": "يقارن طاقة الوضع الجاذبية لجسم عند ارتفاعات مختلفة.",
+      "options": {
+        "A": {
+          "en": "L",
+          "ar": "L"
+        },
+        "B": {
+          "en": "M",
+          "ar": "M"
+        },
+        "C": {
+          "en": "N",
+          "ar": "N"
+        },
+        "D": {
+          "en": "O",
+          "ar": "O"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image26.png"
+      ],
+      "explanationEn": "Higher + heavier = more GPE",
+      "explanationAr": "أعلى + أثقل = طاقة وضع أكبر"
+    },
+    {
+      "id": 54,
+      "promptEn": "At which position does the ball have the LEAST gravitational potential energy?",
+      "promptAr": "عند أيّ موقع تكون للكرة أقل طاقة وضع جاذبية؟",
+      "source": "Q14 · Book U2 p. 135 · Slide 44",
+      "objectiveAr": "يقارن طاقة الوضع الجاذبية لجسم عند ارتفاعات مختلفة.",
+      "options": {
+        "A": {
+          "en": "L",
+          "ar": "L"
+        },
+        "B": {
+          "en": "M",
+          "ar": "M"
+        },
+        "C": {
+          "en": "N",
+          "ar": "N"
+        },
+        "D": {
+          "en": "O",
+          "ar": "O"
+        }
+      },
+      "answer": "D",
+      "figures": [
+        "assets/figures/science8/image26.png"
+      ],
+      "explanationEn": "Higher + heavier = more GPE",
+      "explanationAr": "أعلى + أثقل = طاقة وضع أكبر"
+    },
+    {
+      "id": 55,
+      "promptEn": "A student lifts a book from the floor to a high shelf. Which statement is correct?",
+      "promptAr": "يرفع طالب كتاباً من الأرض إلى رف مرتفع. أيّ العبارات صحيحة؟",
+      "source": "Q14 · Book U2 p. 135 · Slide 45",
+      "objectiveAr": "يقارن طاقة الوضع الجاذبية لجسم عند ارتفاعات مختلفة.",
+      "options": {
+        "A": {
+          "en": "The book loses GPE",
+          "ar": "يفقد الكتاب طاقة وضع"
+        },
+        "B": {
+          "en": "The book’s GPE stays the same",
+          "ar": "تبقى طاقة وضع الكتاب ثابتة"
+        },
+        "C": {
+          "en": "The book gains GPE because its height increases",
+          "ar": "تزداد طاقة وضع الكتاب لأن ارتفاعه زاد"
+        },
+        "D": {
+          "en": "The book gains kinetic energy on the shelf",
+          "ar": "يكتسب الكتاب طاقة حركية على الرف"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Higher + heavier = more GPE",
+      "explanationAr": "أعلى + أثقل = طاقة وضع أكبر"
+    },
+    {
+      "id": 56,
+      "promptEn": "A kite stuck in a tree has ______ energy due to its position.",
+      "promptAr": "طائرة ورقية عالقة في شجرة لها طاقة ______ بسبب موقعها.",
+      "source": "Q14 · Book U2 p. 135 · Slide 45",
+      "objectiveAr": "يقارن طاقة الوضع الجاذبية لجسم عند ارتفاعات مختلفة.",
+      "options": {
+        "A": {
+          "en": "potential",
+          "ar": "وضع"
+        },
+        "B": {
+          "en": "kinetic",
+          "ar": "حركية"
+        },
+        "C": {
+          "en": "chemical",
+          "ar": "كيميائية"
+        },
+        "D": {
+          "en": "thermal",
+          "ar": "حرارية"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "Higher + heavier = more GPE",
+      "explanationAr": "أعلى + أثقل = طاقة وضع أكبر"
+    },
+    {
+      "id": 57,
+      "promptEn": "What does the principle of uniformitarianism state?",
+      "promptAr": "ماذا ينص مبدأ الوتيرة الواحدة؟",
+      "source": "Q15 · Book U1 p. 10 · Slide 47",
+      "objectiveAr": "يصف مبدأ الوتيرة الواحدة: العمليات الجيولوجية التي تحدث اليوم حدثت في الماضي أيضاً.",
+      "options": {
+        "A": {
+          "en": "The oldest rock layers are at the bottom",
+          "ar": "أقدم الطبقات في الأسفل"
+        },
+        "B": {
+          "en": "Geologic processes today are similar to those in the past",
+          "ar": "العمليات الجيولوجية اليوم مشابهة لتلك في الماضي"
+        },
+        "C": {
+          "en": "A feature that cuts across rocks is younger",
+          "ar": "المعلم الذي يقطع الصخور أحدث منها"
+        },
+        "D": {
+          "en": "Sediments are deposited in horizontal layers",
+          "ar": "تترسّب الرواسب في طبقات أفقية"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "The present is the key to the past",
+      "explanationAr": "الحاضر مفتاح الماضي"
+    },
+    {
+      "id": 58,
+      "promptEn": "Which phrase summarises the principle of uniformitarianism?",
+      "promptAr": "أيّ عبارة تلخّص مبدأ الوتيرة الواحدة؟",
+      "source": "Q15 · Book U1 p. 10 · Slide 47",
+      "objectiveAr": "يصف مبدأ الوتيرة الواحدة: العمليات الجيولوجية التي تحدث اليوم حدثت في الماضي أيضاً.",
+      "options": {
+        "A": {
+          "en": "Every action has an equal and opposite reaction",
+          "ar": "لكل فعل ردّ فعل مساوٍ ومعاكس"
+        },
+        "B": {
+          "en": "The present is the key to the past",
+          "ar": "الحاضر مفتاح الماضي"
+        },
+        "C": {
+          "en": "The oldest layer is always on top",
+          "ar": "أقدم طبقة دائماً في الأعلى"
+        },
+        "D": {
+          "en": "Energy cannot be created or destroyed",
+          "ar": "الطاقة لا تفنى ولا تُستحدث"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "The present is the key to the past",
+      "explanationAr": "الحاضر مفتاح الماضي"
+    },
+    {
+      "id": 59,
+      "promptEn": "Which scientist’s ideas are the foundation of uniformitarianism?",
+      "promptAr": "أفكار أيّ عالم هي أساس مبدأ الوتيرة الواحدة؟",
+      "source": "Q15 · Book U1 p. 10 · Slide 48",
+      "objectiveAr": "يصف مبدأ الوتيرة الواحدة: العمليات الجيولوجية التي تحدث اليوم حدثت في الماضي أيضاً.",
+      "options": {
+        "A": {
+          "en": "Isaac Newton",
+          "ar": "إسحاق نيوتن"
+        },
+        "B": {
+          "en": "Charles Darwin",
+          "ar": "تشارلز داروين"
+        },
+        "C": {
+          "en": "James Hutton",
+          "ar": "جيمس هاتون"
+        },
+        "D": {
+          "en": "Albert Einstein",
+          "ar": "ألبرت أينشتاين"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "The present is the key to the past",
+      "explanationAr": "الحاضر مفتاح الماضي"
+    },
+    {
+      "id": 60,
+      "promptEn": "Which example supports uniformitarianism?",
+      "promptAr": "أيّ مثال يدعم مبدأ الوتيرة الواحدة؟",
+      "source": "Q15 · Book U1 p. 10 · Slide 48",
+      "objectiveAr": "يصف مبدأ الوتيرة الواحدة: العمليات الجيولوجية التي تحدث اليوم حدثت في الماضي أيضاً.",
+      "options": {
+        "A": {
+          "en": "Earth is only a few thousand years old",
+          "ar": "عمر الأرض بضعة آلاف من السنين فقط"
+        },
+        "B": {
+          "en": "Mountains formed in a single day",
+          "ar": "تكوّنت الجبال في يوم واحد"
+        },
+        "C": {
+          "en": "A river eroding a canyon today as rivers did in the past",
+          "ar": "نهر يحفر وادياً اليوم كما فعلت الأنهار في الماضي"
+        },
+        "D": {
+          "en": "Rock layers never change",
+          "ar": "طبقات الصخور لا تتغيّر أبداً"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "The present is the key to the past",
+      "explanationAr": "الحاضر مفتاح الماضي"
+    },
+    {
+      "id": 61,
+      "promptEn": "‘In undisturbed rock layers, the oldest rocks are on the bottom.’ This is the principle of ______.",
+      "promptAr": "«في الطبقات غير المضطربة تكون أقدم الصخور في الأسفل». هذا مبدأ ______.",
+      "source": "Q16 · Book U1 p. 13–17 · Slide 50",
+      "objectiveAr": "يحدّد ويصف مبادئ: تعاقب الطبقات، الأفقية الأصلية، الاستمرارية الجانبية، المحتويات، والعلاقات القاطعة.",
+      "options": {
+        "A": {
+          "en": "original horizontality",
+          "ar": "الأفقية الأصلية"
+        },
+        "B": {
+          "en": "superposition",
+          "ar": "تعاقب الطبقات"
+        },
+        "C": {
+          "en": "lateral continuity",
+          "ar": "الاستمرارية الجانبية"
+        },
+        "D": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Bottom = oldest · Cutter = younger",
+      "explanationAr": "الأسفل = الأقدم · القاطع = الأحدث"
+    },
+    {
+      "id": 62,
+      "promptEn": "Most rock-forming materials are deposited in horizontal layers. Which principle is this?",
+      "promptAr": "تترسّب معظم المواد المكوّنة للصخور في طبقات أفقية. ما هذا المبدأ؟",
+      "source": "Q16 · Book U1 p. 13–17 · Slide 50",
+      "objectiveAr": "يحدّد ويصف مبادئ: تعاقب الطبقات، الأفقية الأصلية، الاستمرارية الجانبية، المحتويات، والعلاقات القاطعة.",
+      "options": {
+        "A": {
+          "en": "cross-cutting relationships",
+          "ar": "العلاقات القاطعة"
+        },
+        "B": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        },
+        "C": {
+          "en": "original horizontality",
+          "ar": "الأفقية الأصلية"
+        },
+        "D": {
+          "en": "superposition",
+          "ar": "تعاقب الطبقات"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Bottom = oldest · Cutter = younger",
+      "explanationAr": "الأسفل = الأقدم · القاطع = الأحدث"
+    },
+    {
+      "id": 63,
+      "promptEn": "A rock contains pieces of another rock; the pieces are older. Which principle is this?",
+      "promptAr": "صخر يحتوي على قطع من صخر آخر، والقطع أقدم منه. ما هذا المبدأ؟",
+      "source": "Q16 · Book U1 p. 13–17 · Slide 51",
+      "objectiveAr": "يحدّد ويصف مبادئ: تعاقب الطبقات، الأفقية الأصلية، الاستمرارية الجانبية، المحتويات، والعلاقات القاطعة.",
+      "options": {
+        "A": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        },
+        "B": {
+          "en": "superposition",
+          "ar": "تعاقب الطبقات"
+        },
+        "C": {
+          "en": "lateral continuity",
+          "ar": "الاستمرارية الجانبية"
+        },
+        "D": {
+          "en": "uniformitarianism",
+          "ar": "الوتيرة الواحدة"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "Bottom = oldest · Cutter = younger",
+      "explanationAr": "الأسفل = الأقدم · القاطع = الأحدث"
+    },
+    {
+      "id": 64,
+      "promptEn": "Sediments are deposited in large, continuous sheets in all lateral directions. Which principle?",
+      "promptAr": "تترسّب الرواسب في صفائح واسعة متصلة في كل الاتجاهات الجانبية. أيّ مبدأ هذا؟",
+      "source": "Q16 · Book U1 p. 13–17 · Slide 51",
+      "objectiveAr": "يحدّد ويصف مبادئ: تعاقب الطبقات، الأفقية الأصلية، الاستمرارية الجانبية، المحتويات، والعلاقات القاطعة.",
+      "options": {
+        "A": {
+          "en": "original horizontality",
+          "ar": "الأفقية الأصلية"
+        },
+        "B": {
+          "en": "cross-cutting relationships",
+          "ar": "العلاقات القاطعة"
+        },
+        "C": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        },
+        "D": {
+          "en": "lateral continuity",
+          "ar": "الاستمرارية الجانبية"
+        }
+      },
+      "answer": "D",
+      "figures": [],
+      "explanationEn": "Bottom = oldest · Cutter = younger",
+      "explanationAr": "الأسفل = الأقدم · القاطع = الأحدث"
+    },
+    {
+      "id": 65,
+      "promptEn": "Order the features from OLDEST to YOUNGEST.",
+      "promptAr": "رتّب المعالم من الأقدم إلى الأحدث.",
+      "source": "Q17 · Book U1 p. 24 · Slide 53",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لترتيب طبقات الصخور والمعالم الجيولوجية.",
+      "options": {
+        "A": {
+          "en": "J → K → M → L",
+          "ar": "J → K → M → L"
+        },
+        "B": {
+          "en": "L → M → K → J",
+          "ar": "L → M → K → J"
+        },
+        "C": {
+          "en": "M → J → K → L",
+          "ar": "M → J → K → L"
+        },
+        "D": {
+          "en": "J → L → K → M",
+          "ar": "J → L → K → M"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image28.png"
+      ],
+      "explanationEn": "Read the question: oldest → youngest or youngest → oldest?",
+      "explanationAr": "انتبه للمطلوب: من الأقدم إلى الأحدث أم العكس؟"
+    },
+    {
+      "id": 66,
+      "promptEn": "Order the features from YOUNGEST to OLDEST.",
+      "promptAr": "رتّب المعالم من الأحدث إلى الأقدم.",
+      "source": "Q17 · Book U1 p. 24 · Slide 53",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لترتيب طبقات الصخور والمعالم الجيولوجية.",
+      "options": {
+        "A": {
+          "en": "J → K → M → L",
+          "ar": "J → K → M → L"
+        },
+        "B": {
+          "en": "M → L → K → J",
+          "ar": "M → L → K → J"
+        },
+        "C": {
+          "en": "L → M → K → J",
+          "ar": "L → M → K → J"
+        },
+        "D": {
+          "en": "L → K → M → J",
+          "ar": "L → K → M → J"
+        }
+      },
+      "answer": "C",
+      "figures": [
+        "assets/figures/science8/image28.png"
+      ],
+      "explanationEn": "Read the question: oldest → youngest or youngest → oldest?",
+      "explanationAr": "انتبه للمطلوب: من الأقدم إلى الأحدث أم العكس؟"
+    },
+    {
+      "id": 67,
+      "promptEn": "Order the features from OLDEST to YOUNGEST.",
+      "promptAr": "رتّب المعالم من الأقدم إلى الأحدث.",
+      "source": "Q17 · Book U1 p. 24 · Slide 54",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لترتيب طبقات الصخور والمعالم الجيولوجية.",
+      "options": {
+        "A": {
+          "en": "R → S → Q → P",
+          "ar": "R → S → Q → P"
+        },
+        "B": {
+          "en": "P → Q → S → R",
+          "ar": "P → Q → S → R"
+        },
+        "C": {
+          "en": "P → S → Q → R",
+          "ar": "P → S → Q → R"
+        },
+        "D": {
+          "en": "S → P → Q → R",
+          "ar": "S → P → Q → R"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image29.png"
+      ],
+      "explanationEn": "Read the question: oldest → youngest or youngest → oldest?",
+      "explanationAr": "انتبه للمطلوب: من الأقدم إلى الأحدث أم العكس؟"
+    },
+    {
+      "id": 68,
+      "promptEn": "Order the features from YOUNGEST to OLDEST.",
+      "promptAr": "رتّب المعالم من الأحدث إلى الأقدم.",
+      "source": "Q17 · Book U1 p. 24 · Slide 54",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لترتيب طبقات الصخور والمعالم الجيولوجية.",
+      "options": {
+        "A": {
+          "en": "R → Q → S → P",
+          "ar": "R → Q → S → P"
+        },
+        "B": {
+          "en": "P → Q → S → R",
+          "ar": "P → Q → S → R"
+        },
+        "C": {
+          "en": "R → S → Q → P",
+          "ar": "R → S → Q → P"
+        },
+        "D": {
+          "en": "S → R → Q → P",
+          "ar": "S → R → Q → P"
+        }
+      },
+      "answer": "C",
+      "figures": [
+        "assets/figures/science8/image29.png"
+      ],
+      "explanationEn": "Read the question: oldest → youngest or youngest → oldest?",
+      "explanationAr": "انتبه للمطلوب: من الأقدم إلى الأحدث أم العكس؟"
+    },
+    {
+      "id": 69,
+      "promptEn": "Which principle must be assumed to determine the relative age of M?",
+      "promptAr": "أيّ مبدأ يجب افتراضه لتحديد العمر النسبي لـ M؟",
+      "source": "Q18 · Book U1 p. 24 · Slide 56",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لتحديد الأعمار النسبية لطبقات الصخور و/أو معلم جيولوجي.",
+      "options": {
+        "A": {
+          "en": "superposition",
+          "ar": "تعاقب الطبقات"
+        },
+        "B": {
+          "en": "cross-cutting relationships",
+          "ar": "العلاقات القاطعة"
+        },
+        "C": {
+          "en": "lateral continuity",
+          "ar": "الاستمرارية الجانبية"
+        },
+        "D": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image28.png"
+      ],
+      "explanationEn": "A fault is younger than the layers it cuts",
+      "explanationAr": "الصدع أحدث من الطبقات التي يقطعها"
+    },
+    {
+      "id": 70,
+      "promptEn": "Which principle must be assumed to determine the relative age of L?",
+      "promptAr": "أيّ مبدأ يجب افتراضه لتحديد العمر النسبي لـ L؟",
+      "source": "Q18 · Book U1 p. 24 · Slide 56",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لتحديد الأعمار النسبية لطبقات الصخور و/أو معلم جيولوجي.",
+      "options": {
+        "A": {
+          "en": "superposition",
+          "ar": "تعاقب الطبقات"
+        },
+        "B": {
+          "en": "cross-cutting relationships",
+          "ar": "العلاقات القاطعة"
+        },
+        "C": {
+          "en": "inclusions",
+          "ar": "المحتويات"
+        },
+        "D": {
+          "en": "uniformitarianism",
+          "ar": "الوتيرة الواحدة"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image28.png"
+      ],
+      "explanationEn": "A fault is younger than the layers it cuts",
+      "explanationAr": "الصدع أحدث من الطبقات التي يقطعها"
+    },
+    {
+      "id": 71,
+      "promptEn": "The fault is ____ than the layers it cuts. By ____, rock layers were first deposited horizontally.",
+      "promptAr": "الصدع ____ من الطبقات التي يقطعها. وحسب مبدأ ____ ترسّبت الطبقات أفقياً في البداية.",
+      "source": "Q18 · Book U1 p. 24 · Slide 57",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لتحديد الأعمار النسبية لطبقات الصخور و/أو معلم جيولوجي.",
+      "options": {
+        "A": {
+          "en": "older; superposition",
+          "ar": "أقدم؛ التعاقب"
+        },
+        "B": {
+          "en": "older; original horizontality",
+          "ar": "أقدم؛ الأفقية الأصلية"
+        },
+        "C": {
+          "en": "younger; original horizontality",
+          "ar": "أحدث؛ الأفقية الأصلية"
+        },
+        "D": {
+          "en": "younger; superposition",
+          "ar": "أحدث؛ التعاقب"
+        }
+      },
+      "answer": "C",
+      "figures": [
+        "assets/figures/science8/image27.png"
+      ],
+      "explanationEn": "A fault is younger than the layers it cuts",
+      "explanationAr": "الصدع أحدث من الطبقات التي يقطعها"
+    },
+    {
+      "id": 72,
+      "promptEn": "S cuts through P and Q but not R. Which statement is correct?",
+      "promptAr": "يقطع S الطبقتين P و Q ولا يقطع R. أيّ العبارات صحيحة؟",
+      "source": "Q18 · Book U1 p. 24 · Slide 57",
+      "objectiveAr": "يطبّق مبادئ التأريخ النسبي لتحديد الأعمار النسبية لطبقات الصخور و/أو معلم جيولوجي.",
+      "options": {
+        "A": {
+          "en": "S is older than P",
+          "ar": "S أقدم من P"
+        },
+        "B": {
+          "en": "S is younger than P and Q but older than R",
+          "ar": "S أحدث من P و Q وأقدم من R"
+        },
+        "C": {
+          "en": "S is the youngest feature",
+          "ar": "S هو المعلم الأحدث"
+        },
+        "D": {
+          "en": "S is the same age as Q",
+          "ar": "S له عمر Q نفسه"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image29.png"
+      ],
+      "explanationEn": "A fault is younger than the layers it cuts",
+      "explanationAr": "الصدع أحدث من الطبقات التي يقطعها"
+    },
+    {
+      "id": 73,
+      "promptEn": "Which fossil in the canyon is the OLDEST?",
+      "promptAr": "أيّ أحفورة في الوادي هي الأقدم؟",
+      "source": "Q19 · Book U1 p. 18 · Slide 59",
+      "objectiveAr": "يفسّر تتابع الأحافير في الطبقات الرسوبية لتحديد الأعمار النسبية للصخور والأحافير.",
+      "options": {
+        "A": {
+          "en": "early horses",
+          "ar": "الخيول الأولى"
+        },
+        "B": {
+          "en": "dinosaurs",
+          "ar": "الديناصورات"
+        },
+        "C": {
+          "en": "armored fish",
+          "ar": "الأسماك المدرّعة"
+        },
+        "D": {
+          "en": "trilobites",
+          "ar": "ثلاثيات الفصوص"
+        }
+      },
+      "answer": "D",
+      "figures": [
+        "assets/figures/science8/image30.png"
+      ],
+      "explanationEn": "Superposition works for fossils too",
+      "explanationAr": "مبدأ التعاقب ينطبق على الأحافير أيضاً"
+    },
+    {
+      "id": 74,
+      "promptEn": "Which fossil in the canyon is the YOUNGEST?",
+      "promptAr": "أيّ أحفورة في الوادي هي الأحدث؟",
+      "source": "Q19 · Book U1 p. 18 · Slide 59",
+      "objectiveAr": "يفسّر تتابع الأحافير في الطبقات الرسوبية لتحديد الأعمار النسبية للصخور والأحافير.",
+      "options": {
+        "A": {
+          "en": "early horses",
+          "ar": "الخيول الأولى"
+        },
+        "B": {
+          "en": "dinosaurs",
+          "ar": "الديناصورات"
+        },
+        "C": {
+          "en": "armored fish",
+          "ar": "الأسماك المدرّعة"
+        },
+        "D": {
+          "en": "trilobites",
+          "ar": "ثلاثيات الفصوص"
+        }
+      },
+      "answer": "A",
+      "figures": [
+        "assets/figures/science8/image30.png"
+      ],
+      "explanationEn": "Superposition works for fossils too",
+      "explanationAr": "مبدأ التعاقب ينطبق على الأحافير أيضاً"
+    },
+    {
+      "id": 75,
+      "promptEn": "Which is older, the trilobite or the dinosaur? Which principle helps you decide?",
+      "promptAr": "أيّهما أقدم: ثلاثي الفصوص أم الديناصور؟ وأيّ مبدأ يساعدك؟",
+      "source": "Q19 · Book U1 p. 18 · Slide 60",
+      "objectiveAr": "يفسّر تتابع الأحافير في الطبقات الرسوبية لتحديد الأعمار النسبية للصخور والأحافير.",
+      "options": {
+        "A": {
+          "en": "Dinosaur – superposition",
+          "ar": "الديناصور – التعاقب"
+        },
+        "B": {
+          "en": "Trilobite – superposition",
+          "ar": "ثلاثي الفصوص – التعاقب"
+        },
+        "C": {
+          "en": "Trilobite – cross-cutting",
+          "ar": "ثلاثي الفصوص – العلاقات القاطعة"
+        },
+        "D": {
+          "en": "Same age – inclusions",
+          "ar": "العمر نفسه – المحتويات"
+        }
+      },
+      "answer": "B",
+      "figures": [
+        "assets/figures/science8/image30.png"
+      ],
+      "explanationEn": "Superposition works for fossils too",
+      "explanationAr": "مبدأ التعاقب ينطبق على الأحافير أيضاً"
+    },
+    {
+      "id": 76,
+      "promptEn": "Fossil X is in a deeper layer than fossil Y (undisturbed). What can you conclude?",
+      "promptAr": "الأحفورة X في طبقة أعمق من الأحفورة Y (طبقات غير مضطربة). ماذا تستنتج؟",
+      "source": "Q19 · Book U1 p. 18 · Slide 60",
+      "objectiveAr": "يفسّر تتابع الأحافير في الطبقات الرسوبية لتحديد الأعمار النسبية للصخور والأحافير.",
+      "options": {
+        "A": {
+          "en": "X is older than Y by exactly 10 million years",
+          "ar": "X أقدم من Y بـ 10 ملايين سنة بالضبط"
+        },
+        "B": {
+          "en": "X and Y formed at the same time",
+          "ar": "تكوّنت X و Y في الوقت نفسه"
+        },
+        "C": {
+          "en": "X is older than Y, but its exact age is not known",
+          "ar": "X أقدم من Y، لكن عمرها الدقيق غير معروف"
+        },
+        "D": {
+          "en": "X is younger than Y",
+          "ar": "X أحدث من Y"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Superposition works for fossils too",
+      "explanationAr": "مبدأ التعاقب ينطبق على الأحافير أيضاً"
+    },
+    {
+      "id": 77,
+      "promptEn": "Which of the following would make the BEST index fossil?",
+      "promptAr": "أيّ مما يلي يكوّن أفضل أحفورة مرشدة؟",
+      "source": "Q20 · Book U1 p. 35 · Slide 62",
+      "objectiveAr": "يفهم خصائص الأحافير المرشدة وأهميتها في تحديد الأعمار النسبية لطبقات الصخور.",
+      "options": {
+        "A": {
+          "en": "A species that lived a long time in one small area",
+          "ar": "نوع عاش زمناً طويلاً في منطقة صغيرة"
+        },
+        "B": {
+          "en": "A very rare species in one ocean trench",
+          "ar": "نوع نادر جداً في خندق محيطي واحد"
+        },
+        "C": {
+          "en": "A species unchanged for 500 million years",
+          "ar": "نوع لم يتغيّر طوال 500 مليون سنة"
+        },
+        "D": {
+          "en": "A species that lived a short time, was abundant and widespread",
+          "ar": "نوع عاش فترة قصيرة، وكان وفيراً وواسع الانتشار"
+        }
+      },
+      "answer": "D",
+      "figures": [
+        "assets/figures/science8/image31.png"
+      ],
+      "explanationEn": "Short time + abundant + widespread",
+      "explanationAr": "فترة قصيرة + وفيرة + واسعة الانتشار"
+    },
+    {
+      "id": 78,
+      "promptEn": "What is correlation?",
+      "promptAr": "ما المقصود بالمضاهاة؟",
+      "source": "Q20 · Book U1 p. 35 · Slide 62",
+      "objectiveAr": "يفهم خصائص الأحافير المرشدة وأهميتها في تحديد الأعمار النسبية لطبقات الصخور.",
+      "options": {
+        "A": {
+          "en": "Finding the exact age of a rock in years",
+          "ar": "تحديد عمر الصخر بالسنوات"
+        },
+        "B": {
+          "en": "Matching rock layers or fossils in one region with similar ones elsewhere",
+          "ar": "مطابقة طبقات أو أحافير في منطقة مع مثيلاتها في مناطق أخرى"
+        },
+        "C": {
+          "en": "Ordering layers from youngest to oldest",
+          "ar": "ترتيب الطبقات من الأحدث إلى الأقدم"
+        },
+        "D": {
+          "en": "Measuring the thickness of a layer",
+          "ar": "قياس سُمك الطبقة"
+        }
+      },
+      "answer": "B",
+      "figures": [],
+      "explanationEn": "Short time + abundant + widespread",
+      "explanationAr": "فترة قصيرة + وفيرة + واسعة الانتشار"
+    },
+    {
+      "id": 79,
+      "promptEn": "Why are index fossils useful to geologists?",
+      "promptAr": "لماذا تفيد الأحافير المرشدة الجيولوجيين؟",
+      "source": "Q20 · Book U1 p. 35 · Slide 63",
+      "objectiveAr": "يفهم خصائص الأحافير المرشدة وأهميتها في تحديد الأعمار النسبية لطبقات الصخور.",
+      "options": {
+        "A": {
+          "en": "They give the exact age in years",
+          "ar": "تعطي العمر الدقيق بالسنوات"
+        },
+        "B": {
+          "en": "They are very rare",
+          "ar": "لأنها نادرة جداً"
+        },
+        "C": {
+          "en": "They help match layers and find relative ages in different places",
+          "ar": "تساعد على مضاهاة الطبقات وتحديد أعمارها النسبية في أماكن مختلفة"
+        },
+        "D": {
+          "en": "They lived for a very long time",
+          "ar": "لأنها عاشت زمناً طويلاً جداً"
+        }
+      },
+      "answer": "C",
+      "figures": [],
+      "explanationEn": "Short time + abundant + widespread",
+      "explanationAr": "فترة قصيرة + وفيرة + واسعة الانتشار"
+    },
+    {
+      "id": 80,
+      "promptEn": "Layers on two continents contain the same index fossil. What can be concluded?",
+      "promptAr": "طبقتان في قارتين مختلفتين تحتويان الأحفورة المرشدة نفسها. ماذا نستنتج؟",
+      "source": "Q20 · Book U1 p. 35 · Slide 63",
+      "objectiveAr": "يفهم خصائص الأحافير المرشدة وأهميتها في تحديد الأعمار النسبية لطبقات الصخور.",
+      "options": {
+        "A": {
+          "en": "They are about the same age",
+          "ar": "لهما العمر نفسه تقريباً"
+        },
+        "B": {
+          "en": "They have the same thickness",
+          "ar": "لهما السُّمك نفسه"
+        },
+        "C": {
+          "en": "One is much older than the other",
+          "ar": "إحداهما أقدم بكثير من الأخرى"
+        },
+        "D": {
+          "en": "They were formed by volcanoes",
+          "ar": "تكوّنتا بفعل البراكين"
+        }
+      },
+      "answer": "A",
+      "figures": [],
+      "explanationEn": "Short time + abundant + widespread",
+      "explanationAr": "فترة قصيرة + وفيرة + واسعة الانتشار"
+    }
+  ],
+  "written": [
+    {
+      "id": "Q21-1",
+      "objectiveAr": "1. يحدّد المسافة والاتجاه والإزاحة. 2. يحسب السرعة المتوسطة من المسافة والزمن.",
+      "contextEn": "The arrows show a student’s path from Entrance B to the Gift Shop (225 s).",
+      "contextAr": "تبيّن الأسهم مسار طالب من المدخل B إلى متجر الهدايا (225 s).",
+      "figures": [
+        "assets/figures/science8/image33.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) State the two directions in which the student walked.",
+          "promptAr": "اذكر الاتجاهين اللذين مشى فيهما الطالب.",
+          "answerEn": "West, then North.",
+          "answerAr": "غرباً ثم شمالاً.",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 66"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Calculate the total distance travelled.",
+          "promptAr": "احسب المسافة الكلية المقطوعة.",
+          "answerEn": "150 m + 300 m = 450 m",
+          "answerAr": "150 m + 300 m = 450 m",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 66"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Calculate the student’s average speed (225 s).",
+          "promptAr": "احسب السرعة المتوسطة للطالب (225 s).",
+          "answerEn": "s = d ÷ t = 450 m ÷ 225 s = 2 m/s",
+          "answerAr": "السرعة = 450 ÷ 225 = 2 m/s",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 66"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) The pink arrow shows displacement. Is it shorter or longer than the distance? Why?",
+          "promptAr": "يمثّل السهم الوردي الإزاحة. هل هي أقصر أم أطول من المسافة؟ ولماذا؟",
+          "answerEn": "Shorter – it is the straight line from start to finish.",
+          "answerAr": "أقصر – لأنها خط مستقيم من البداية إلى النهاية.",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 66"
+        }
+      ]
+    },
+    {
+      "id": "Q21-2",
+      "objectiveAr": "1. يحدّد المسافة والاتجاه والإزاحة. 2. يحسب السرعة المتوسطة من المسافة والزمن.",
+      "contextEn": "A student walks from Entrance A to the Gift Shop in 150 s.",
+      "contextAr": "يمشي طالب من المدخل A إلى متجر الهدايا في 150 s.",
+      "figures": [
+        "assets/figures/science8/image34.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) State the two directions in which the student walked.",
+          "promptAr": "اذكر الاتجاهين اللذين مشى فيهما الطالب.",
+          "answerEn": "North, then East.",
+          "answerAr": "شمالاً ثم شرقاً.",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 67"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Calculate the total distance travelled.",
+          "promptAr": "احسب المسافة الكلية المقطوعة.",
+          "answerEn": "300 m + 300 m = 600 m",
+          "answerAr": "300 m + 300 m = 600 m",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 67"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Calculate the average speed.",
+          "promptAr": "احسب السرعة المتوسطة.",
+          "answerEn": "s = 600 m ÷ 150 s = 4 m/s",
+          "answerAr": "السرعة = 600 ÷ 150 = 4 m/s",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 67"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) The student walks back to Entrance A along the same path. Total distance and displacement?",
+          "promptAr": "عاد الطالب إلى المدخل A من المسار نفسه. ما المسافة الكلية والإزاحة الكلية؟",
+          "answerEn": "Distance = 1200 m; displacement = 0 m (back at start).",
+          "answerAr": "المسافة = 1200 m، والإزاحة = صفر (عاد إلى البداية).",
+          "source": "Q21 · Book U2 p. 13, 14, 19, 22, 23 · Slide 67"
+        }
+      ]
+    },
+    {
+      "id": "Q22-1",
+      "objectiveAr": "يعرّف القوة · يصنّف القوى إلى تلامسية وغير تلامسية · يقارن الكتل في النماذج · يحسب الوزن.",
+      "contextEn": "A star, two planets (M and N) and object R. Size represents mass.",
+      "contextAr": "نجم وكوكبان (M و N) وجسم R. يمثّل الحجم الكتلة.",
+      "figures": [
+        "assets/figures/science8/image36.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) What is a force?",
+          "promptAr": "ما القوة؟",
+          "answerEn": "A push or a pull on an object.",
+          "answerAr": "دفع أو سحب يؤثر في جسم.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 69"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Classify gravity and friction as contact or non-contact forces.",
+          "promptAr": "صنّف الجاذبية والاحتكاك إلى قوة تلامسية أو غير تلامسية.",
+          "answerEn": "Gravity: non-contact. Friction: contact.",
+          "answerAr": "الجاذبية: غير تلامسية. الاحتكاك: تلامسية.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 69"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Which object exerts the strongest gravitational pull on a test object at the same distance from each? Why?",
+          "promptAr": "إذا كان جسم الاختبار على المسافة نفسها من كل جسم، فأيّها يؤثّر فيه بأقوى جذب؟ ولماذا؟",
+          "answerEn": "The star – it has the largest mass.",
+          "answerAr": "النجم – لأن كتلته الأكبر.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 69"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) Which object is pulled least by the star? Give a reason.",
+          "promptAr": "أيّ جسم يجذبه النجم بأقل قوة؟ علّل.",
+          "answerEn": "Object R – smallest mass and farthest from the star.",
+          "answerAr": "الجسم R – أصغر كتلة وأبعد مسافة عن النجم.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 69"
+        }
+      ]
+    },
+    {
+      "id": "Q22-2",
+      "objectiveAr": "يعرّف القوة · يصنّف القوى إلى تلامسية وغير تلامسية · يقارن الكتل في النماذج · يحسب الوزن.",
+      "contextEn": "Objects A and B have the same mass and orbit Earth.",
+      "contextAr": "الجسمان A و B لهما الكتلة نفسها ويدوران حول الأرض.",
+      "figures": [
+        "assets/figures/science8/image37.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) Which object, A or B, experiences the greater pull of Earth? Why?",
+          "promptAr": "أيّ الجسمين A أم B يتأثر بجذب أكبر من الأرض؟ ولماذا؟",
+          "answerEn": "B – it is closer to Earth.",
+          "answerAr": "B – لأنه أقرب إلى الأرض.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 70"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) An object has a mass of 6 kg. Calculate its weight on Earth.",
+          "promptAr": "جسم كتلته 6 kg. احسب وزنه على الأرض.",
+          "answerEn": "W = m × g = 6 × 9.8 = 58.8 N",
+          "answerAr": "الوزن = 6 × 9.8 = 58.8 N",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 70"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) A school bag weighs 49 N. What is its mass?",
+          "promptAr": "وزن حقيبة مدرسية 49 N. ما كتلتها؟",
+          "answerEn": "m = W ÷ g = 49 ÷ 9.8 = 5 kg",
+          "answerAr": "الكتلة = 49 ÷ 9.8 = 5 kg",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 70"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) The 6 kg object is taken to the Moon. What happens to its mass and weight?",
+          "promptAr": "نُقل الجسم (6 kg) إلى القمر. ماذا يحدث لكتلته ووزنه؟",
+          "answerEn": "Mass stays 6 kg; weight decreases (smaller g).",
+          "answerAr": "تبقى الكتلة 6 kg ويقلّ الوزن لأن g أصغر.",
+          "source": "Q22 · Book U2 p. 43, 81, 89, 93 · Slide 70"
+        }
+      ]
+    },
+    {
+      "id": "Q23-1",
+      "objectiveAr": "يحلّل أثر الكتلة والسرعة في الطاقة الحركية (بيانياً) · يحدّد طاقة الوضع المرونية · يفسّر تغيّر طاقة الوضع الجاذبية مع الموقع.",
+      "contextEn": "The graphs show how kinetic energy changes with mass and with speed.",
+      "contextAr": "يبيّن المنحنيان تغيّر الطاقة الحركية مع الكتلة ومع السرعة.",
+      "figures": [
+        "assets/figures/science8/image39.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) Define kinetic energy.",
+          "promptAr": "عرّف الطاقة الحركية.",
+          "answerEn": "The energy an object has due to its motion.",
+          "answerAr": "الطاقة التي يمتلكها الجسم بسبب حركته.",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 72"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Graph 1: what happens to KE when the mass doubles (same speed)?",
+          "promptAr": "المنحنى 1: ماذا يحدث للطاقة الحركية عند مضاعفة الكتلة (السرعة ثابتة)؟",
+          "answerEn": "KE doubles – straight line (direct relationship).",
+          "answerAr": "تتضاعف – خط مستقيم (علاقة طردية).",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 72"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Graph 2: what happens to KE when the speed doubles (same mass)?",
+          "promptAr": "المنحنى 2: ماذا يحدث للطاقة الحركية عند مضاعفة السرعة (الكتلة ثابتة)؟",
+          "answerEn": "KE becomes 4 times greater (curve).",
+          "answerAr": "تصبح 4 أضعاف (منحنى).",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 72"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) State two ways to increase the KE of a moving cart. Which has the bigger effect for the same percentage increase?",
+          "promptAr": "اذكر طريقتين لزيادة الطاقة الحركية لعربة متحركة. أيّهما أثره أكبر عند الزيادة بالنسبة المئوية نفسها؟",
+          "answerEn": "Increase its mass or its speed. For example, doubling the mass doubles KE, but doubling the speed quadruples KE.",
+          "answerAr": "يمكن زيادة الكتلة أو السرعة. مثلًا، مضاعفة الكتلة تضاعف الطاقة الحركية، ومضاعفة السرعة تجعلها أربعة أضعاف.",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 72"
+        }
+      ]
+    },
+    {
+      "id": "Q23-2",
+      "objectiveAr": "يحلّل أثر الكتلة والسرعة في الطاقة الحركية (بيانياً) · يحدّد طاقة الوضع المرونية · يفسّر تغيّر طاقة الوضع الجاذبية مع الموقع.",
+      "contextEn": "Three balls are lifted to different heights above the floor.",
+      "contextAr": "رُفعت ثلاث كرات إلى ارتفاعات مختلفة عن الأرض.",
+      "figures": [
+        "assets/figures/science8/image40.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) Define gravitational potential energy.",
+          "promptAr": "عرّف طاقة الوضع الجاذبية.",
+          "answerEn": "Stored energy due to the interaction of objects in a gravitational field.",
+          "answerAr": "طاقة مختزنة بسبب تفاعل الأجسام في مجال الجاذبية.",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 73"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Which ball has more GPE, A or B? Why?",
+          "promptAr": "أيّ الكرتين لها طاقة وضع أكبر: A أم B؟ ولماذا؟",
+          "answerEn": "B – same height but larger mass (2 kg).",
+          "answerAr": "B – الارتفاع نفسه لكن كتلتها أكبر (2 kg).",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 73"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Which ball has the greatest GPE overall? Why?",
+          "promptAr": "أيّ كرة لها أكبر طاقة وضع؟ ولماذا؟",
+          "answerEn": "C. It has the same mass as B (2 kg), and it is the highest (5 m).",
+          "answerAr": "الكرة C. لها كتلة الكرة B نفسها (2 kg)، وهي على أعلى ارتفاع (5 m).",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 73"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) A rubber band is stretched 4 cm, then 8 cm. When does it store more elastic PE?",
+          "promptAr": "شُدّ شريط مطاطي 4 cm ثم 8 cm. متى يختزن طاقة وضع مرونية أكبر؟",
+          "answerEn": "At 8 cm – more stretch stores more elastic PE.",
+          "answerAr": "عند 8 cm – كلما زاد الشدّ زادت الطاقة المختزنة.",
+          "source": "Q23 · Book U2 p. 116–135 · Slide 73"
+        }
+      ]
+    },
+    {
+      "id": "Q24-1",
+      "objectiveAr": "1. يسمّي مبادئ التأريخ النسبي. 2. يحلّل نماذج جيولوجية للتمييز بين أنواع عدم التوافق.",
+      "contextEn": "Each diagram shows an eroded surface between rock layers.",
+      "contextAr": "يبيّن كل شكل سطحاً متآكلاً بين طبقات صخرية.",
+      "figures": [
+        "assets/figures/science8/image41.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) What is an unconformity?",
+          "promptAr": "ما المقصود بعدم التوافق؟",
+          "answerEn": "An eroded surface showing a gap in the rock record.",
+          "answerAr": "سطح متآكل يمثّل فجوة في السجل الصخري.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 75"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Name the unconformity in the top diagram (tilted layers below).",
+          "promptAr": "سمِّ نوع عدم التوافق في الشكل العلوي (طبقات مائلة في الأسفل).",
+          "answerEn": "Angular unconformity.",
+          "answerAr": "عدم توافق زاوي.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 75"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Name the unconformity in the bottom diagram (igneous rock below).",
+          "promptAr": "سمِّ نوع عدم التوافق في الشكل السفلي (صخر ناري في الأسفل).",
+          "answerEn": "Nonconformity.",
+          "answerAr": "لاتوافق.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 75"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) Which type is hardest to see? Explain.",
+          "promptAr": "أيّ الأنواع أصعب في الملاحظة؟ فسّر.",
+          "answerEn": "Disconformity – flat layers on flat layers; a smooth surface is hard to see.",
+          "answerAr": "عدم التوافق المتوازي – طبقات أفقية فوق أفقية، والسطح الأملس يصعب رؤيته.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 75"
+        }
+      ]
+    },
+    {
+      "id": "Q24-2",
+      "objectiveAr": "1. يسمّي مبادئ التأريخ النسبي. 2. يحلّل نماذج جيولوجية للتمييز بين أنواع عدم التوافق.",
+      "contextEn": "Layers J, K and L, and feature M.",
+      "contextAr": "الطبقات J و K و L والمعلم M.",
+      "figures": [
+        "assets/figures/science8/image28.png"
+      ],
+      "parts": [
+        {
+          "label": "a",
+          "promptEn": "(a) List the five principles of relative-age dating.",
+          "promptAr": "اذكر المبادئ الخمسة للتأريخ النسبي.",
+          "answerEn": "Superposition, original horizontality, lateral continuity, inclusions, cross-cutting.",
+          "answerAr": "التعاقب، الأفقية الأصلية، الاستمرارية الجانبية، المحتويات، العلاقات القاطعة.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 76"
+        },
+        {
+          "label": "b",
+          "promptEn": "(b) Which principle shows that K is older than L?",
+          "promptAr": "أيّ مبدأ يبيّن أن K أقدم من L؟",
+          "answerEn": "Superposition – K is below L.",
+          "answerAr": "التعاقب – K تقع أسفل L.",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 76"
+        },
+        {
+          "label": "c",
+          "promptEn": "(c) Is M older or younger than J and K? Which principle?",
+          "promptAr": "هل M أقدم أم أحدث من J و K؟ وأيّ مبدأ؟",
+          "answerEn": "Younger – cross-cutting relationships (M cuts J and K).",
+          "answerAr": "أحدث – العلاقات القاطعة (M يقطع J و K).",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 76"
+        },
+        {
+          "label": "d",
+          "promptEn": "(d) Order the features from oldest to youngest.",
+          "promptAr": "رتّب المعالم من الأقدم إلى الأحدث.",
+          "answerEn": "J → K → M → L",
+          "answerAr": "من الأقدم: J ثم K ثم M ثم L",
+          "source": "Q24 · Book U1 p. 17, 31, 32 · Slide 76"
+        }
+      ]
+    }
+  ]
+}

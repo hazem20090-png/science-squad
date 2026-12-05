@@ -87,15 +87,37 @@
   .hub-grade-rail a{flex-direction:column;gap:6px;padding:7px 4px;font-size:.8rem}
   .hub-grade-rail b{width:29px;height:29px;font-size:1rem}
 }
-.science7-page .physics-en,.science7-page .physics-ar{display:block;overflow-wrap:anywhere;white-space:pre-line}
-.science7-page .physics-en{text-align:left}
-.science7-page .physics-ar{text-align:right;margin-top:5px;color:var(--science-muted)}
-.science7-page .prompt-en{font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.45}
-.science7-page .prompt-ar{font-size:clamp(1rem,2vw,1.28rem);line-height:1.75}
-.science7-page .answer-ar{line-height:1.8}
-.science7-page .science-figures img{width:min(100%,600px);object-fit:contain}
-.science7-page .science-exam{padding-bottom:90px}
+:is(.science7-page,.science8-page) .physics-en,:is(.science7-page,.science8-page) .physics-ar{display:block;overflow-wrap:anywhere;white-space:pre-line}
+:is(.science7-page,.science8-page) .physics-en{text-align:left}
+:is(.science7-page,.science8-page) .physics-ar{text-align:right;margin-top:5px;color:var(--science-muted)}
+:is(.science7-page,.science8-page) .prompt-en{font-size:clamp(1.25rem,2.6vw,2rem);line-height:1.45}
+:is(.science7-page,.science8-page) .prompt-ar{font-size:clamp(1rem,2vw,1.28rem);line-height:1.75}
+:is(.science7-page,.science8-page) .answer-ar{line-height:1.8}
+:is(.science7-page,.science8-page) .science-figures img{width:min(100%,600px);object-fit:contain}
+:is(.science7-page,.science8-page) .science-exam{padding-bottom:90px}
 @media(max-width:600px){
-  .science7-page .science-choices{grid-template-columns:1fr}
-  .science7-page .science-controls{bottom:68px}
+  :is(.science7-page,.science8-page) .science-choices{grid-template-columns:1fr}
+  :is(.science7-page,.science8-page) .science-controls{bottom:68px}
+}
+.hub-grade-eight{--grade-accent:#6df2dd;--grade-accent2:#40c9ed;border-color:#6df2dd55}
+.hub-grade-eight .science-primary{background:linear-gradient(135deg,var(--grade-accent),var(--grade-accent2));color:#04110e}
+.hub-grade-eight .hub-video-awaiting{border-color:#6df2dd55}
+.hub-grade-eight .hub-video-thumb{background:radial-gradient(ellipse at top,#1a4b4d,#081917 80%)}
+.hub-grade-eight .pending-art span{color:var(--grade-accent)}
+.hub-grade-eight h2 a{color:inherit;text-decoration:none}
+.hub-grade-eight h2 a:hover,.hub-grade-eight h2 a:focus-visible{text-decoration:underline}
+.science8-page .science10-hero .emblem-core{background:radial-gradient(circle at 50% 38%,#164c4a,#07110f 70%)}
+.science8-page .pending-pulse{border-color:var(--science-cyan);background:#42e8ff18;box-shadow:0 0 26px #42e8ff28}
+.science8-page .pending-pulse span{background:var(--science-cyan);color:#04110e}
+@media(min-width:761px) and (max-width:1149px){
+  .hub-grades:has(.hub-grade-eight) .hub-grade-nine{grid-column:1/-1}
+  .hub-grades:has(.hub-grade-eight) .hub-grade-nine .hub-video-cards{grid-template-columns:1fr 1fr}
+}
+@media(min-width:1150px){
+  .hub-grades:has(.hub-grade-eight){grid-template-columns:repeat(6,minmax(0,1fr))}
+  .hub-grades:has(.hub-grade-eight) .hub-grade{grid-column:span 2}
+  .hub-grades:has(.hub-grade-eight) .hub-grade-ten{grid-column:span 3}
+}
+@media(max-width:480px){
+  .hub-grade-rail a{min-width:0;text-align:center}
 }
